@@ -29,7 +29,7 @@ SITE = {
     "google_site_verification": "",
     "bing_site_verification": "",
     "brokerage": "LPT Realty, LLC",
-    "license": "SL3627498",
+    "license": "SL3436427",
     "brokerage_office": "400 S International Parkway, Suite 1020, Lake Mary, FL 32746",
     "brokerage_phone": "(877) 366-2213",
     "brokerage_license": "CQ1064576",
@@ -106,7 +106,7 @@ LEGAL = {
         "seller's written purchase agreement. Buyer representation is by written agreement; broker compensation is not set by law and is fully negotiable."
     ),
     "brokerage_line": (
-        "Trenton Miller is a licensed Florida real estate sales associate (SL3627498) with LPT Realty, LLC, "
+        "Trenton Miller is a licensed Florida real estate sales associate (SL3436427) with LPT Realty, LLC, "
         "400 S International Parkway, Suite 1020, Lake Mary, FL 32746, (877) 366-2213, office license CQ1064576, "
         "broker of record Natalie Cox (BK3378992). Found Your Florida is a marketing name used by Trenton Miller; all brokerage services are provided "
         "by LPT Realty, LLC. Contact: trenton@foundyourflorida.com, 716-949-5557, LPT Realty, LLC."

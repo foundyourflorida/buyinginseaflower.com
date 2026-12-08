@@ -41,7 +41,7 @@ def base_graph():
         "memberOf": {"@id": d + "/#org"},
         "alumniOf": [{"@type": "Organization", "name": "PulteGroup"}, {"@type": "Organization", "name": "David Weekley Homes"}],
         "award": "Tampa Bay Builders Association Salesperson of the Year",
-        "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "license", "name": "Florida Real Estate Sales Associate SL3627498"},
+        "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "license", "name": "Florida Real Estate Sales Associate SL3436427"},
         "knowsAbout": ["SeaFlower Bradenton", "New construction home buying", "Home builder sales and operations", "Florida Gulf Coast relocation"],
         "sameAs": same_as,
     }
