@@ -294,6 +294,7 @@ BUILDER = {
             ],
         },
     ],
+    "qmi_verified": "2026-12-08",
     "quick_move_ins": [
         {
             "plan": "Coral (Craftsman elevation)",
@@ -303,7 +304,7 @@ BUILDER = {
             "beds": "3",
             "baths": "3",
             "garage": "not stated on listing (Coral is a 50' front-garage plan)",
-            "ready": "Estimated completion September 2026",
+            "ready": "Move-in ready",
             "url": "https://www1.cardelhomes.com/florida/seaflower/quick-move-ins/coral-7612-merritt-ave-bradenton-fl-34210-lot-823-block-1",
         },
         {
@@ -314,7 +315,7 @@ BUILDER = {
             "beds": "3",
             "baths": "3",
             "garage": "not stated on listing (Coral is a 50' front-garage plan)",
-            "ready": "Estimated completion September 2026",
+            "ready": "Move-in ready",
             "url": "https://www1.cardelhomes.com/florida/seaflower/quick-move-ins/coral-7615-merritt-ave-bradenton-fl-34210-lot-840-block-1",
         },
     ],
@@ -363,9 +364,9 @@ BUILDER = {
     ],
     "fees": {
         "hoa": "$300.88/month for single-family per the Dec 8, 2025 '2026 SeaFlower HOA and CDD Information Sheet' (community-level; Cardel publishes no figure). Cardel states 'Full yard landscape maintenance and internet are included in the HOA.' Covers common areas, parks, trails and landscaping, 1 Gig fiber internet to each home, front and rear yard landscape maintenance, and The Garden Club clubhouse (clubhouse assessment abated until construction is substantially complete). Line items: Common Area Operating $62.90 + Single Family Landscaping $151.67 + Clubhouse $46.31 + Internet $40.00. Billed monthly through ICON Management Services Florida. Townhome $308.43; Villa $327.70.",
-        "cdd": "Lake Flores Community Development District (est. Jan 11, 2022; manager Wrathell, Hunt and Associates, 877-276-0889). FY2026 adopted total annual assessment per unit (O&M + debt service): Phase 1B1 SF 50' $4,108.34 / SF 60' $4,849.55 (or $2,014.81 / $2,337.31 where the Series 2023A-2 portion was prepaid); Phase 1B2 SF 50' $3,905.03 / SF 60' $4,611.21; Phase 1C $29.00 (no bonds yet). FY2027 proposed: Phase 1B1 SF 50' $2,011.00 / SF 60' $2,333.50; Phase 1B2 SF 50' $2,279.75 / SF 60' $2,656.01; Phase 1C (Series 2026 bonds) SF 50' $3,899.09 / SF 60' $4,604.78. O&M portion roughly $370–$402/yr. Which phase/bond series covers Cardel's Merritt Ave, Highgrove Ave and Flower Fields Trail lots is unverified.",
+        "cdd": "Lake Flores Community Development District (est. Jan 11, 2022; manager Wrathell, Hunt and Associates, 877-276-0889). FY2026 adopted total annual assessment per unit (O&M + debt service): Phase 1B1 SF 50' $4,108.34 / SF 60' $4,849.55 (or $2,014.81 / $2,337.31 where the Series 2023A-2 portion was prepaid); Phase 1B2 SF 50' $3,905.03 / SF 60' $4,611.21; Phase 1C $29.00 (no bonds yet). FY2027 adopted (projected on-roll): Phase 1B1 SF 50' $2,011.00 / SF 60' $2,333.50; Phase 1B2 SF 50' $2,279.75 / SF 60' $2,656.01; Phase 1C (Series 2026 bonds) SF 50' $3,899.09 / SF 60' $4,604.78. O&M portion roughly $370–$402/yr. Which phase/bond series covers Cardel's Merritt Ave, Highgrove Ave and Flower Fields Trail lots is unverified.",
         "tax_rate": "unverified",
-        "note": "Cardel does not publish HOA or CDD dollar figures; all fee numbers are community-level. HOA capital contribution / working-capital fee at closing not listed on the Dec 2025 sheet (unverified). The HOA budget is described as 'conceptual and subject to further refinements', reflects full Phase 1 build-out, and the HOA has not elected statutory reserves. The FY2027 CDD budget was proposed but not yet posted as adopted as of 2026-09-03; the Phase 1B1 drop from FY2026 reflects a partial release of Series 2023A-2 assessments.",
+        "note": "Cardel does not publish HOA or CDD dollar figures; all fee numbers are community-level. HOA capital contribution / working-capital fee at closing not listed on the Dec 2025 sheet (unverified). The HOA budget is described as 'conceptual and subject to further refinements', reflects full Phase 1 build-out, and the HOA has not elected statutory reserves. The FY2027 figures are from the adopted budget’s projected on-roll schedule. Confirm the effective assessment for the parcel.",
     },
     "utilities": [
         "Natural gas is standard: 30\" gas range and natural-gas tankless water heater included; gas and electric dryer hookups; BBQ gas line offered as an upgrade",
@@ -380,21 +381,21 @@ BUILDER = {
         {
             "title": "Up to $25K in flex dollars",
             "detail": "SeaFlower quick move-in page banner: 'FOR A LIMITED TIME, RECEIVE UP TO $25K IN FLEX DOLLARS TO USE TOWARDS CLOSING COSTS, OR A PRICE REDUCTION.' Terms and conditions apply; cannot be combined with any other promotion unless explicitly stated; subject to change or withdrawal without notice. Whether it applies to to-be-built contracts or only the two Coral inventory homes is not stated.",
-            "status": "active",
+            "status": "historical",
             "as_of": "2026-09-03",
             "url": "https://www1.cardelhomes.com/florida/seaflower/quick-move-ins",
         },
         {
             "title": "Up to $20K toward design options",
             "detail": "Cardel's SeaFlower community page carries a separate banner: 'Get up to $20K Towards Design Options. For a limited time. Subject to change.' No expiration or fine print shown; ask the sales office which offer applies to to-be-built vs. inventory.",
-            "status": "active",
+            "status": "historical",
             "as_of": "2026-09-03",
             "url": "https://www.cardelhomes.com/florida/seaflower/",
         },
         {
             "title": "Florida promos page: 'Contact a New Home Consultant For Details'",
             "detail": "Cardel's Florida promotions page lists SeaFlower only as 'Contact a New Home Consultant For Details', expiring September 30, 2026, while other Cardel Florida communities show $35K–$45K design-option packages plus free gourmet kitchens.",
-            "status": "active",
+            "status": "historical",
             "as_of": "2026-09-03",
             "url": "https://www.cardelhomes.com/florida/promos/",
         },
@@ -520,7 +521,7 @@ BUILDER = {
         {"title": "WUSF — Granny flats at SeaFlower (ADU zoning and rental rules)", "url": "https://www.wusf.org/politics-issues/2026-02-05/granny-flats-bradenton-community-home-design-legislature-could-make-more-common", "date": "2026-02-05"},
         {"title": "2026 SeaFlower HOA and CDD Information Sheet (FlippingBook, hosted by David Weekley)", "url": "https://online.flippingbook.com/view/1053165353/1/", "date": "2025-12-08"},
         {"title": "Lake Flores CDD — FY2026 adopted budget (assessment summary p.11)", "url": "https://lakeflorescdd.net/_assets/documents/fy-2026/2026-LFCDD-budget.pdf", "date": "2026-09-03"},
-        {"title": "Lake Flores CDD — FY2027 proposed budget (assessment summary p.14)", "url": "https://lakeflorescdd.net/_assets/documents/fy-2027/2027-LFCDD-budget-proposed.pdf", "date": "2026-09-03"},
+        {"title": "Lake Flores CDD — FY2027 adopted budget (assessment summary p.14)", "url": "https://lakeflorescdd.net/_assets/documents/fy-2027/2027-LFCDD-budget.pdf?v=1796702778#page=16", "date": "FY2027"},
         {"title": "Parade of Homes 2026 — winners (Palma Best Kitchen, SFH12)", "url": "https://paradeofhomesinfo.com/the-winners/", "date": "2026-09-03"},
         {"title": "Parade of Homes 2026 — Cardel Daybreak at SeaFlower", "url": "https://paradeofhomesinfo.com/cardel-homes-daybreak-at-seaflower/", "date": "2026-09-03"},
         {"title": "Parade of Homes 2026 — Cardel Palma at SeaFlower", "url": "https://paradeofhomesinfo.com/cardel-homes-palma-at-seaflower/", "date": "2026-09-03"},

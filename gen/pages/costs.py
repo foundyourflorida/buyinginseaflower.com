@@ -45,7 +45,7 @@ The SeaFlower Homeowners Association is managed by ICON Management. The monthly 
 | Townhome (Row Home) | $308.43 | Adds exterior maintenance, insurance and reserves |
 | Twin villa (Village Home) | $327.70 | Adds exterior maintenance, insurance and reserves |
 
-Two things to know. First, the clubhouse portion of the assessment is currently abated; it gets added when The Garden Club is substantially complete, which is scheduled for fall 2026, so the fee will step up. Second, the developer's information sheet calls the budget "conceptual" and the figures "good faith estimates." Ask for the current adopted HOA budget, the CC&Rs and any capital contribution or transfer fee before contract; the capital contribution is not published.
+Two things to know. First, the December 2025 HOA sheet ties the clubhouse fee abatement to substantial completion of The Garden Club. Ask whether the abatement still applies to the home you are considering. Second, the developer's information sheet calls the budget "conceptual" and the figures "good faith estimates." Ask for the current adopted HOA budget, the CC&Rs and any capital contribution or transfer fee before contract; the capital contribution is not published.
 
 :::trent
 Compare apples to apples. Some communities quote a $150 HOA and then charge you $100 a month for internet and $150 for lawn care. SeaFlower bundles both. When buyers compare it to Lakewood Ranch villages, I make them add the lawn and fiber back in before they decide which is cheaper.
@@ -91,10 +91,10 @@ ONE_TIME_MD = """
 """
 
 FAQ = [
-    ("Does SeaFlower have a CDD?", "Yes. SeaFlower sits in the Lake Flores Community Development District, created by Manatee County in January 2022. The annual assessment ranges from about $1,475 for a townhome to about $4,605 for a 60-foot lot in Phase 1C, based on the FY2027 proposed budget, and it is billed on your property-tax bill."),
+    ("Does SeaFlower have a CDD?", "Yes. SeaFlower sits in the Lake Flores Community Development District, created by Manatee County in January 2022. The annual assessment ranges from about $1,475 for a townhome to about $4,605 for a 60-foot lot in Phase 1C, based on the FY2027 adopted budget, and it is billed on your property-tax bill."),
     ("How much is the HOA at SeaFlower?", "$300.88 a month for a single-family home, $308.43 for a townhome and $327.70 for a twin villa, per the developer's December 2025 information sheet and David Weekley's community pages. The fee includes 1-Gig fiber internet and front and rear yard maintenance. The clubhouse portion is abated until The Garden Club opens."),
     ("What is the property-tax rate at SeaFlower?", "About 14.61 mills for 2025 in the Cedar Hammock Fire Control District that covers west Bradenton (David Weekley's pages show 14.671, the 2024 rate), or roughly $1,461 per $100,000 of taxable value before the homestead exemption. Confirm with the Manatee County Property Appraiser."),
-    ("Is the CDD fee the same for every home?", "No. It depends on the phase and lot width. In the FY2027 proposed budget a 50-foot lot is $2,011 in Phase 1B1, $2,280 in Phase 1B2 and $3,899 in Phase 1C. Ask the builder which phase your lot is in."),
+    ("Is the CDD fee the same for every home?", "No. It depends on the phase and lot width. In the FY2027 adopted budget a 50-foot lot is $2,011 in Phase 1B1, $2,280 in Phase 1B2 and $3,899 in Phase 1C. Ask the builder which phase your lot is in."),
     ("Can I prepay the CDD?", "Yes. The bond portion is attached to the lot and can be paid off in a lump sum, which removes the debt-service part of the annual assessment. The operations-and-maintenance portion continues. Ask the district manager, Wrathell, Hunt and Associates, for a payoff figure."),
 ]
 
@@ -131,15 +131,15 @@ def pages():
     <h2 id="worked-examples">Worked monthly examples</h2>
     <p class="lead">Five real product types at SeaFlower, using the builders' own base prices and the district's own assessment tables. Change the assumptions and the total moves, but the proportions hold.</p>
     {table(["Home", "Price", "Principal & interest", "Taxes", "HOA", "CDD", "Insurance", "Total / month"], rows, cls="pricing-table", numeric_cols=(1, 2, 3, 4, 5, 6, 7),
-           note=f"Assumptions: {int(DOWN*100)}% down, 30-year fixed at {RATE*100:.1f}% (builder-lender buydowns are often lower), taxes at {F.TAXES['millage']} mills on price less a $50,000 homestead exemption, insurance estimated. CDD from the FY2027 proposed budget. Prices are illustrative base prices near each builder's published starting point; lot premiums and options are extra.")}
+           note=f"Assumptions: {int(DOWN*100)}% down, 30-year fixed at {RATE*100:.1f}% (builder-lender buydowns are often lower), taxes at {F.TAXES['millage']} mills on price less a $50,000 homestead exemption, insurance estimated. CDD from the FY2027 adopted budget. Prices are illustrative base prices near each builder's published starting point; lot premiums and options are extra.")}
     {trent_take("Builders advertise a monthly payment on quick move-ins using a bought-down rate. That payment is real, but it usually leaves out the CDD, which lands in your escrow the first November. Ask for the payment with taxes at full value, CDD included, and insurance quoted. If the rep cannot produce it, I can.")}
 
     <div class="prose">{md(HOA_MD)}</div>
     <div class="prose">{md(CDD_MD)}</div>
 
     <h3 id="cdd-tables">Lake Flores CDD assessments by phase and lot</h3>
-    <p class="table-title">FY2027 proposed, by phase and lot</p>
-    {table(["Phase", "Lot", "Per year"], cdd27, numeric_cols=(2,), note="Proposed budget presented May 2026, public hearing Aug 17, 2026. Phase N1 and 1B include $398.48 operations and maintenance; Phase 1C includes $370.58.")}
+    <p class="table-title">FY2027 adopted budget: projected on-roll assessments</p>
+    {table(["Phase", "Lot", "Per year"], cdd27, numeric_cols=(2,), note="Adopted budget, p. 14 (projected annual on-roll totals per unit; confirm the specific parcel). Phase N1 and 1B include $398.48 operations and maintenance; Phase 1C includes $370.58.")}
     <p class="table-title">FY2026, by product (developer information sheet)</p>
     {table(["Product", "Per year"], cdd26, numeric_cols=(1,), note="From the developer's HOA and CDD information sheet dated Dec 8, 2025; includes $402.29 operations and maintenance.")}
     <p class="note">{esc(F.CDD['builder_quotes'])} Bonds outstanding: {esc(F.CDD['bonds'])}. District manager: {esc(F.CDD['manager'])}.</p>
@@ -154,7 +154,7 @@ def pages():
     <h2 id="faq" style="margin-top:2em">Cost questions, answered</h2>
     {faq_html}
     {sources_list([
-        ("Lake Flores CDD FY2027 proposed budget (assessment roll, p.14)", F.CDD['site'] + "/_assets/documents/fy-2027/2027-LFCDD-budget-proposed.pdf", "May 2026"),
+        ("Lake Flores CDD FY2027 adopted budget (assessment roll, p.14)", F.CDD['site'] + "/_assets/documents/fy-2027/2027-LFCDD-budget.pdf?v=1796702778#page=16", "FY2027"),
         ("Lake Flores CDD FY2026 adopted budget", F.CDD['site'] + "/_assets/documents/fy-2026/2026-LFCDD-budget.pdf", "2025"),
         ("Lake Flores CDD: about the district", F.CDD['site'] + "/about", "Sep 3, 2026"),
         ("2026 SeaFlower HOA and CDD information sheet", "https://online.flippingbook.com/view/1053165353/1/", "Dec 8, 2025"),

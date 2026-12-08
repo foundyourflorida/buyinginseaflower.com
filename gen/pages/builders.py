@@ -9,19 +9,19 @@ from ..html import esc, md
 # Trent's editorial per builder (first person). Keep grounded in the data modules.
 TAKES = {
     "mi-homes": """
-M/I is the entry ticket to SeaFlower and, right now, the builder with the most standing inventory. Townhomes and twin villas from $399,999, rear-load detached garages, and a long list of quick move-ins carrying "was" prices. Inventory carrying cost is leverage; a builder with twenty finished or nearly finished homes is a builder that negotiates. The attached-product HOA is a little higher because it covers exterior maintenance and insurance, which is exactly what a lock-and-leave buyer wants to pay for. Watch the advertised FHA rate offers: they are real, but they apply to specific homes and specific closing windows, and the APR is the number that matters.
+M/I is the entry ticket to SeaFlower, with townhomes and twin villas. If you need a specific move-in date, compare actual addresses and prices rather than relying on the starting price. The attached-product HOA is a little higher because it covers exterior maintenance and insurance, which is exactly what a lock-and-leave buyer wants to pay for. When the builder advertises financing, confirm the eligible home and closing window, and compare the APR.
 """,
     "pulte-homes": """
 I sold for Pulte for six years, so I will be blunt: this is the value engine of the community. The Scenic series is the lowest entry into a detached home here, the Veranda and Front Porch series add the porches and the ADU option that make SeaFlower feel like SeaFlower, and the Distinctive series is where the bigger single-story plans live. Pulte's published "savings" on quick move-ins are a starting point, not a ceiling. Pulte moves most on price and incentives in the last two weeks of a quarter, and division leadership can approve things the on-site rep cannot ask for. Run the affiliated-lender math against an outside quote every time.
 """,
     "david-weekley-homes": """
-I ran operations for this builder and did the final quality walk on homes before they were handed to buyers, so I know what a good Weekley build looks like. The Bungalow collection is the most photogenic product in SeaFlower: rear-load garages, porches on the street, one- and two-story plans on 45-foot lots. The Classic collection is all single-story plans with optional bonus rooms, up to a four-car garage on the Colston. Two things to know. Weekley's September 7% promotion explicitly excludes SeaFlower, which tells you this community is selling without help; ask about lot-specific and design-center credits instead. And Grace Home Lending is 75% owned by the builder, so compare its offer with an outside lender before you decide.
+I ran operations for this builder and did the final quality walk on homes before they were handed to buyers, so I know what a good Weekley build looks like. The Bungalow collection is the most photogenic product in SeaFlower: rear-load garages, porches on the street, one- and two-story plans on 45-foot lots. The Classic collection is all single-story plans with optional bonus rooms, up to a four-car garage on the Colston. Two things to know. Weekley's September 2026 promotion excluded SeaFlower. Ask what applies to the specific lot today. And Grace Home Lending is 75% owned by the builder, so compare its offer with an outside lender before you decide.
 """,
     "cardel-homes": """
 Cardel is the design-forward builder here, and the one that took the coastal-village brief most literally: front-garage and rear-garage versions of most plans, natural gas, and garage suites that add roughly 800 square feet on many models. I walked every Cardel model on camera; realistically you are shopping $700,000 to $1.2 million once you add the lot and the options people actually pick, even though base prices start lower. Cardel runs design-option promotions in cash amounts rather than rate buydowns, which suits buyers paying cash or bringing their own lender. Build times are longer than the production builders, so ask for the construction schedule in writing.
 """,
     "issa-homes": """
-Issa builds the estate tier: 80-foot lakefront lots on Lake Flores, semi-custom plans in the Lakeshore and Preserve collections, and a Hemingway model that won Best Overall at the 2026 Suncoast Parade of Homes. Read the pricing carefully. "From $1,250,000" excludes the homesite premium, and on a lakefront lot the premium is a real number that is only quoted on request. The two quick move-ins on Lake Flores Avenue are listed above $1.5 million. This is a longer build with a different deposit and draw structure than the production builders; get the contract reviewed before you sign it, not after.
+Issa builds the estate tier: 80-foot lakefront lots on Lake Flores, semi-custom plans in the Lakeshore and Preserve collections, and a Hemingway model that won Best Overall at the 2026 Suncoast Parade of Homes. Read the pricing carefully. "From $1,250,000" excludes the homesite premium, and on a lakefront lot the premium is a real number that is only quoted on request. For current spec pricing, ask Issa for the exact homesite and estimated completion date. This is a longer build with a different deposit and draw structure than the production builders; get the contract reviewed before you sign it, not after.
 """,
 }
 
@@ -78,7 +78,7 @@ def qmi_table(b):
         link = f'<a href="{esc(q["url"])}" target="_blank" rel="noopener nofollow">listing</a>' if q.get("url") else ""
         addr = re.sub(r",?\s*Bradenton,?\s*FL\s*34210", "", q.get("address", "")).split("(")[0].strip(" ,")
         rows.append((f"<b>{esc(tidy(q['plan'], 28))}</b>", esc(addr), esc(tidy(q.get("price", ""), 22)), esc(tidy(q.get("sqft", ""), 8)), f"{esc(tidy(q.get('beds', ''), 4))} / {esc(tidy(q.get('baths', ''), 10))}", esc(tidy(q.get("ready", ""), 24)), link))
-    return table(["Plan", "Address", "Price", "Sq ft", "Beds / baths", "Status", ""], rows, numeric_cols=(2, 3), note=f"As listed by {esc(b['name'])} on {esc(nice_date(b['verified']))}. Inventory and pricing change weekly; I keep a current list, ask for it.")
+    return table(["Plan", "Address", "Price", "Sq ft", "Beds / baths", "Status", ""], rows, numeric_cols=(2, 3), note=f"Public listings checked {esc(nice_date(b.get('qmi_verified', b['verified'])))}. Inventory and pricing can change. {esc(b.get('qmi_note', ''))}")
 
 
 def builder_page(b):
@@ -93,7 +93,7 @@ def builder_page(b):
     office = re.sub(r",?\s*Bradenton,?\s*FL\s*34210", "", b["sales_office"].get("address", "")).strip(" ,.")
     lots_txt = fs.get("lots", ", ".join(b.get("lot_widths") or []))
     summary = (f"<strong>{esc(b['name'])} builds {esc(product)} in SeaFlower, {esc(price_txt)}.</strong> "
-               f"{plan_count} floor plans on {esc(lots_txt)} lots, {esc(fs.get('sqft', b['sqft_range']))} square feet, {esc(b['beds'])} bedrooms, {qmi_count} quick move-in homes listed. "
+               f"{plan_count} floor plans on {esc(lots_txt)} lots, {esc(fs.get('sqft', b['sqft_range']))} square feet, {esc(b['beds'])} bedrooms, {qmi_count} priced quick move-ins shown here. "
                f"Sales office at {esc(office)}. Verified {esc(nice_date(b['verified']))}.")
     collections_html = ""
     for c in b["collections"]:
@@ -128,7 +128,7 @@ def builder_page(b):
 </div></section>
 
 <section class="section section--flush-top reveal"><div class="container">
-  {fact_strip([(esc(b['price_phrase'].split('(')[0].split(';')[0].replace('Priced from: ', 'From ').replace('Estate Homes starting from ', 'From ').strip()[:18]), "starting price", "as phrased by builder"), (esc(", ".join(b['lot_widths'])) if b.get('lot_widths') else "See plans", "lot widths", esc(b.get('garage_orientation', ''))[:40]), (str(plan_count), "floor plans", esc(b['sqft_range']) + " sq ft"), (str(qmi_count), "quick move-ins", "listed " + esc(nice_date(b['verified']))), (esc(b['beds']), "bedrooms", esc(b['baths']) + " baths")])}
+  {fact_strip([(esc(b['price_phrase'].split('(')[0].split(';')[0].replace('Priced from: ', 'From ').replace('Estate Homes starting from ', 'From ').strip()[:18]), "starting price", "as phrased by builder"), (esc(", ".join(b['lot_widths'])) if b.get('lot_widths') else "See plans", "lot widths", esc(b.get('garage_orientation', ''))[:40]), (str(plan_count), "floor plans", esc(b['sqft_range']) + " sq ft"), (str(qmi_count), "priced homes shown", "checked " + esc(nice_date(b.get("qmi_verified", b["verified"])))), (esc(b['beds']), "bedrooms", esc(b['baths']) + " baths")])}
 </div></section>
 
 <section class="section reveal"><div class="container"><div class="grid grid-sidebar">
@@ -141,7 +141,7 @@ def builder_page(b):
     {collections_html}
 
     <h2 id="quick-move-ins" style="margin-top:2em">Quick move-in homes</h2>
-    {qmi_table(b) if qmi_count else "<p>No quick move-in homes were listed by the builder on " + esc(nice_date(b['verified'])) + ". Inventory turns over quickly; ask me for the current list.</p>"}
+    {qmi_table(b) if qmi_count else "<p>" + esc(b.get("qmi_note", "No confirmed priced listings to show.")) + " <a href=\"" + esc(b["urls"]["quick_move_ins"]) + "\">Check the builder’s homesites.</a></p>"}
 
     <h2 id="model" style="margin-top:2em">Model homes and sales office</h2>
     <div class="card"><p style="margin:0 0 8px"><b>{esc(so.get('address', ''))}</b></p><p style="margin:0 0 8px">{esc(so.get('hours', '') or 'Hours not published')}</p>{('<p style="margin:0 0 8px">On-site consultants as published: ' + esc(consultants) + '</p>') if consultants else ''}{('<ul style="margin:8px 0 0">' + models + '</ul>') if models else ''}</div>
@@ -187,7 +187,7 @@ def builder_page(b):
                "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".speakable"]}}]
     return dict(
         path=f"/builders/{slug}/", title=f"{b['name']} at SeaFlower: Plans, Prices, Lot Sizes and Incentives (Sept 2026)",
-        description=(f"{b['name']} at SeaFlower, Bradenton: {b['price_phrase'].split('(')[0].split(';')[0].strip()[:70]}. {plan_count} floor plans, {b['sqft_range'].split(' A/C')[0].replace(' sq ft', '')} sq ft, {qmi_count} quick move-ins, model address, fees as quoted, incentives and watch-outs from a former builder insider.")[:300],
+        description=(f"{b['name']} at SeaFlower, Bradenton: {b['price_phrase'].split('(')[0].split(';')[0].strip()[:70]}. {plan_count} floor plans, {b['sqft_range'].split(' A/C')[0].replace(' sq ft', '')} sq ft, {qmi_count} priced quick move-ins shown, model address, fees as quoted, incentives and watch-outs from a former builder insider.")[:300],
         body=body, schema=schema, priority="0.8", changefreq="weekly", nav="/builders/", type="article", published=F.AS_OF_ISO, modified=F.AS_OF_ISO,
     )
 

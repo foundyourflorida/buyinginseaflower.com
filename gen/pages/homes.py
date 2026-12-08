@@ -49,9 +49,9 @@ def pages():
     plan_table = (f'<div class="table-wrap"><table data-sortable><thead><tr><th>Builder</th><th>Plan</th><th>Collection</th><th>Lot</th><th class=num>Sq ft</th><th>Stories</th><th>Beds</th><th>Baths</th><th>Garage</th><th class=num>Base price</th><th></th></tr></thead><tbody>{"".join(prow)}</tbody></table></div>'
                   f'<p class="table-note">Click a column heading to sort. {len(plans)} plans as published by the builders on {esc(F.AS_OF)}; base prices exclude lot premiums and options. Square footage may vary by elevation.</p>')
     qmi_table = (f'<div class="table-wrap"><table data-sortable><thead><tr><th>Builder</th><th>Plan</th><th>Address</th><th class=num>Price</th><th class=num>Sq ft</th><th>Beds / baths</th><th>Status</th><th></th></tr></thead><tbody>{"".join(qrow)}</tbody></table></div>'
-                 f'<p class="table-note">{len(qmis)} homes as listed by the builders on {esc(F.AS_OF)}. Inventory changes weekly; some builders show a "was" price, which is a negotiation signal, not a floor.</p>')
+                 f'<p class="table-note">{len(qmis)} priced listings shown. Public listings checked {esc(F.QMI_AS_OF)}; this is not an exhaustive count. Confirm price and estimated completion with the builder.</p>')
     intro = (f"<strong>SeaFlower offers {len(plans)} floor plans from five builders, from about {min(sqfts):,} to {max(sqfts):,} square feet, with published base prices from "
-             f"${min(prices):,} to ${max(prices):,}.</strong> Issa Homes estate plans are priced on request above $1.25 million. {len(qmis)} quick move-in homes were listed on {F.AS_OF}. "
+             f"${min(prices):,} to ${max(prices):,}.</strong> Issa Homes estate plans are priced on request above $1.25 million. {len(qmis)} verified priced quick move-ins are shown below. "
              "Every price below is quoted exactly as the builder publishes it and excludes lot premiums, options and closing costs.")
     PRICE_MD = """
 ## What "base price" leaves out
@@ -84,12 +84,12 @@ Quick move-in homes have the options already in them, so their price is closer t
 </div></section>
 
 <section class="section bg-shell reveal" id="quick-move-ins"><div class="container">
-  {section_head("Quick move-in homes", "Finished or under-construction homes with a listed price and completion date. These are where the biggest discounts and rate buydowns live.", "Move in sooner")}
+  {section_head("Quick move-in homes", "Finished or under-construction homes with published prices. If a builder or product is missing below, check the builder directly.", "Move in sooner")}
   <div class="chip-row" style="margin-bottom:18px" role="group" aria-label="Filter quick move-ins by builder">{qchips}</div>
   {qmi_table}
   <div class="grid grid-2 mt-4" style="align-items:start">
     <div>{lead_form("qmi-list", "Get this week's quick move-in list with incentives", "I update the inventory list weekly with the incentives builders are not putting on the website. I will send the current one.", submit="Send me the list", interest="SeaFlower quick move-in list", compact=True, success="On its way. I will send the current list and flag the two or three homes I would actually look at.")}</div>
-    <div>{trent_take("The builders' own pages update on their schedule; mine updates when I walk the community, which is every couple of weeks. If a home has been sitting past its ready date, that is when the conversation about price and credits gets interesting.")}{lite_yt(by_id("fx345crY-mo")["id"], by_id("fx345crY-mo")["title"], by_id("fx345crY-mo")["duration"])}</div>
+    <div>{trent_take("A public listing is a starting point. Confirm the available home, price and closing date before planning a visit around it.")}{lite_yt(by_id("fx345crY-mo")["id"], by_id("fx345crY-mo")["title"], by_id("fx345crY-mo")["duration"])}</div>
   </div>
 </div></section>
 

@@ -2,6 +2,7 @@
 Update the AS_OF date when you re-verify."""
 
 AS_OF = "September 3, 2026"
+QMI_AS_OF = "December 8, 2026"
 AS_OF_ISO = "2026-09-03"
 
 COMMUNITY = {
@@ -58,7 +59,8 @@ TIMELINE = [
     ("Mar 7, 2026", "Public model grand opening for new Issa Homes and M/I Homes showcase homes; 200+ homes sold in the first year."),
     ("Apr 10, 2026", "784 of 1,063 Phase One homesites released; 384 more lots under development through 2026."),
     ("Jul 30, 2026", "RCLCO ranks SeaFlower tied for 51st best-selling master-planned community in the U.S. with 198 contracts in the first half of 2026."),
-    ("Fall 2026", "The Garden Club and Publix scheduled to open; Village Center completion targeted for the fourth quarter of 2026."),
+    ("Oct 8, 2026", "The Fields at SeaFlower breaks ground. The developer reports 362 planned rental apartments and targets summer 2027 pre-leasing."),
+    ("Oct 22, 2026", "Publix opens at SeaFlower Village Center, at 7535 Cortez Road West."),
     ("About 2027", "Phase Two expected to begin, timing dependent on market conditions."),
 ]
 
@@ -83,11 +85,11 @@ GARDEN_CLUB = [
 VILLAGE_CENTER = {
     "developers": "CASTO and Redstone Investments (their third partnership); apartments by Bradenton's NDC Development",
     "size": "About 47 acres; roughly 140,000 sq ft of retail, dining and office in phase one (161,500 sq ft total leasable planned)",
-    "anchor": "Publix (about 50,000 sq ft) with a separate Publix Liquors, opening fall 2026",
+    "anchor": "Publix (50,325 sq ft) with adjacent Publix Liquors; the grocery store opened October 22, 2026",
     "tenants": ["Publix and Publix Liquors", "Dutch Bros Coffee (first in Manatee County)", "Whataburger", "Playa Bowls", "Potbelly Sandwich Works", "Dave's Hot Chicken", "Pecan Jacks", "Nothing Bundt Cakes", "PacDental / PDS Health", "Club Pilates", "Well Groomed Pets", "Glitz Nail Salon and Boutique", "Men's Luxe Barbershop", "PNC Bank", "Suncoast Credit Union", "Degree Wellness"],
     "apartments": "332 to 362 apartments (developer and CASTO figures differ)",
     "hotel": "120-room hotel in phase one (brand not announced); 250 rooms at buildout",
-    "timeline": "Groundbreaking September 2025; completion targeted for the fourth quarter of 2026",
+    "timeline": "Construction began in September 2025; individual tenants open on their own schedules",
 }
 
 HOA = {
@@ -96,7 +98,7 @@ HOA = {
     "portal": "https://icon.cincwebaxis.com/seaflower/home/",
     "fees": [("Single-family home", "$300.88 per month"), ("Townhome", "$308.43 per month"), ("Twin villa", "$327.70 per month")],
     "includes": "1-Gig fiber internet to each home, front and rear yard landscape maintenance, common areas, parks, trails and The Garden Club operations. Townhome and villa fees add exterior maintenance, insurance and reserves.",
-    "abated": "The clubhouse portion of the assessment is abated until The Garden Club is substantially complete, so expect the fee to step up after the fall 2026 opening.",
+    "abated": "The December 2025 information sheet tied clubhouse assessment abatement to substantial completion of The Garden Club. Confirm the current abatement and fee for the specific home.",
     "source": "2026 SeaFlower HOA and CDD Information Sheet dated Dec 8, 2025; David Weekley community pages ($300.88, front and rear lawn maintenance, excludes amenity fees)",
 }
 
@@ -107,7 +109,7 @@ CDD = {
     "site": "https://lakeflorescdd.net",
     "pays_for": "stormwater management, wetlands and conservation areas, the multi-modal trail, alleys and streetlights",
     "bonds": "Series 2023A-1 ($23,375,000, final maturity 2054), Series 2023A-2, and Series 2026 ($20,885,000 issued Feb 24, 2026 for Phase 1C)",
-    "om": "$402.29 per unit in FY2026; about $398 (Phases 1B and N1) or $371 (Phase 1C) in the proposed FY2027 budget",
+    "om": "$402.29 per unit in FY2026; about $398 (Phases 1B and N1) or $371 (Phase 1C) in the adopted FY2027 budget",
     "collection": "Billed on the Manatee County property-tax bill each November, with up to a 4% discount for early payment",
     "fy2026": [("Row Homes / townhomes", "$1,477.30"), ("Village Homes / twin villas", "$1,584.80"), ("Bungalow 42'", "$1,756.81"), ("Bungalow 45'", "$1,853.56"), ("Cottage 50'", "$2,014.81"), ("Classic 60'", "$2,337.31"), ("Estate 80'", "$2,982.32")],
     "fy2027": [
@@ -117,7 +119,7 @@ CDD = {
         ("Phase 1C", "42'", "$3,334.52"), ("Phase 1C", "45'", "$3,546.24"), ("Phase 1C", "50'", "$3,899.09"), ("Phase 1C", "60'", "$4,604.78"),
     ],
     "builder_quotes": "David Weekley quotes $2,095.84 per year (Bungalow) and $2,660.36 (Classic) on its pages, which line up with the Phase 1B2 45' and 60' figures plus a small difference.",
-    "source": "Lake Flores CDD FY2026 adopted budget and FY2027 proposed budget (lakeflorescdd.net); developer HOA/CDD information sheet dated Dec 8, 2025",
+    "source": "Lake Flores CDD FY2026 adopted budget and FY2027 adopted budget (lakeflorescdd.net); developer HOA/CDD information sheet dated Dec 8, 2025",
 }
 
 TAXES = {
@@ -163,7 +165,7 @@ SOURCES_COMMUNITY = [
     ("Strong demand drives expansion (784 of 1,063 lots released)", "https://seaflower.com/strong-demand-is-driving-expansion-at-seaflower-in-west-bradenton/", "Apr 10, 2026"),
     ("RCLCO mid-year 2026 rankings", "https://www.rclco.com/publication/the-top-selling-master-planned-communities-of-mid-year-2026/", "Jul 30, 2026"),
     ("WUSF: ADU rules at SeaFlower", "https://www.wusf.org/politics-issues/2026-02-05/granny-flats-bradenton-community-home-design-legislature-could-make-more-common", "Feb 5, 2026"),
-    ("Lake Flores CDD FY2027 proposed budget", "https://lakeflorescdd.net/_assets/documents/fy-2027/2027-LFCDD-budget-proposed.pdf", "May 2026"),
+    ("Lake Flores CDD FY2027 adopted budget", "https://lakeflorescdd.net/_assets/documents/fy-2027/2027-LFCDD-budget.pdf?v=1796702778#page=16", "FY2027"),
     ("Lake Flores CDD FY2026 adopted budget", "https://lakeflorescdd.net/_assets/documents/fy-2026/2026-LFCDD-budget.pdf", "2025"),
     ("SeaFlower HOA and CDD information sheet", "https://online.flippingbook.com/view/1053165353/1/", "Dec 8, 2025"),
     ("Pulse of Manatee: residents begin moving in", "https://www.pulseofmanatee.com/p/residents-begin-moving-into-seaflower", "Nov 3, 2025"),

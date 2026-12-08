@@ -113,7 +113,7 @@ def pages():
     document.getElementById('match-title').textContent = names.join(' + ');
     document.getElementById('match-sub').textContent = m.map(function(s){ return B[s].short + ': ' + B[s].price; }).join(' · ');
     var full = [];
-    m.forEach(function(s){ full.push('<b>' + B[s].name + '</b>: ' + B[s].plans + ' plans, ' + B[s].sqft + ' sq ft, ' + B[s].lots + ' lots, ' + B[s].qmi + ' quick move-ins listed. <a href="' + B[s].url + '">Profile</a>'); });
+    m.forEach(function(s){ full.push('<b>' + B[s].name + '</b>: ' + B[s].plans + ' plans, ' + B[s].sqft + ' sq ft, ' + B[s].lots + ' lots, ' + B[s].qmi + ' priced quick move-ins shown. <a href="' + B[s].url + '">Profile</a>'); });
     full.push('<b>Estimated monthly at ' + money(price) + '</b>: about ' + money(monthly) + ' with 20%% down at 6.5%%, taxes at full value, HOA ' + money(hoa) + ', CDD about ' + money(cdd) + '/yr and insurance estimated.');
     var notes = { beach: 'Beach note: 3.2 miles to the sand, 8 minutes to Bradenton Beach off-peak; in season go before 10 a.m. or after 1:30 p.m.', cost: 'Cost note: Phase 1B lots carry a lower CDD than Phase 1C for the same width; ask which phase before you compare two lots.', yard: 'Yard note: 50\\' and 60\\' front-garage lots (Cardel, Pulte) give the deepest back yards and the easiest pool; rear-load lots trade yard for porch.', adu: 'ADU note: Cardel garage suites, Pulte\\'s Mabel II and Issa\\'s garage-apartment plans are the built-in options; one year owner occupancy before renting.', movein: 'Move-in note: 35 quick move-in homes were listed on ' + '%s' + '; the biggest discounts and rate buydowns are on inventory past its ready date.' };
     full.push(notes[answers.priority] || notes.cost);

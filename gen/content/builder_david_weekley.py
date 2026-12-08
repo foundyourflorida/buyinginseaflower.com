@@ -234,51 +234,18 @@ BUILDER = {
             ],
         },
     ],
+    "qmi_verified": "2026-12-08",
+    "qmi_note": 'See the builder’s Bungalow and Classic collection pages for inventory not shown.',
     "quick_move_ins": [
-        {
-            "plan": "The Malone (Plan #B137)",
-            "address": "7949 Reflection Parkway, Bradenton, FL 34210",
-            "price": "$584,990",
-            "sqft": "1,615",
-            "beds": "2",
-            "baths": "2",
-            "garage": "2-car",
-            "ready": "Ready 10/14/2026",
-            "url": "https://www.davidweekleyhomes.com/homes-ready-soon/fl/sarasota/bradenton/seaflower-bungalow-homes/39470057",
-        },
-        {
-            "plan": "The Bellmeade (Plan #B138)",
-            "address": "7941 Reflection Parkway, Bradenton, FL 34210",
-            "price": "$574,990",
-            "sqft": "1,839",
-            "beds": "3",
-            "baths": "2",
-            "garage": "2-car",
-            "ready": "Ready 1/25/2027",
-            "url": "https://www.davidweekleyhomes.com/homes-ready-soon/fl/sarasota/bradenton/seaflower-bungalow-homes/39470060",
-        },
-        {
-            "plan": "The Ambrosia (Plan #A489)",
-            "address": "7937 Reflection Parkway, Bradenton, FL 34210",
-            "price": "$599,990",
-            "sqft": "1,958",
-            "beds": "3",
-            "baths": "2",
-            "garage": "2-car",
-            "ready": "Ready 1/8/2027",
-            "url": "https://www.davidweekleyhomes.com/homes-ready-soon/fl/sarasota/bradenton/seaflower-bungalow-homes/39470061",
-        },
-        {
-            "plan": "The Rubytail (Plan #F058)",
-            "address": "8202 Merritt Avenue, Bradenton, FL 34210",
-            "price": "$882,990",
-            "sqft": "2,850",
-            "beds": "4",
-            "baths": "3 full, 1 half",
-            "garage": "2-car",
-            "ready": "Ready 11/9/2026",
-            "url": "https://www.davidweekleyhomes.com/homes-ready-soon/fl/sarasota/bradenton/seaflower-classic-homes/39480039",
-        },
+        {'plan': 'The Rubytail',
+         'address': '4807 Southampton Street, Bradenton, FL 34210',
+         'price': '$1,077,365',
+         'sqft': '2,850',
+         'beds': '4',
+         'baths': '3.5',
+         'garage': '2-car',
+         'ready': 'Est. Apr 6, 2027',
+         'url': 'https://www.davidweekleyhomes.com/homes-ready-soon/fl/sarasota/bradenton/seaflower-classic-homes/39480055'},
     ],
     "sales_office": {
         "address": "7635 Addison Ave., Bradenton, FL 34210",
@@ -453,8 +420,7 @@ BUILDER = {
         "DWH's FAQ: 'most new homes take several months from the start of construction to "
         "completion,' with the home team providing estimated timelines early; buyers meet their "
         "Personal Builder at the Pre-Construction Meeting, with a pre-drywall walk and final "
-        "orientation. Quick move-in 'Ready' dates observed on 2026-09-03 run from 10/14/2026 to "
-        "1/25/2027, i.e., homes now under construction are scheduled roughly 1.5–5 months out."
+        "orientation. See the current quick move-in listing for its estimated ready date."
     ),
     "construction": (
         "unverified — concrete-block construction, impact-rated glass, finished-floor elevation and "

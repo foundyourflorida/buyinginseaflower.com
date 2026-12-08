@@ -66,7 +66,7 @@ def pages():
 </div></section>
 
 <section class="section section--flush-top reveal" id="at-a-glance"><div class="container">
-  {fact_strip([("1,175", "acres", "former flower farm"), ("1,063", "Phase One homes", "on 400 acres"), ("~4,000", "homes at buildout", "plus 600 apartments"), ("3.2", "miles to the beach", "per the site plan"), ("5", "builders", "$400s to $1.5M+"), ("Fall 2026", "Garden Club opens", "Publix too")])}
+  {fact_strip([("1,175", "acres", "former flower farm"), ("1,063", "Phase One homes", "on 400 acres"), ("~4,000", "homes at buildout", "plus 600 apartments"), ("3.2", "miles to the beach", "per the site plan"), ("5", "builders", "$400s to $1.5M+"), ("Oct 22", "Publix opened", "at the Village Center in 2026")])}
 </div></section>
 
 <section class="section reveal"><div class="container"><div class="grid grid-sidebar">
@@ -89,16 +89,17 @@ def pages():
 
     <h2 id="amenities" style="margin-top:2.2em">The Garden Club, Lake Flores and the trail</h2>
     {photo_grid(["resort-pool", "fitness-center", "plumeria-hall", "gathering-hall", "fitness-studio"], ["The Garden Club resort pool on Lake Flores", "The fitness center", "Plumeria Hall, the resident lounge", "The Gathering Hall for events and clubs", "Fitness studio opening onto the lawn"])}
-    <p class="lead">The Garden Club is the resident-only amenity campus designed by LRK on the shore of the 25-acre Lake Flores Park. It broke ground July 9, 2025 and is scheduled to open in fall 2026. An Art of Living Director programs the calendar.</p>
+    <p class="lead">The Garden Club is the resident-only amenity campus designed by LRK on the shore of the 25-acre Lake Flores Park. It broke ground July 9, 2025. Check with the developer for the current opening and resident access schedule. An Art of Living Director programs the calendar.</p>
     <div class="amenity-list">{amen}</div>
     <p style="margin-top:18px">Around it: the {esc(F.COMMUNITY['lake'])}, the {esc(F.COMMUNITY['trail'])}, a nature trail through the wetland and upland preserves, two dog parks, pocket parks and a village green. The trail is maintained by the community development district; the Garden Club by the HOA.</p>
-    {callout("The clubhouse portion of the HOA assessment is abated until The Garden Club is substantially complete. Budget for the monthly fee to step up after opening. Details on the <a href='/costs/'>costs and fees page</a>.", "info", "Fee note")}
+    {callout("The December 2025 HOA sheet tied the clubhouse fee abatement to substantial completion. Confirm whether it still applies to the home you are considering. Details on the <a href='/costs/'>costs and fees page</a>.", "info", "Fee note")}
 
     <h2 id="village-center" style="margin-top:2.2em">SeaFlower Village Center</h2>
     {photo_banner("event-lawn-evening", "The event lawn at dusk (rendering courtesy of the developer)")}
     <p class="lead">{esc(F.VILLAGE_CENTER['size'])}, developed by {esc(F.VILLAGE_CENTER['developers'])}. Anchored by {esc(F.VILLAGE_CENTER['anchor'])}. {esc(F.VILLAGE_CENTER['timeline'])}.</p>
     <div class="tenant-chips">{tenants}</div>
     <p class="note" style="margin-top:12px">Also planned: {esc(F.VILLAGE_CENTER['apartments'])}; {esc(F.VILLAGE_CENTER['hotel'])}. Tenant list as announced by the developer and CASTO; openings are staggered.</p>
+    <p class="note">Sources: <a href="https://corporate.publix.com/newsroom/news-stories/10222026---publix-opens-new-store-in-bradenton-florida">Publix opening</a> and <a href="https://seaflower.com/ndc-construction-launches-multifamily-project-at-seaflower-florida/">The Fields groundbreaking</a>.</p>
 
     <h2 id="timeline" style="margin-top:2.2em">Timeline: built, building, coming</h2>
     <ol class="timeline">{timeline}</ol>
@@ -133,6 +134,6 @@ def pages():
               {"@type": "WebPage", "@id": SITE["domain"] + "/community/#page", "url": SITE["domain"] + "/community/", "name": "SeaFlower community guide", "about": {"@id": SITE["domain"] + "/#seaflower"}, "dateModified": F.AS_OF_ISO, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".speakable"]}}]
     return [dict(
         path="/community/", title="SeaFlower Bradenton Community Guide: Master Plan, Amenities, Village Center and Rules",
-        description="What SeaFlower in Bradenton actually is: 1,175 acres, 1,063 Phase One homes, The Garden Club opening fall 2026, the Lake Flores golf-cart trail, the Publix-anchored Village Center, plus rules on gates, golf carts, ADUs and rentals. Verified Sept 2026.",
+        description="What SeaFlower in Bradenton actually is: 1,175 acres, 1,063 Phase One homes, the planned Garden Club amenities, the Lake Flores golf-cart trail, the Publix-anchored Village Center, plus rules on gates, golf carts, ADUs and rentals. Verified Sept 2026.",
         body=body, schema=schema, priority="0.9", changefreq="weekly", nav="/community/",
     )]
