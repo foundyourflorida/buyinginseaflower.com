@@ -68,7 +68,7 @@ BUILDER = {
                 },
                 {
                     "name": "Marina",
-                    "price": "$709,990",
+                    "price": "$699,990",
                     "sqft": "2,614",
                     "stories": "2 (inferred; Upper Floor tab holds primary bedroom and laundry)",
                     "beds": "4–5",
@@ -294,6 +294,7 @@ BUILDER = {
             ],
         },
     ],
+    "base_price_update": "Dec 9, 2026 (Marina)",
     "qmi_verified": "2026-12-08",
     "quick_move_ins": [
         {

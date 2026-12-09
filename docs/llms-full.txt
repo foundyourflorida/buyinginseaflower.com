@@ -98,7 +98,7 @@ Independent buyer’s guide · Bradenton, Florida
 
  Builder Product Lots Sq ft Starting price 
  M/I Homes Townhomes (Row Homes) and twin villas (Village Homes) Attached, Phase N1 1,486–2,406 Priced from $399,999 
- Pulte Homes Single-family in the Scenic, Veranda and Distinctive series 42' to 50' 1,405–2,369+ From $404,990 
+ Pulte Homes Single-family in the Scenic, Veranda and Distinctive series 42' to 50' 1,405–2,369+ From $409,990
  David Weekley Homes Bungalow Homes (rear-load) and Classic Homes 45' and 60' 1,615–3,777 From the $500s (Bungalow) and the $600s (Classic) 
  Cardel Homes Cottage and Classic single-family, natural gas, ADU options 50' and 60' 1,909–3,122 From the $500s 
  Issa Homes Estate homes on lakefront lots 80' 2,905–3,474+ From $1,250,000, excluding homesite premium 
@@ -655,7 +655,7 @@ Home
  Five builders, one community: how they actually compare 
 
  Five builders sell new homes in SeaFlower:
- M/I Homes (townhomes and twin villas from $399,999), Pulte Homes (single-family from $404,990), David Weekley Homes (Bungalow homes from the $500s and Classic homes from the $600s), Cardel Homes (Cottage and Classic homes from the $500s) and Issa Homes (estate homes from $1,250,000 excluding homesite premium). Together they offer more than 60 floor plans from 1,486 to about 3,800 square feet. Verified September 3, 2026.
+ M/I Homes (townhomes and twin villas from $399,999), Pulte Homes (single-family from $409,990), David Weekley Homes (Bungalow homes from the $500s and Classic homes from the $600s), Cardel Homes (Cottage and Classic homes from the $500s) and Issa Homes (estate homes from $1,250,000 excluding homesite premium). Together they offer more than 60 floor plans from 1,486 to about 3,800 square feet. Builder overview from September 3, 2026; Pulte’s starting price updated Dec 9, 2026.
 
  Updated September 3, 2026 Two of these five builders I worked for directly. 
 
@@ -665,12 +665,12 @@ Home
 
  Builder Tier Product Lots Sq ft Beds Starting price (as phrased) 
  M/I Homes Entry Townhomes (Row Homes) and twin villas (Village Homes) Attached, Phase N1 1,486–2,406 2–3 Priced from $399,999 
- Pulte Homes Entry to mid Single-family in the Scenic, Veranda and Distinctive series 42' to 50' 1,405–2,369+ 2–5 From $404,990 
+ Pulte Homes Entry to mid Single-family in the Scenic, Veranda and Distinctive series 42' to 50' 1,405–2,369+ 2–5 From $409,990
  David Weekley Homes Mid Bungalow Homes (rear-load) and Classic Homes 45' and 60' 1,615–3,777 2–5 From the $500s (Bungalow) and the $600s (Classic) 
  Cardel Homes Upper Cottage and Classic single-family, natural gas, ADU options 50' and 60' 1,909–3,122 3–5 From the $500s 
  Issa Homes Estate Estate homes on lakefront lots 80' 2,905–3,474+ 3–5 From $1,250,000, excluding homesite premium 
 
- Prices as published by each builder on September 3, 2026. Exclude lot premiums and options. Click a builder for plans, quick move-ins, incentives and watch-outs.
+ Starting prices from the September 3, 2026 survey; Pulte updated Dec 9, 2026. Exclude lot premiums and options. Click a builder for plans, quick move-ins, incentives and watch-outs.
 
  Entry tier · Attached, Phase N1
  M/I Homes
@@ -679,7 +679,7 @@ Home
  Full profile Entry to mid tier · 42' to 50'
  Pulte Homes
  Single-family in the Scenic, Veranda and Distinctive series. 1,405–2,369+ sq ft, 2–5 bedrooms.
- From $404,990
+ From $409,990
  Full profile Mid tier · 45' and 60'
  David Weekley Homes
  Bungalow Homes (rear-load) and Classic Homes. 1,615–3,777 sq ft, 2–5 bedrooms.
@@ -716,7 +716,7 @@ Home
  FAQ
  Builder questions, answered
 
- Which SeaFlower builder is the least expensive? M/I Homes, with townhomes and twin villas priced from $399,999, followed closely by Pulte's Scenic series from $404,990. Both are attached or compact detached products; the least expensive detached single-family homes are Pulte's.
+ Which SeaFlower builder is the least expensive? M/I Homes, with townhomes and twin villas priced from $399,999, followed closely by Pulte's Scenic series from $409,990. Both are attached or compact detached products; the least expensive detached single-family homes are Pulte's.
 
  Which builder has the most expensive homes? Issa Homes. Its estate homes on 80-foot lakefront lots start from $1,250,000 excluding the homesite premium, and its quick move-in homes were listed above $1.5 million in September 2026.
 
@@ -750,7 +750,7 @@ Home
  M/I Homes at SeaFlower: plans, prices and what to know before you sign 
 
  M/I Homes builds Townhomes (Row Homes) and twin villas (Village Homes) in SeaFlower, priced from $399,999.
- 5 floor plans on Attached, Phase N1 lots, 1,486–2,406 square feet, 2–3 bedrooms, 6 priced quick move-ins shown here. Sales office at 8015 SeaFlower Parkway, Bradenton, Florida 34210 (Bay Harbor model). Verified Sep 3, 2026.
+ 5 floor plans on Attached, Phase N1 lots, 1,486–2,406 square feet, 2–3 bedrooms, 6 priced quick move-ins shown here. Sales office at 8015 SeaFlower Parkway, Bradenton, Florida 34210 (Bay Harbor model). Profile checked Sep 3, 2026.
 
  Updated Sep 3, 2026 Builder’s SeaFlower page 
 
@@ -770,7 +770,7 @@ Home
 
  6
  priced homes shown
- checked Dec 8, 2026
+ checked Dec 9, 2026
 
  2–3
  bedrooms
@@ -802,13 +802,13 @@ Home
 
  Plan Address Price Sq ft Beds / baths Status 
  Bay Harbor, Coastal Scheme 2 4414 Sunset Garden St $415,999 1,706 3 / 2.5 Move-in ready listing
- Bay Harbor, Coastal Scheme 2 4444 Westlake St $459,999 1,698 3 / 2.5 Est. Feb 15, 2027 listing
+ Bay Harbor, Coastal Scheme 2 4444 Westlake St $459,999 1,698 3 / 2.5 Est. Feb 21, 2027 listing
  Annapolis 4454 Sunset Garden St $567,999 2,406 3 / 2.5 Move-in ready listing
  Annapolis 8221 Seaflower Pkwy $569,999 2,406 3 / 2.5 Move-in ready listing
  Annapolis 4422 Sunset Garden St $567,999 2,406 3 / 2.5 Move-in ready listing
  Annapolis 4418 Sunset Garden St $579,999 2,406 3 / 3 Move-in ready listing
 
- Public listings checked Dec 8, 2026. Inventory and pricing can change. These are townhomes with a public listing that could be reconfirmed. Check M/I directly for villas and any listings not shown.
+ Public listings checked Dec 9, 2026. Inventory and pricing can change. These are townhomes with a public listing that could be reconfirmed. Check M/I directly for villas and any listings not shown.
 
  Model homes and sales office
 
@@ -823,6 +823,8 @@ Home
 
  Incentives and promotions
 
+ Active Holiday of Homes (Sarasota-area promotion) (as of 2026-12-09)
+ SeaFlower is listed in the division campaign. For select quick move-ins that can close by Dec 31, 2026, M/I advertises up to $160,000 off on new contracts and up to $10,000 in closing-cost help with M/I Financial, subject to loan and community caps. Amounts vary by home; no SeaFlower lot or amount is confirmed. No other offers, cancellations, rewrites or transfers. source
  Expired Summer Savings in SeaFlower (as of 2026-09-03)
  "Make your move this summer and choose your own savings." Valid on contracts written between July 1, 2026 and September 15, 2026 on select townhomes. End-unit townhomes: choose "Free Screened Lanai" OR "Below-Market Rate" OR "Up to $10,000 in Closing Costs"; interior-unit townhomes: "Free Courtyard Grill" OR "Below-Market Rate" OR "Up to $10,000 in Clos source 
  Expired 4.875% rate / 5.644% APR FHA 30-year fixed (Summer 2026 Fixed FHA Rate) (as of 2026-09-03)
@@ -951,7 +953,7 @@ Home
  Book a free call Or text 716-949-5557 
 
  Compare with
- Pulte Homes $404,990+ (base plans "Starting From" $404,990–$ 
+ Pulte Homes $409,990+ (base plans "Starting From" $409,990–$
  David Weekley Homes From the $500s (Bungalow Homes) and from the $60 
  Cardel Homes From the $500s 
  Issa Homes Estate Homes starting from $1,250,000, excluding 
@@ -968,7 +970,7 @@ Home
 # Pulte Homes at SeaFlower: Plans, Prices, Lot Sizes and Incentives (Sept 2026)
 
 URL: https://buyinginseaflower.com/builders/pulte-homes/
-Pulte Homes at SeaFlower, Bradenton: $404,990+. 13 floor plans, 1,405–2,369 sq ft, 7 priced quick move-ins shown, model address, fees as quoted, incentives and watch-outs from a former builder insider.
+Pulte Homes at SeaFlower, Bradenton: $409,990+. 13 floor plans, 1,405–2,369 sq ft, 7 priced quick move-ins shown, model address, fees as quoted, incentives and watch-outs from a former builder insider.
 
 Home 
  Builders 
@@ -978,14 +980,14 @@ Home
 
  Pulte Homes at SeaFlower: plans, prices and what to know before you sign 
 
- Pulte Homes builds Single-family in the Scenic, Veranda and Distinctive series in SeaFlower, from $404,990.
- 13 floor plans on 42' to 50' lots, 1,405–2,369+ square feet, 2–5 bedrooms, 7 priced quick move-ins shown here. Sales office at 7634 Addison Avenue. Verified Sep 3, 2026.
+ Pulte Homes builds Single-family in the Scenic, Veranda and Distinctive series in SeaFlower, from $409,990.
+ 13 floor plans on 42' to 50' lots, 1,405–2,369+ square feet, 2–5 bedrooms, 7 priced quick move-ins shown here. Sales office at 7634 Addison Avenue. Profile checked Sep 3, 2026.
 
  Updated Sep 3, 2026 Builder’s SeaFlower page 
 
  Independent buyer’s guide, not the developer’s or any builder’s site. Figures are as published on the dates noted and must be verified with the builder. Developer’s official site . Builder names are used to identify the builder only; plan and price data are quoted from the builder's public pages and belong to the builder.
 
- $404,990+
+ $409,990+
  starting price
  as phrased by builder
 
@@ -1014,19 +1016,20 @@ Home
 
  Base prices as published by Pulte Homes on Sep 3, 2026. They exclude the lot premium, structural options and design selections. Square footage can vary by elevation and options.
 
- Scenic · unverified · $404,990+ 
- 4 plans on unverified homesites, $404,990+. Base prices as published by the builder; collection page .
+ Base prices updated Dec 9, 2026.
+ Scenic · unverified · $409,990+
+ 4 plans on unverified homesites, $409,990+. Base prices as published by the builder; collection page .
  Plan Base price Sq ft Stories Beds Baths Garage 
- Contour Formal entry, and stunning kitchen which features a large … $404,990 1,405+ 1 2 2 2-car Plan 
- Flagstone Versatile flex room offers the flexibility of a den, home … $429,990 1,518+ 1 2–3 2 + 0–1 half 2-car Plan 
- Hallmark Flex room off of the café can be an office or den $429,990 1,655+ 1 2–3 2 2-car Plan 
- Seaport Private downstairs owners suite and two additional upstair… $480,990 2,060 2 3 2 + 1 half 2-car Plan 
+ Contour Formal entry, and stunning kitchen which features a large … $409,990 1,405+ 1 2 2 2-car Plan
+ Flagstone Versatile flex room offers the flexibility of a den, home … $434,990 1,518+ 1 2–3 2 + 0–1 half 2-car Plan
+ Hallmark Flex room off of the café can be an office or den $434,990 1,655+ 1 2–3 2 2-car Plan
+ Seaport Private downstairs owners suite and two additional upstair… $485,990 2,060 2 3 2 + 1 half 2-car Plan
 
  Veranda · unverified · $439,990+ 
  4 plans on unverified homesites, $439,990+. Base prices as published by the builder; collection page .
  Plan Base price Sq ft Stories Beds Baths Garage 
  Beacon II Brand new Beacon II floorplan; flex room as an office or a… $439,990 1,648 1 3 2 2-car Plan 
- Dylan II One-story Veranda plan with rear garage; one quick move-in… $450,990 1,715 1 3–4 2 2-car Plan 
+ Dylan II One-story Veranda plan with rear garage $450,990 1,715 1 3–4 2 2-car Plan
  Kelsey II Second story features a spacious loft with ample storage w… $479,990 2,006+ 2 3–4 2 + 1 half 2-car Plan 
  Mabel II Upstairs the spacious loft can be utilized as a playroom o… $549,990 2,341+ 2 4 3 2-car Plan 
 
@@ -1036,12 +1039,12 @@ Home
  Arbordale II Spacious open concept kitchen, café, and gathering room; o… $514,990 1,980+ 1 3 2 2-car Plan 
  Mabel II with ADU Pulte: Mabel II home design features 4 bedrooms, 3 baths, … $641,990 2,341+ 2 5 4 2-car Plan 
 
- Distinctive · unverified · $579,990+ 
- 3 plans on unverified homesites, $579,990+. Base prices as published by the builder; collection page .
+ Distinctive · unverified · $583,990+
+ 3 plans on unverified homesites, $583,990+. Base prices as published by the builder; collection page .
  Plan Base price Sq ft Stories Beds Baths Garage 
- Coral Versatile floor plan accommodating 2-3 bedrooms; open kitc… $579,990 1,935 1 2–3 2 2-car Plan 
- Prestige Dual walk-in closets in the owners suite and a private en … $599,990 2,080+ 1 2–3 2 + 1 half 2-car Plan 
- Burbank Flex room and a private Owners Suite on the first floor $639,990 2,369+ 2 3–4 2–3 + 1 half 2-car Plan 
+ Coral Versatile floor plan accommodating 2-3 bedrooms; open kitc… $583,990 1,935 1 2–3 2 2-car Plan
+ Prestige Dual walk-in closets in the owners suite and a private en … $603,990 2,080+ 1 2–3 2 + 1 half 2-car Plan
+ Burbank Flex room and a private Owners Suite on the first floor $643,990 2,369+ 2 3–4 2–3 + 1 half 2-car Plan
 
  Quick move-in homes
 
@@ -1121,7 +1124,7 @@ Home
  HOA dues and any CDD are not published by Pulte; the "$899.34+/quarterly" figure comes from a third-party aggregator — confirm dues, CDD and any capital contribution with the sales team before contracting.
  Builder Forward Commitment rate offers require financing through Pulte Mortgage and closing by a specified date; you are not required to use Pulte Mortgage to buy, and the advertised rates assume a 780 FICO.
  The builder may change completion dates. Verify what taxes, insurance and HOA dues are included in an illustrative payment.
- Prices are moving: seaflower.com quoted a $399,990 "from" price in March 2026 versus $404,990 on pulte.com today, and three QMIs were just cut $10,000–$10,500 — re-check pulte.com before relying on any figure.
+ Prices can change. Pulte advertised Scenic base plans from $409,990 on December 9, 2026. Compare a base plan and a listed inventory home separately.
  If you plan to rent the ADU on a Mabel II with ADU, the developer HOA requires one year of owner occupancy first and a six-month minimum lease.
 
  Schools as listed by the builder
@@ -1226,7 +1229,7 @@ Home
  David Weekley Homes at SeaFlower: plans, prices and what to know before you sign 
 
  David Weekley Homes builds Bungalow Homes (rear-load) and Classic Homes in SeaFlower, from the $500s (Bungalow) and the $600s (Classic).
- 12 floor plans on 45' and 60' lots, 1,615–3,777 square feet, 2–5 bedrooms, 1 priced quick move-ins shown here. Sales office at 7635 Addison Ave. Verified Sep 3, 2026.
+ 12 floor plans on 45' and 60' lots, 1,615–3,777 square feet, 2–5 bedrooms, 1 priced quick move-ins shown here. Sales office at 7635 Addison Ave. Profile checked Sep 3, 2026.
 
  Updated Sep 3, 2026 Builder’s SeaFlower page 
 
@@ -1246,7 +1249,7 @@ Home
 
  1
  priced homes shown
- checked Dec 8, 2026
+ checked Dec 9, 2026
 
  2–5
  bedrooms
@@ -1284,9 +1287,9 @@ Home
  Quick move-in homes
 
  Plan Address Price Sq ft Beds / baths Status 
- The Rubytail 4807 Southampton Street $1,077,365 2,850 4 / 3.5 Est. Apr 6, 2027 listing
+ The Rubytail 4807 Southampton Street $1,076,990 2,850 4 / 3.5 Est. Apr 6, 2027 listing
 
- Public listings checked Dec 8, 2026. Inventory and pricing can change. See the builder’s Bungalow and Classic collection pages for inventory not shown.
+ Public listings checked Dec 9, 2026. Inventory and pricing can change. See the builder’s Bungalow and Classic collection pages for inventory not shown.
 
  Model homes and sales office
 
@@ -1433,7 +1436,7 @@ Home
 
  Compare with
  M/I Homes Priced from: $399,999 
- Pulte Homes $404,990+ (base plans "Starting From" $404,990–$ 
+ Pulte Homes $409,990+ (base plans "Starting From" $409,990–$
  Cardel Homes From the $500s 
  Issa Homes Estate Homes starting from $1,250,000, excluding 
  All plans side by side 
@@ -1460,7 +1463,7 @@ Home
  Cardel Homes at SeaFlower: plans, prices and what to know before you sign 
 
  Cardel Homes builds Cottage and Classic single-family, natural gas, ADU options in SeaFlower, from the $500s.
- 19 floor plans on 50' and 60' lots, 1,909–3,122 square feet, 3–5 bedrooms, 2 priced quick move-ins shown here. Sales office at 4521 Flower Fields Trail (Daybreak model). Verified Sep 3, 2026.
+ 19 floor plans on 50' and 60' lots, 1,909–3,122 square feet, 3–5 bedrooms, 2 priced quick move-ins shown here. Sales office at 4521 Flower Fields Trail (Daybreak model). Profile checked Sep 3, 2026.
 
  Updated Sep 3, 2026 Builder’s SeaFlower page 
 
@@ -1495,13 +1498,14 @@ Home
 
  Base prices as published by Cardel Homes on Sep 3, 2026. They exclude the lot premium, structural options and design selections. Square footage can vary by elevation and options.
 
+ Base prices updated Dec 9, 2026 (Marina).
  Cottage Homes – 50' front garage · 50' · Starting from $579,990 
  4 plans on 50' homesites, starting from $579,990. Base prices as published by the builder; collection page .
  Plan Base price Sq ft Stories Beds Baths Garage 
  Lido Lowest-priced Cardel plan at SeaFlower $579,990 1,909 1 3–4 2 2-car front Plan 
  Coral MODEL HOME at 7636 Highgrove Ave $598,990 2,048 1 3–4 2–3 2-car front Plan 
  Coquina Bonus room; option Fourth Bedroom With Bath Replaces Bonus… $619,990 2,245 1 3–4 2–3 2-car front Plan 
- Marina Largest Cottage front-garage plan; a true two-story with p… $709,990 2,614 2 4–5 3.5–4 + 0–1 half 2-car front Plan 
+ Marina Largest Cottage front-garage plan; a true two-story with p… $699,990 2,614 2 4–5 3.5–4 + 0–1 half 2-car front Plan
 
  Cottage Homes – 50' rear garage · 50' · Starting from $589,990 
  5 plans on 50' homesites, starting from $589,990. Base prices as published by the builder; collection page .
@@ -1678,7 +1682,7 @@ Home
 
  Compare with
  M/I Homes Priced from: $399,999 
- Pulte Homes $404,990+ (base plans "Starting From" $404,990–$ 
+ Pulte Homes $409,990+ (base plans "Starting From" $409,990–$
  David Weekley Homes From the $500s (Bungalow Homes) and from the $60 
  Issa Homes Estate Homes starting from $1,250,000, excluding 
  All plans side by side 
@@ -1705,7 +1709,7 @@ Home
  Issa Homes at SeaFlower: plans, prices and what to know before you sign 
 
  Issa Homes builds Estate homes on lakefront lots in SeaFlower, from $1,250,000, excluding homesite premium.
- 13 floor plans on 80' lots, 2,905–3,474+ square feet, 3–4 (5 with garage apartment) bedrooms, 0 priced quick move-ins shown here. Sales office at SeaFlower Welcome Center, 4505 Flower Fields Trail (Hemingway model: 4515 Westlake Street). Verified Sep 3, 2026.
+ 13 floor plans on 80' lots, 2,905–3,474+ square feet, 3–4 (5 with garage apartment) bedrooms, 0 priced quick move-ins shown here. Sales office at SeaFlower Welcome Center, 4505 Flower Fields Trail (Hemingway model: 4515 Westlake Street). Profile checked Sep 3, 2026.
 
  Updated Sep 3, 2026 Builder’s SeaFlower page 
 
@@ -1898,7 +1902,7 @@ Home
 
  Compare with
  M/I Homes Priced from: $399,999 
- Pulte Homes $404,990+ (base plans "Starting From" $404,990–$ 
+ Pulte Homes $409,990+ (base plans "Starting From" $409,990–$
  David Weekley Homes From the $500s (Bungalow Homes) and from the $60 
  Cardel Homes From the $500s 
  All plans side by side 
@@ -1923,7 +1927,7 @@ Home
 
  Every SeaFlower floor plan and price, side by side 
 
- SeaFlower offers 62 floor plans from five builders, from about 1,405 to 4,523 square feet, with published base prices from $404,990 to $811,990.
+ SeaFlower offers 62 floor plans from five builders, from about 1,405 to 4,523 square feet, with published base prices from $409,990 to $811,990.
  Issa Homes estate plans are priced on request above $1.25 million. 16 verified priced quick move-ins are shown below. Every price below is quoted exactly as the builder publishes it and excludes lot premiums, options and closing costs.
 
  Updated September 3, 2026 Sortable. Filter by builder. 
@@ -1944,19 +1948,19 @@ Home
  M/I Homes Carmel Townhome 22' and 28' 1,694 2 3 2 + 1½ 2-car rear loa On request plan 
  M/I Homes Bay Harbor Townhome 22' and 28' 1,698 2 3 2 + 1½ 2-car rear loa On request plan 
  M/I Homes Annapolis Townhome 22' and 28' 2,406 2 3 + loft 2 + 1½ 2-car rear loa On request plan 
- Pulte Contour Scenic — 1,405+ 1 2 2 2-car $404,990 plan 
- Pulte Flagstone Scenic — 1,518+ 1 2–3 2 + 0–1½ 2-car $429,990 plan 
- Pulte Hallmark Scenic — 1,655+ 1 2–3 2 2-car $429,990 plan 
- Pulte Seaport Scenic — 2,060 2 3 2 + 1½ 2-car $480,990 plan 
+ Pulte Contour Scenic — 1,405+ 1 2 2 2-car $409,990 plan
+ Pulte Flagstone Scenic — 1,518+ 1 2–3 2 + 0–1½ 2-car $434,990 plan
+ Pulte Hallmark Scenic — 1,655+ 1 2–3 2 2-car $434,990 plan
+ Pulte Seaport Scenic — 2,060 2 3 2 + 1½ 2-car $485,990 plan
  Pulte Beacon II Veranda — 1,648 1 3 2 2-car $439,990 plan 
  Pulte Dylan II Veranda — 1,715 1 3–4 2 2-car $450,990 plan 
  Pulte Kelsey II Veranda — 2,006+ 2 3–4 2 + 1½ 2-car $479,990 plan 
  Pulte Mabel II Veranda — 2,341+ 2 4 3 2-car $549,990 plan 
  Pulte Arbordale II Front Porch — 1,980+ 1 3 2 2-car $514,990 plan 
  Pulte Mabel II with ADU Front Porch — 2,341+ 2 5 4 2-car $641,990 plan 
- Pulte Coral Distinctive — 1,935 1 2–3 2 2-car $579,990 plan 
- Pulte Prestige Distinctive — 2,080+ 1 2–3 2 + 1½ 2-car $599,990 plan 
- Pulte Burbank Distinctive — 2,369+ 2 3–4 2–3 + 1½ 2-car $639,990 plan 
+ Pulte Coral Distinctive — 1,935 1 2–3 2 2-car $583,990 plan
+ Pulte Prestige Distinctive — 2,080+ 1 2–3 2 + 1½ 2-car $603,990 plan
+ Pulte Burbank Distinctive — 2,369+ 2 3–4 2–3 + 1½ 2-car $643,990 plan
  David Weekley The Malone Bungalow 45' 1,615 1 2–3 2 2-car $469,990 plan 
  David Weekley The Bellmeade Bungalow 45' 1,791–1,839 1 3 2 2–3 car $485,990 plan 
  David Weekley The Ambrosia Bungalow 45' 1,958 1 3 2 2-car $507,990 plan 
@@ -1972,7 +1976,7 @@ Home
  Cardel Lido Cottage 50' front 50' 1,909 1 3–4 2 2-car front $579,990 plan 
  Cardel Coral Cottage 50' front 50' 2,048 1 3–4 2–3 2-car front $598,990 plan 
  Cardel Coquina Cottage 50' front 50' 2,245 1 3–4 2–3 2-car front $619,990 plan 
- Cardel Marina Cottage 50' front 50' 2,614 2 4–5 3.5–4 + 0–1½ 2-car front $709,990 plan 
+ Cardel Marina Cottage 50' front 50' 2,614 2 4–5 3.5–4 + 0–1½ 2-car front $699,990 plan
  Cardel Bora Cottage 50' rear 50' 1,900 1 3–4 2–3 2-car rear $589,990 plan 
  Cardel Westerly Cottage 50' rear 50' 2,014 1 4–5 2–4 2-car rear $604,990 plan 
  Cardel Bali Cottage 50' rear 50' 2,241 1 3–4 3–4 2-car rear $609,990 plan 
@@ -2002,7 +2006,7 @@ Home
  Issa Palm Beach The Preserve 80' unverified — — — + —½ — On request plan 
  Issa Sanibel The Preserve 80' unverified — — — + —½ — On request plan 
 
- Click a column heading to sort. 62 plans as published by the builders on September 3, 2026; base prices exclude lot premiums and options. Square footage may vary by elevation.
+ Click a column heading to sort. 62 plans from the September 3, 2026 survey. Pulte and Cardel’s Marina base prices were updated Dec 9, 2026. Base prices exclude lot premiums and options. Square footage may vary by elevation.
 
  Move in sooner
  Quick move-in homes
@@ -2012,7 +2016,7 @@ Home
 
  Builder Plan Address Price Sq ft Beds / baths Status 
  M/I Homes Bay Harbor, Coastal Scheme 4414 Sunset Garden St $415,999 1,706 3 / 2.5 Move-in ready listing
- M/I Homes Bay Harbor, Coastal Scheme 4444 Westlake St $459,999 1,698 3 / 2.5 Est. Feb 15, 2027 listing
+ M/I Homes Bay Harbor, Coastal Scheme 4444 Westlake St $459,999 1,698 3 / 2.5 Est. Feb 21, 2027 listing
  M/I Homes Annapolis 4454 Sunset Garden St $567,999 2,406 3 / 2.5 Move-in ready listing
  M/I Homes Annapolis 8221 Seaflower Pkwy $569,999 2,406 3 / 2.5 Move-in ready listing
  M/I Homes Annapolis 4422 Sunset Garden St $567,999 2,406 3 / 2.5 Move-in ready listing
@@ -2024,11 +2028,11 @@ Home
  Pulte Mabel II 8227 Reflection Parkway $693,880 2,341 4 / 3 Est. Jan 2027 listing
  Pulte Coral 8214 Highgrove Avenue $720,110 1,936 2 / 2 Est. Mar 2027 listing
  Pulte Burbank 7617 Fulham Avenue $724,000 2,369 3 / 2.5 Est. Dec 2026 listing
- David Weekley The Rubytail 4807 Southampton Street $1,077,365 2,850 4 / 3.5 Est. Apr 6, 2027 listing
+ David Weekley The Rubytail 4807 Southampton Street $1,076,990 2,850 4 / 3.5 Est. Apr 6, 2027 listing
  Cardel Coral 7612 Merritt Ave $723,781 2,048 3 / 3 Move-in ready listing
  Cardel Coral 7615 Merritt Ave $739,481 2,048 3 / 3 Move-in ready listing
 
- 16 priced listings shown. Public listings checked December 8, 2026; this is not an exhaustive count. Confirm price and estimated completion with the builder.
+ 16 priced listings shown. Public listings checked December 9, 2026; this is not an exhaustive count. Confirm price and estimated completion with the builder.
 
  Get this week's quick move-in list with incentives
  I update the inventory list weekly with the incentives builders are not putting on the website. I will send the current one.
@@ -4093,12 +4097,13 @@ Home
 
  The four series
 
- Scenic · unverified · $404,990+
+ The article reflects its original publication date. Base prices in the table below updated Dec 9, 2026.
+ Scenic · unverified · $409,990+
  Plan Base price Sq ft Beds Baths Garage 
- Contour $404,990 1,405+ 2 2 2-car 
- Flagstone $429,990 1,518+ 2–3 2 2-car 
- Hallmark $429,990 1,655+ 2–3 2 2-car 
- Seaport $480,990 2,060 3 2 2-car 
+ Contour $409,990 1,405+ 2 2 2-car
+ Flagstone $434,990 1,518+ 2–3 2 2-car
+ Hallmark $434,990 1,655+ 2–3 2 2-car
+ Seaport $485,990 2,060 3 2 2-car
 
  Veranda · unverified · $439,990+
  Plan Base price Sq ft Beds Baths Garage 
@@ -4112,11 +4117,11 @@ Home
  Arbordale II $514,990 1,980+ 3 2 2-car 
  Mabel II with ADU $641,990 2,341+ 5 4 2-car 
 
- Distinctive · unverified · $579,990+
+ Distinctive · unverified · $583,990+
  Plan Base price Sq ft Beds Baths Garage 
- Coral $579,990 1,935 2–3 2 2-car 
- Prestige $599,990 2,080+ 2–3 2 2-car 
- Burbank $639,990 2,369+ 3–4 2–3 2-car 
+ Coral $583,990 1,935 2–3 2 2-car
+ Prestige $603,990 2,080+ 2–3 2 2-car
+ Burbank $643,990 2,369+ 3–4 2–3 2-car
 
  Where Pulte fits
 
@@ -4191,12 +4196,13 @@ Home
 
  Every plan
 
+ The article reflects its original publication date. Base prices in the table below updated Dec 9, 2026 (Marina).
  Cottage Homes – 50' front garage · 50' · Starting from $579,990
  Plan Base price Sq ft Beds Baths Garage 
  Lido $579,990 1,909 3–4 2 2-car front 
  Coral $598,990 2,048 3–4 2–3 2-car front 
  Coquina $619,990 2,245 3–4 2–3 2-car front 
- Marina $709,990 2,614 4–5 3.5–4 2-car front 
+ Marina $699,990 2,614 4–5 3.5–4 2-car front
 
  Cottage Homes – 50' rear garage · 50' · Starting from $589,990
  Plan Base price Sq ft Beds Baths Garage 

@@ -122,7 +122,7 @@ BUILDER = {
             ],
         },
     ],
-    "qmi_verified": "2026-12-08",
+    "qmi_verified": "2026-12-09",
     "qmi_note": 'These are townhomes with a public listing that could be reconfirmed. Check M/I directly for villas and any listings not shown.',
     "quick_move_ins": [
         {'plan': 'Bay Harbor, Coastal Scheme 2',
@@ -141,7 +141,7 @@ BUILDER = {
          'beds': '3',
          'baths': '2.5',
          'garage': '2-car rear load (detached)',
-         'ready': 'Est. Feb 15, 2027',
+         'ready': 'Est. Feb 21, 2027',
          'url': 'https://www.mihomes.com/new-homes/florida/sarasota-metro/bradenton/seaflower/bay-harbor-plan/4444-westlake-street'},
         {'plan': 'Annapolis',
          'address': '4454 Sunset Garden St (Homesite 116, MLS R4911220)',
@@ -215,6 +215,13 @@ BUILDER = {
         "Jome lists Sea Breeze Elementary (1.1 mi), \"Just For Girls Middle School\" (1.6 mi) and Bayshore High School (3.2 mi) as nearest schools for the M/I address; Just For Girls is a single-gender academy, not a zoned public middle school, so Jome's nearest-school data is unreliable — official Manatee County zoning for 34210 is unverified (source: Jome, updated 2026-09-03)",
     ],
     "incentives": [
+        {
+            "title": "Holiday of Homes (Sarasota-area promotion)",
+            "detail": "SeaFlower is listed in the division campaign. For select quick move-ins that can close by Dec 31, 2026, M/I advertises up to $160,000 off on new contracts and up to $10,000 in closing-cost help with M/I Financial, subject to loan and community caps. Amounts vary by home; no SeaFlower lot or amount is confirmed. No other offers, cancellations, rewrites or transfers.",
+            "status": "active",
+            "as_of": "2026-12-09",
+            "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/holiday-of-homes",
+        },
         {
             "title": "Summer Savings in SeaFlower",
             "detail": "\"Make your move this summer and choose your own savings.\" Valid on contracts written between July 1, 2026 and September 15, 2026 on select townhomes. End-unit townhomes: choose \"Free Screened Lanai\" OR \"Below-Market Rate\" OR \"Up to $10,000 in Closing Costs\"; interior-unit townhomes: \"Free Courtyard Grill\" OR \"Below-Market Rate\" OR \"Up to $10,000 in Closing Costs.\" Closing costs only valid with M/I Financial, LLC (NMLS #50684) on select Quick Move-In homes; below-market rate compared to the weekly Freddie Mac Primary Mortgage Market Survey. Cannot be combined with other offers; not valid on rewrites, transfers or previously canceled M/I contracts; incentive must be assigned at contract. No villa-specific line item was listed.",

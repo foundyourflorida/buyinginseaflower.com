@@ -94,8 +94,9 @@ def builder_page(b):
     lots_txt = fs.get("lots", ", ".join(b.get("lot_widths") or []))
     summary = (f"<strong>{esc(b['name'])} builds {esc(product)} in SeaFlower, {esc(price_txt)}.</strong> "
                f"{plan_count} floor plans on {esc(lots_txt)} lots, {esc(fs.get('sqft', b['sqft_range']))} square feet, {esc(b['beds'])} bedrooms, {qmi_count} priced quick move-ins shown here. "
-               f"Sales office at {esc(office)}. Verified {esc(nice_date(b['verified']))}.")
-    collections_html = ""
+               f"Sales office at {esc(office)}. Profile checked {esc(nice_date(b['verified']))}.")
+    price_update = f' <p class="note">Base prices updated {esc(b["base_price_update"])}.</p>' if b.get("base_price_update") else ""
+    collections_html = price_update
     for c in b["collections"]:
         cid = "collection-" + re.sub(r"[^a-z0-9]+", "-", c["name"].lower()).strip("-")
         lot = tidy(c.get("lot_width", ""), 14)
@@ -193,7 +194,7 @@ def builder_page(b):
 
 
 INDEX_FAQ = [
-    ("Which SeaFlower builder is the least expensive?", "M/I Homes, with townhomes and twin villas priced from $399,999, followed closely by Pulte's Scenic series from $404,990. Both are attached or compact detached products; the least expensive detached single-family homes are Pulte's."),
+    ("Which SeaFlower builder is the least expensive?", "M/I Homes, with townhomes and twin villas priced from $399,999, followed closely by Pulte's Scenic series from $409,990. Both are attached or compact detached products; the least expensive detached single-family homes are Pulte's."),
     ("Which builder has the most expensive homes?", "Issa Homes. Its estate homes on 80-foot lakefront lots start from $1,250,000 excluding the homesite premium, and its quick move-in homes were listed above $1.5 million in September 2026."),
     ("Who builds townhomes and villas in SeaFlower?", "Only M/I Homes. Its Row Homes are townhomes and its Village Homes are twin villas, together 158 units in Phase N1. Every other builder builds detached single-family homes."),
     ("Which builders offer an ADU or garage apartment?", "Cardel offers garage suites on many plans, Pulte's Front Porch series includes an ADU version of the Mabel II, and Issa offers garage-apartment versions of two plans. David Weekley's ADU availability at SeaFlower is not published. Every single-family lot in SeaFlower is zoned to allow one."),
@@ -210,9 +211,9 @@ def index_page():
         for fs in F.BUILDERS_SUMMARY)
     faq_html = "".join(faq_item(q, a, "builders") for q, a in INDEX_FAQ)
     tour = by_id("kCjttf-puQQ")
-    intro = ("<strong>Five builders sell new homes in SeaFlower:</strong> M/I Homes (townhomes and twin villas from $399,999), Pulte Homes (single-family from $404,990), "
+    intro = ("<strong>Five builders sell new homes in SeaFlower:</strong> M/I Homes (townhomes and twin villas from $399,999), Pulte Homes (single-family from $409,990), "
              "David Weekley Homes (Bungalow homes from the $500s and Classic homes from the $600s), Cardel Homes (Cottage and Classic homes from the $500s) and Issa Homes "
-             "(estate homes from $1,250,000 excluding homesite premium). Together they offer more than 60 floor plans from 1,486 to about 3,800 square feet. Verified " + F.AS_OF + ".")
+             "(estate homes from $1,250,000 excluding homesite premium). Together they offer more than 60 floor plans from 1,486 to about 3,800 square feet. Builder overview from " + F.AS_OF + "; Pulte’s starting price updated Dec 9, 2026.")
     HOW = """
 ## How I would choose
 
@@ -234,7 +235,7 @@ def index_page():
 </div></section>
 
 <section class="section section--flush-top reveal"><div class="container">
-  {table(["Builder", "Tier", "Product", "Lots", "Sq ft", "Beds", "Starting price (as phrased)"], rows, note="Prices as published by each builder on " + esc(F.AS_OF) + ". Exclude lot premiums and options. Click a builder for plans, quick move-ins, incentives and watch-outs.")}
+  {table(["Builder", "Tier", "Product", "Lots", "Sq ft", "Beds", "Starting price (as phrased)"], rows, note="Starting prices from the " + esc(F.AS_OF) + " survey; Pulte updated Dec 9, 2026. Exclude lot premiums and options. Click a builder for plans, quick move-ins, incentives and watch-outs.")}
 </div></section>
 
 <section class="section reveal"><div class="container">

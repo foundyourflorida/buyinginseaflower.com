@@ -10,9 +10,9 @@ BUILDER = {
     "name": "Pulte Homes",
     "short": "Pulte",
     "tier": "entry",
-    "tagline": "Entry-priced single-family homes in four collections (Scenic, Veranda, Front Porch, Distinctive) on both front-load and alley-load homesites, 1,405–2,369 sq ft, from $404,990 across 105 homesites.",
-    "price_phrase": "$404,990+ (base plans \"Starting From\" $404,990–$641,990)",
-    "price_low": 404990,
+    "tagline": "Entry-priced single-family homes in four collections (Scenic, Veranda, Front Porch, Distinctive) on both front-load and alley-load homesites, 1,405–2,369 sq ft, from $409,990 across 105 homesites.",
+    "price_phrase": "$409,990+ (base plans \"Starting From\" $409,990–$643,990)",
+    "price_low": 409990,
     "price_high": 756090,
     "lot_widths": [],
     "home_types": [
@@ -29,7 +29,7 @@ BUILDER = {
         {
             "name": "Scenic",
             "lot_width": "unverified",
-            "price_phrase": "$404,990+",
+            "price_phrase": "$409,990+",
             "sqft": "1,405+",
             "plan_count": 4,
             "summary": "Pulte: \"Downsize and upgrade all at once with the Scenic Collection. These floor plans are just the right size...\" Front-load garages; the smallest and lowest-priced Pulte plans at SeaFlower, including the Seaport showcase home.",
@@ -37,7 +37,7 @@ BUILDER = {
             "plans": [
                 {
                     "name": "Contour",
-                    "price": "$404,990",
+                    "price": "$409,990",
                     "sqft": "1,405+",
                     "stories": "1",
                     "beds": "2",
@@ -49,7 +49,7 @@ BUILDER = {
                 },
                 {
                     "name": "Flagstone",
-                    "price": "$429,990",
+                    "price": "$434,990",
                     "sqft": "1,518+",
                     "stories": "1",
                     "beds": "2–3",
@@ -61,7 +61,7 @@ BUILDER = {
                 },
                 {
                     "name": "Hallmark",
-                    "price": "$429,990",
+                    "price": "$434,990",
                     "sqft": "1,655+",
                     "stories": "1",
                     "beds": "2–3",
@@ -73,7 +73,7 @@ BUILDER = {
                 },
                 {
                     "name": "Seaport",
-                    "price": "$480,990",
+                    "price": "$485,990",
                     "sqft": "2,060",
                     "stories": "2",
                     "beds": "3",
@@ -115,7 +115,7 @@ BUILDER = {
                     "baths": "2",
                     "half_baths": "0",
                     "garage": "2-car",
-                    "notes": "One-story Veranda plan with rear garage; one quick move-in (8231 Reflection Parkway) is under construction.",
+                    "notes": "One-story Veranda plan with rear garage. Check Pulte for currently listed inventory.",
                     "url": "https://www.pulte.com/homes/florida/sarasota/bradenton/seaflower-211383/dylan-ii-700851",
                 },
                 {
@@ -174,7 +174,7 @@ BUILDER = {
                     "baths": "4",
                     "half_baths": "0",
                     "garage": "2-car",
-                    "notes": "Pulte: \"Mabel II home design features 4 bedrooms, 3 baths, and a 2-car garage. Plus, and additional dwelling unit with bedroom and bathroom.\" ADU square footage not stated. Highest-priced Pulte base plan at SeaFlower.",
+                    "notes": "Pulte: \"Mabel II home design features 4 bedrooms, 3 baths, and a 2-car garage. Plus, and additional dwelling unit with bedroom and bathroom.\" ADU square footage is not stated.",
                     "url": "https://www.pulte.com/homes/florida/sarasota/bradenton/seaflower-211383/mabel-ii-with-adu-699444",
                 },
             ],
@@ -182,7 +182,7 @@ BUILDER = {
         {
             "name": "Distinctive",
             "lot_width": "unverified",
-            "price_phrase": "$579,990+",
+            "price_phrase": "$583,990+",
             "sqft": "1,935+",
             "plan_count": 3,
             "summary": "Pulte: \"...the best of both simplicity and luxury with mid-range floor plan sizes ... great for owners who like to play host to out-of-town guests.\" Front-load garages; includes the Coral showcase home and Pulte's largest plan (Burbank, 2,369+ sq ft).",
@@ -190,7 +190,7 @@ BUILDER = {
             "plans": [
                 {
                     "name": "Coral",
-                    "price": "$579,990",
+                    "price": "$583,990",
                     "sqft": "1,935",
                     "stories": "1",
                     "beds": "2–3",
@@ -202,19 +202,19 @@ BUILDER = {
                 },
                 {
                     "name": "Prestige",
-                    "price": "$599,990",
+                    "price": "$603,990",
                     "sqft": "2,080+",
                     "stories": "1",
                     "beds": "2–3",
                     "baths": "2",
                     "half_baths": "1",
                     "garage": "2-car",
-                    "notes": "Dual walk-in closets in the owner's suite and a private en suite in the second bedroom. One quick move-in (7621 Fulham Avenue) is under construction.",
+                    "notes": "Dual walk-in closets in the owner's suite and a private en suite in the second bedroom. Check Pulte for currently listed inventory.",
                     "url": "https://www.pulte.com/homes/florida/sarasota/bradenton/seaflower-211383/prestige-698351",
                 },
                 {
                     "name": "Burbank",
-                    "price": "$639,990",
+                    "price": "$643,990",
                     "sqft": "2,369+",
                     "stories": "2",
                     "beds": "3–4",
@@ -227,6 +227,7 @@ BUILDER = {
             ],
         },
     ],
+    "base_price_update": "Dec 9, 2026",
     "qmi_verified": "2026-12-08",
     "qmi_note": 'Completion months are builder estimates, not closing commitments.',
     "quick_move_ins": [
@@ -444,12 +445,12 @@ BUILDER = {
         },
     ],
     "reviews": "No reviews specific to Pulte Homes at SeaFlower were found (seaflower.com's June 2026 buyer-stories post features Cardel, David Weekley, M/I and Issa buyers, no Pulte buyer). NewHomeSource, Sarasota-Bradenton area: Pulte averages 4 stars from 251 verified reviews (search snippet; recent negative themes cite construction-manager responsiveness on punch items and finish quality relative to price). BBB Sarasota profile (Pulte Home Corporation): A+ rating, not BBB Accredited. Trustpilot (pulte.com, national): 1.4/5 from 68 reviews, none mentioning Bradenton, Sarasota or SeaFlower.",
-    "distinct": "Pulte is the entry-price detached builder at SeaFlower: its $404,990 \"from\" price is the lowest single-family start in the community (only M/I's attached townhome product starts lower), spread across 105 homesites and the deepest plan menu after Cardel — 13 plans in four collections. It builds both front-load (Scenic, Distinctive) and alley-load/rear-garage (Veranda, Front Porch) single-family homes with Coastal and Farmhouse elevations, and it offers a dedicated ADU plan (Mabel II with ADU) — Cardel is the only other SeaFlower builder marketing a comparable option, via garage apartments/in-law suites. The trade-off is size: Pulte plans top out at 2,369 sq ft, the smallest ceiling among SeaFlower's detached builders, though block construction, tile roof, impact glass and a gas tankless water heater are standard.",
+    "distinct": "Pulte is the entry-price detached builder at SeaFlower: its $409,990 \"from\" price is the lowest single-family start in the community (only M/I's attached townhome product starts lower), spread across 105 homesites and the deepest plan menu after Cardel — 13 plans in four collections. It builds both front-load (Scenic, Distinctive) and alley-load/rear-garage (Veranda, Front Porch) single-family homes with Coastal and Farmhouse elevations, and it offers a dedicated ADU plan (Mabel II with ADU) — Cardel is the only other SeaFlower builder marketing a comparable option, via garage apartments/in-law suites. The trade-off is size: Pulte plans top out at 2,369 sq ft, the smallest ceiling among SeaFlower's detached builders, though block construction, tile roof, impact glass and a gas tankless water heater are standard.",
     "watch_outs": [
         "HOA dues and any CDD are not published by Pulte; the \"$899.34+/quarterly\" figure comes from a third-party aggregator — confirm dues, CDD and any capital contribution with the sales team before contracting.",
         "Builder Forward Commitment rate offers require financing through Pulte Mortgage and closing by a specified date; you are not required to use Pulte Mortgage to buy, and the advertised rates assume a 780 FICO.",
         "The builder may change completion dates. Verify what taxes, insurance and HOA dues are included in an illustrative payment.",
-        "Prices are moving: seaflower.com quoted a $399,990 \"from\" price in March 2026 versus $404,990 on pulte.com today, and three QMIs were just cut $10,000–$10,500 — re-check pulte.com before relying on any figure.",
+        "Prices can change. Pulte advertised Scenic base plans from $409,990 on December 9, 2026. Compare a base plan and a listed inventory home separately.",
         "If you plan to rent the ADU on a Mabel II with ADU, the developer HOA requires one year of owner occupancy first and a six-month minimum lease.",
     ],
     "open_questions": [
@@ -462,7 +463,7 @@ BUILDER = {
         "Build time for to-be-built homes.",
         "Pulte Sarasota design center location and design allowance process.",
         "Whether the 2-year mechanical-systems warranty tier applies (not shown on the SeaFlower plan-page list).",
-        "The $399,990 figure (seaflower.com, Mar 2026) vs $404,990 on pulte.com today — appears to reflect a price change.",
+        "The $399,990 figure (seaflower.com, Mar 2026) vs $409,990 on pulte.com today — appears to reflect a price change.",
         "Zillow, Redfin, NewHomeSource and Yelp pages returned 403/blocked; their data could not be read directly.",
     ],
     "urls": {

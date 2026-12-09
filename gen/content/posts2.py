@@ -17,6 +17,8 @@ def money(x):
 
 def plans_table(slug, collection_filter=None):
     b = by_slug(slug); out = ""
+    if b.get("base_price_update"):
+        out = f'<p class="note">The article reflects its original publication date. Base prices in the table below updated {b["base_price_update"]}.</p>'
     for c in b["collections"]:
         if collection_filter and collection_filter not in c["name"]:
             continue

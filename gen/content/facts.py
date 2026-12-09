@@ -2,7 +2,7 @@
 Update the AS_OF date when you re-verify."""
 
 AS_OF = "September 3, 2026"
-QMI_AS_OF = "December 8, 2026"
+QMI_AS_OF = "December 9, 2026"
 AS_OF_ISO = "2026-09-03"
 
 COMMUNITY = {
@@ -150,7 +150,7 @@ DRIVE_TIMES_SOURCE = "Drive times as published by Cardel Homes for its SeaFlower
 
 BUILDERS_SUMMARY = [
     {"slug": "mi-homes", "name": "M/I Homes", "tier": "Entry", "product": "Townhomes (Row Homes) and twin villas (Village Homes)", "lots": "Attached, Phase N1", "sqft": "1,486–2,406", "beds": "2–3", "price": "Priced from $399,999", "office": "8015 SeaFlower Pkwy"},
-    {"slug": "pulte-homes", "name": "Pulte Homes", "tier": "Entry to mid", "product": "Single-family in the Scenic, Veranda and Distinctive series", "lots": "42' to 50'", "sqft": "1,405–2,369+", "beds": "2–5", "price": "From $404,990", "office": "7634 Addison Ave."},
+    {"slug": "pulte-homes", "name": "Pulte Homes", "tier": "Entry to mid", "product": "Single-family in the Scenic, Veranda and Distinctive series", "lots": "42' to 50'", "sqft": "1,405–2,369+", "beds": "2–5", "price": "From $409,990", "office": "7634 Addison Ave."},
     {"slug": "david-weekley-homes", "name": "David Weekley Homes", "tier": "Mid", "product": "Bungalow Homes (rear-load) and Classic Homes", "lots": "45' and 60'", "sqft": "1,615–3,777", "beds": "2–5", "price": "From the $500s (Bungalow) and the $600s (Classic)", "office": "7635 Addison Ave."},
     {"slug": "cardel-homes", "name": "Cardel Homes", "tier": "Upper", "product": "Cottage and Classic single-family, natural gas, ADU options", "lots": "50' and 60'", "sqft": "1,909–3,122", "beds": "3–5", "price": "From the $500s", "office": "4521 Flower Fields Trail"},
     {"slug": "issa-homes", "name": "Issa Homes", "tier": "Estate", "product": "Estate homes on lakefront lots", "lots": "80'", "sqft": "2,905–3,474+", "beds": "3–5", "price": "From $1,250,000, excluding homesite premium", "office": "Hemingway model, SeaFlower"},
