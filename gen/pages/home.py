@@ -76,7 +76,7 @@ def pages():
 
 <section class="section reveal" id="at-a-glance"><div class="container">
   {section_head("SeaFlower at a glance", eyebrow_text="The numbers")}
-  {fact_strip([("1,175", "acres", "on the former Preston flower farm"), ("1,063", "Phase One homes", "784 released as of Apr 2026"), ("3.2", "miles to the beach", "per the site plan"), ("$400s", "to $1.5M+", "as published by builders"), ("Fall 2026", "The Garden Club opens", "Publix too"), ("270", "homes sold", "as of June 2026", )])}
+  {fact_strip([("1,175", "acres", "on the former Preston flower farm"), ("1,063", "Phase One homes", "784 released as of Apr 2026"), ("3.2", "miles to the beach", "per the site plan"), ("$400s", "to $1.5M+", "as published by builders"), ("Oct. 22, 2026", "Publix opened", "Garden Club opening not confirmed"), ("270", "homes sold", "as of June 2026", )])}
 </div></section>
 
 <section class="section section--flush-top reveal" id="builders"><div class="container">

@@ -138,7 +138,7 @@ BUILDER = {
                 },
                 {
                     "name": "The Cecelia",
-                    "price": "$654,990",
+                    "price": "$659,990",
                     "sqft": "2,642–3,416",
                     "stories": "1",
                     "beds": "4–5",
@@ -234,7 +234,8 @@ BUILDER = {
             ],
         },
     ],
-    "qmi_verified": "2026-12-09",
+    "base_price_update": "Dec 10, 2026",
+    "qmi_verified": "2026-12-10",
     "qmi_note": 'See the builder’s Bungalow and Classic collection pages for inventory not shown.',
     "quick_move_ins": [
         {'plan': 'The Rubytail',
@@ -244,7 +245,7 @@ BUILDER = {
          'beds': '4',
          'baths': '3.5',
          'garage': '2-car',
-         'ready': 'Est. Apr 6, 2027',
+         'ready': 'Ready soon; confirm timing',
          'url': 'https://www.davidweekleyhomes.com/homes-ready-soon/fl/sarasota/bradenton/seaflower-classic-homes/39480055'},
     ],
     "sales_office": {

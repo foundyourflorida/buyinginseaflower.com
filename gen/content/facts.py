@@ -2,7 +2,7 @@
 Update the AS_OF date when you re-verify."""
 
 AS_OF = "September 3, 2026"
-QMI_AS_OF = "December 9, 2026"
+QMI_AS_OF = "December 10, 2026"
 AS_OF_ISO = "2026-09-03"
 
 COMMUNITY = {
