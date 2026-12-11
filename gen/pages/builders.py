@@ -212,8 +212,8 @@ def index_page():
     faq_html = "".join(faq_item(q, a, "builders") for q, a in INDEX_FAQ)
     tour = by_id("kCjttf-puQQ")
     intro = ("<strong>Five builders sell new homes in SeaFlower:</strong> M/I Homes (townhomes and twin villas from $399,999), Pulte Homes (single-family from $409,990), "
-             "David Weekley Homes (Bungalow homes from the $500s and Classic homes from the $600s), Cardel Homes (Cottage and Classic homes from the $500s) and Issa Homes "
-             "(estate homes from $1,250,000 excluding homesite premium). Together they offer more than 60 floor plans from 1,486 to about 3,800 square feet. Builder overview from " + F.AS_OF + "; Pulte’s starting price updated Dec 9, 2026.")
+             "David Weekley Homes (Bungalow homes from $469,990 and Classic homes from $624,990), Cardel Homes (Cottage and Classic homes from the $500s) and Issa Homes "
+             "(estate homes from $1,250,000 excluding homesite premium). Together they offer more than 60 floor plans from 1,486 to about 3,800 square feet. Builder overview from " + F.AS_OF + "; Pulte’s starting price updated Dec 9 and Weekley’s collection starting prices checked Dec 11, 2026.")
     HOW = """
 ## How I would choose
 
