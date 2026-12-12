@@ -309,17 +309,17 @@ Home
  Row Homes
  Townhomes 
  M/I Homes
- Priced from $399,999
+ Quick move-ins from $399,999; base plans from $431,999
  Builder details 
  Village Homes
  Twin villas 
  M/I Homes
- Priced from $399,999
+ Base plans from $404,999
  Builder details 
  Bungalow Homes
  42' and 45' lots, rear-load garages 
  Pulte Homes, David Weekley Homes
- From the $400s (Pulte) and the $500s (David Weekley, base plans from $469,990)
+ Base plans from $409,990 (Pulte) and $469,990 (David Weekley)
  Builder details 
  Cottage Homes
  50' lots 
@@ -770,7 +770,7 @@ Home
 
  12
  priced homes shown
- checked Dec 11, 2026
+ checked Dec 12, 2026
 
  2–3
  bedrooms
@@ -814,7 +814,7 @@ Home
  Annapolis 4422 Sunset Garden St $567,999 2,406 3 / 2.5 Move-in ready listing
  Annapolis 4418 Sunset Garden St $579,999 2,406 3 / 3 Move-in ready listing
 
- Public listings checked Dec 11, 2026. Inventory and pricing can change. Includes townhomes and villas with verified public listings. Ready dates are builder estimates. Confirm the remaining details, availability and any unlisted homes with M/I.
+ Public listings checked Dec 12, 2026. Inventory and pricing can change. Includes townhomes and villas with verified public listings. Ready dates are builder estimates. Confirm the remaining details, availability and any unlisted homes with M/I.
 
  Model homes and sales office
 
@@ -1254,7 +1254,7 @@ Home
 
  1
  priced homes shown
- checked Dec 11, 2026
+ checked Dec 12, 2026
 
  2–5
  bedrooms
@@ -1293,9 +1293,9 @@ Home
  Quick move-in homes
 
  Plan Address Price Sq ft Beds / baths Status 
- The Rubytail 4807 Southampton Street $1,076,990 2,850 4 / 3.5 Est. Apr 7, 2027 listing
+ The Rubytail 4807 Southampton Street $1,076,990 2,850 4 / 3.5 Est. Apr 1, 2027 listing
 
- Public listings checked Dec 11, 2026. Inventory and pricing can change. See the builder’s Bungalow and Classic collection pages for inventory not shown.
+ Public listings checked Dec 12, 2026. Inventory and pricing can change. See the builder’s Bungalow and Classic collection pages for inventory not shown.
 
  Model homes and sales office
 
@@ -2021,7 +2021,7 @@ Home
  All builders M/I Homes Pulte David Weekley Cardel
 
  Builder Plan Address Price Sq ft Beds / baths Status 
- M/I Homes Carmel 4440 Westlake Street $399,999 1,694 3 / 2 full; verify half bath Est. Feb 21, 2027 listing
+ M/I Homes Carmel 4440 Westlake Street $399,999 1,694 3 / 2 full; confirm powder room Est. Feb 21, 2027 listing
  M/I Homes Ruby 8136 Laurel Garden Avenue $437,999 1,486 2 / 2 Est. Feb 7, 2027 listing
  M/I Homes Ruby 8132 Laurel Garden Avenue $438,999 1,486 2 / 2 Est. Feb 7, 2027 listing
  M/I Homes Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 10, 2027 listing
@@ -2039,11 +2039,11 @@ Home
  Pulte Mabel II 8227 Reflection Parkway $693,880 2,341 4 / 3 Est. Jan 2027 listing
  Pulte Coral 8214 Highgrove Avenue $720,110 1,936 2 / 2 Est. Mar 2027 listing
  Pulte Burbank 7617 Fulham Avenue $724,000 2,369 3 / 2.5 Available now (builder) listing
- David Weekley The Rubytail 4807 Southampton Street $1,076,990 2,850 4 / 3.5 Est. Apr 7, 2027 listing
+ David Weekley The Rubytail 4807 Southampton Street $1,076,990 2,850 4 / 3.5 Est. Apr 1, 2027 listing
  Cardel Coral 7612 Merritt Ave $723,781 2,048 3 / 3 Move-in ready listing
  Cardel Coral 7615 Merritt Ave $739,481 2,048 3 / 3 Move-in ready listing
 
- 21 priced listings shown. Public listings checked December 11, 2026; this is not an exhaustive count. Confirm price and estimated completion with the builder.
+ 21 priced listings shown. Public listings checked December 12, 2026; this is not an exhaustive count. Confirm price and estimated completion with the builder.
 
  Get this week's quick move-in list with incentives
  I update the inventory list weekly with the incentives builders are not putting on the website. I will send the current one.

@@ -2,7 +2,7 @@
 Update the AS_OF date when you re-verify."""
 
 AS_OF = "September 3, 2026"
-QMI_AS_OF = "December 11, 2026"
+QMI_AS_OF = "December 12, 2026"
 AS_OF_ISO = "2026-09-03"
 
 COMMUNITY = {
@@ -38,9 +38,9 @@ LOT_MIX = [
 ]
 
 PRODUCT_LADDER = [
-    ("Row Homes", "Townhomes", "M/I Homes", "Priced from $399,999", "/builders/mi-homes/"),
-    ("Village Homes", "Twin villas", "M/I Homes", "Priced from $399,999", "/builders/mi-homes/"),
-    ("Bungalow Homes", "42' and 45' lots, rear-load garages", "Pulte Homes, David Weekley Homes", "From the $400s (Pulte) and the $500s (David Weekley, base plans from $469,990)", "/builders/"),
+    ("Row Homes", "Townhomes", "M/I Homes", "Quick move-ins from $399,999; base plans from $431,999", "/builders/mi-homes/"),
+    ("Village Homes", "Twin villas", "M/I Homes", "Base plans from $404,999", "/builders/mi-homes/"),
+    ("Bungalow Homes", "42' and 45' lots, rear-load garages", "Pulte Homes, David Weekley Homes", "Base plans from $409,990 (Pulte) and $469,990 (David Weekley)", "/builders/"),
     ("Cottage Homes", "50' lots", "Cardel Homes, Pulte Homes", "From the $500s (Cardel); Pulte Veranda and Distinctive series from $439,990", "/builders/"),
     ("Classic Homes", "60' lots", "Cardel Homes, David Weekley Homes", "From the $600s (David Weekley, base plans from $624,990); Cardel mid-$500s to over $680,000", "/builders/"),
     ("Estate Homes", "80' lakefront lots", "Issa Homes", "Starting from $1,250,000, excluding homesite premium", "/builders/issa-homes/"),

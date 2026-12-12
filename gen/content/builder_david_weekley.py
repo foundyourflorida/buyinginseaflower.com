@@ -235,7 +235,7 @@ BUILDER = {
         },
     ],
     "base_price_update": "Dec 10, 2026",
-    "qmi_verified": "2026-12-11",
+    "qmi_verified": "2026-12-12",
     "qmi_note": 'See the builder’s Bungalow and Classic collection pages for inventory not shown.',
     "quick_move_ins": [
         {'plan': 'The Rubytail',
@@ -245,7 +245,7 @@ BUILDER = {
          'beds': '4',
          'baths': '3.5',
          'garage': '2-car',
-         'ready': 'Est. Apr 7, 2027',
+         'ready': 'Est. Apr 1, 2027',
          'url': 'https://www.davidweekleyhomes.com/homes-ready-soon/fl/sarasota/bradenton/seaflower-classic-homes/39480055'},
     ],
     "sales_office": {

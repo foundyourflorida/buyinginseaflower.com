@@ -122,7 +122,7 @@ BUILDER = {
             ],
         },
     ],
-    "qmi_verified": "2026-12-11",
+    "qmi_verified": "2026-12-12",
     "qmi_note": 'Includes townhomes and villas with verified public listings. Ready dates are builder estimates. Confirm the remaining details, availability and any unlisted homes with M/I.',
     "quick_move_ins": [
         {'plan': 'Carmel',
@@ -130,7 +130,7 @@ BUILDER = {
          'price': '$399,999',
          'sqft': '1,694',
          'beds': '3',
-         'baths': '2 full; verify half bath',
+         'baths': '2 full; confirm powder room',
          'garage': '2-car rear load',
          'ready': 'Est. Feb 21, 2027',
          'url': 'https://www.mihomes.com/new-homes/florida/sarasota-metro/bradenton/seaflower/carmel-plan/4440-westlake-street'},
@@ -351,7 +351,7 @@ BUILDER = {
         {"date": "2024-11-01", "title": "seaflower.com builder profile: M/I \"a trusted builder with a focus on energy efficiency and thoughtful design\"", "url": "https://seaflower.com/crafting-the-future-of-coastal-living-the-homes-and-builders-of-seaflower/"},
     ],
     "reviews": "Birdeye aggregate for \"M/I Homes – Sarasota\": 3.7 stars across 58 Google reviews (2026-09-03); visible recent complaints concern warranty-information access (Ellenton), \"Inferior workmanship. Appliances breaking at 18 mos,\" and contractor vetting — none mention SeaFlower. Builder-curated testimonials on the SeaFlower page (Judy S., Angela S., Maria S.; Bradenton buyers, community not specified) praise sales/construction-manager availability, craftsmanship and customer service. Developer-published buyer story: Grant Hempel, an Issa Homes employee, bought an M/I villa (\"It was a no-brainer\"). No independent SeaFlower-specific reviews were found; ConsumerAffairs and NewHomeSource pages returned HTTP 403.",
-    "distinct": "M/I Homes is the only builder at SeaFlower selling attached, low-maintenance product — 90 villas and 68 townhomes on the community's narrowest homesites (22', 28' and 30') — and it carries the lowest published entry price in the community (\"Priced from: $399,999\" vs. Pulte's $399,990, David Weekley's mid-$400s bungalows, Cardel's mid-$500s and Issa's $1.3 million). Its villas are SeaFlower's only front-load-garage product, a departure from the community's rear-garage TND aesthetic, and elevations are limited to Coastal and West Indies. On 2026-09-03 it also had the most move-in-ready inventory of any SeaFlower builder observed: 21 quick move-in homes, six of them \"Ready Now,\" most showing \"was\" markdowns of roughly $15k–$72k, backed by a choose-your-own incentive menu and an in-house FHA rate promotion through M/I Financial.",
+    "distinct": "M/I Homes is the only builder at SeaFlower selling attached, low-maintenance product — 90 villas and 68 townhomes on the community's narrowest homesites (22', 28' and 30') — and its published community entry figure is for a quick move-in, not a base plan (the $399,999 Carmel townhome is estimated for February 2027; to-be-built villa plans start at $404,999). Its villas are SeaFlower's only front-load-garage product, a departure from the community's rear-garage TND aesthetic, and elevations are limited to Coastal and West Indies. On 2026-09-03 it also had the most move-in-ready inventory of any SeaFlower builder observed: 21 quick move-in homes, six of them \"Ready Now,\" most showing \"was\" markdowns of roughly $15k–$72k, backed by a choose-your-own incentive menu and an in-house FHA rate promotion through M/I Financial.",
     "watch_outs": [
         "\"Priced from: $399,999\" is a quick move-in price; the lowest to-be-built plan starts at $404,999 (Ruby villa) and townhome plans at $431,999, and the October 2025 \"high $300s\" press-release pricing is stale.",
         "The September Summer Savings and the FHA offer with a November 30 closing deadline have expired. Ask M/I to confirm any current offer for the specific homesite and show the terms in writing.",
