@@ -770,7 +770,7 @@ Home
 
  12
  priced homes shown
- checked Dec 12, 2026
+ checked Dec 15, 2026
 
  2–3
  bedrooms
@@ -804,17 +804,17 @@ Home
  Carmel 4440 Westlake Street $399,999 1,694 3 / 2 full Est. Feb 21, 2027 listing
  Ruby 8136 Laurel Garden Avenue $437,999 1,486 2 / 2 Est. Feb 7, 2027 listing
  Ruby 8132 Laurel Garden Avenue $438,999 1,486 2 / 2 Est. Feb 7, 2027 listing
- Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 10, 2027 listing
+ Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 15, 2027 listing
  Ruby 8222 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 15, 2027 listing
  Topaz 8140 Laurel Garden Avenue $469,999 1,671 2 / 2 Est. Mar 21, 2027 listing
  Bay Harbor, Coastal Scheme 2 4414 Sunset Garden St $415,999 1,706 3 / 2.5 Move-in ready listing
- Bay Harbor, Coastal Scheme 2 4444 Westlake St $459,999 1,698 3 / 2.5 Est. Feb 21, 2027 listing
+ Bay Harbor, Coastal Scheme 2 4444 Westlake St $419,999 1,698 3 / 2.5 Est. Feb 21, 2027 listing
  Annapolis 4454 Sunset Garden St $567,999 2,406 3 / 2.5 Move-in ready listing
  Annapolis 8221 Seaflower Pkwy $569,999 2,406 3 / 2.5 Move-in ready listing
  Annapolis 4422 Sunset Garden St $567,999 2,406 3 / 2.5 Move-in ready listing
  Annapolis 4418 Sunset Garden St $579,999 2,406 3 / 3 Move-in ready listing
 
- Public listings checked Dec 12, 2026. Inventory and pricing can change. Includes townhomes and villas with verified public listings. Ready dates are builder estimates. Confirm the remaining details, availability and any unlisted homes with M/I.
+ Public listings checked Dec 15, 2026. Inventory and pricing can change. Includes townhomes and villas with verified public listings. Ready dates are builder estimates. Confirm the remaining details, availability and any unlisted homes with M/I.
 
  Model homes and sales office
 
@@ -1288,7 +1288,7 @@ Home
  The Rubytail Model home (opened Aug 27, 2025 at 7635 Addison Avenue) wi… $689,990 2,850–2,992 1 4 3 + 1 half 2-car Plan 
  The Bonham Jack-and-Jill bath, guest bedroom near garage, hide-away p… $694,990 2,882 1 4 3–4 + 0–1 half 3-car Plan 
  The Del Ray Two studies flanking the entry plus a TV room $699,990 3,022–3,777 1 4–5 3–4 2–3 car Plan 
- The Colston Study and TV Room; the only 4-car garage plan $709,990 3,030–3,026 1 4 3 4-car Plan 
+ The Colston Study and TV Room; the only 4-car garage plan $709,990 3,004–3,026 1 4 3 4-car Plan
 
  Quick move-in homes
 
@@ -1933,8 +1933,8 @@ Home
 
  Every SeaFlower floor plan and price, side by side 
 
- SeaFlower offers 62 floor plans from five builders, from about 1,405 to 4,523 square feet, with published base prices from $409,990 to $811,990.
- Issa Homes estate plans are priced on request above $1.25 million. 21 verified priced quick move-ins are shown below. Every price below is quoted exactly as the builder publishes it and excludes lot premiums, options and closing costs.
+ SeaFlower offers 62 floor plans from five builders, from about 1,405 to 4,523 square feet, with published base prices from $404,999 to $811,990.
+ Issa Homes estate plans are priced on request above $1.25 million. 21 verified priced quick move-ins are shown below. Base plan prices exclude lot premiums and options. Quick move-in prices are advertised for specific homes; confirm inclusions and closing costs with the builder.
 
  Updated September 3, 2026 Sortable. Filter by builder. 
 
@@ -1949,11 +1949,11 @@ Home
  All builders M/I Homes Pulte David Weekley Cardel Issa 
 
  Builder Plan Collection Lot Sq ft Stories Beds Baths Garage Base price 
- M/I Homes Ruby Villas 30' 1,486 1 2 2 2-car front lo On request plan 
- M/I Homes Topaz Villas 30' 1,671 1 2–3 2 2-car front lo On request plan 
- M/I Homes Carmel Townhome 22' and 28' 1,694 2 3 2 + 1½ 2-car rear loa On request plan 
- M/I Homes Bay Harbor Townhome 22' and 28' 1,698 2 3 2 + 1½ 2-car rear loa On request plan 
- M/I Homes Annapolis Townhome 22' and 28' 2,406 2 3 + loft 2 + 1½ 2-car rear loa On request plan 
+ M/I Homes Ruby Villas 30' 1,486 1 2 2 2-car front lo $404,999 plan
+ M/I Homes Topaz Villas 30' 1,671 1 2–3 2 2-car front lo $437,999 plan
+ M/I Homes Carmel Townhome 22' and 28' 1,694 2 3 2 + 1½ 2-car rear loa $431,999 plan
+ M/I Homes Bay Harbor Townhome 22' and 28' 1,698 2 3 2 + 1½ 2-car rear loa $431,999 plan
+ M/I Homes Annapolis Townhome 22' and 28' 2,406 2 3 + loft 2 + 1½ 2-car rear loa $559,999 plan
  Pulte Contour Scenic — 1,405+ 1 2 2 2-car $409,990 plan
  Pulte Flagstone Scenic — 1,518+ 1 2–3 2 + 0–1½ 2-car $434,990 plan
  Pulte Hallmark Scenic — 1,655+ 1 2–3 2 2-car $434,990 plan
@@ -1978,7 +1978,7 @@ Home
  David Weekley The Rubytail Classic 60' 2,850–2,992 1 4 3 + 1½ 2-car $689,990 plan 
  David Weekley The Bonham Classic 60' 2,882 1 4 3–4 + 0–1½ 3-car $694,990 plan 
  David Weekley The Del Ray Classic 60' 3,022–3,777 1 4–5 3–4 2–3 car $699,990 plan 
- David Weekley The Colston Classic 60' 3,030–3,026 1 4 3 4-car $709,990 plan 
+ David Weekley The Colston Classic 60' 3,004–3,026 1 4 3 4-car $709,990 plan
  Cardel Lido Cottage 50' front 50' 1,909 1 3–4 2 2-car front $579,990 plan 
  Cardel Coral Cottage 50' front 50' 2,048 1 3–4 2–3 2-car front $598,990 plan 
  Cardel Coquina Cottage 50' front 50' 2,245 1 3–4 2–3 2-car front $619,990 plan 
@@ -2024,11 +2024,11 @@ Home
  M/I Homes Carmel 4440 Westlake Street $399,999 1,694 3 / 2 full; confirm powder room Est. Feb 21, 2027 listing
  M/I Homes Ruby 8136 Laurel Garden Avenue $437,999 1,486 2 / 2 Est. Feb 7, 2027 listing
  M/I Homes Ruby 8132 Laurel Garden Avenue $438,999 1,486 2 / 2 Est. Feb 7, 2027 listing
- M/I Homes Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 10, 2027 listing
+ M/I Homes Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 15, 2027 listing
  M/I Homes Ruby 8222 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 15, 2027 listing
  M/I Homes Topaz 8140 Laurel Garden Avenue $469,999 1,671 2 / 2 Est. Mar 21, 2027 listing
  M/I Homes Bay Harbor, Coastal Scheme 4414 Sunset Garden St $415,999 1,706 3 / 2.5 Move-in ready listing
- M/I Homes Bay Harbor, Coastal Scheme 4444 Westlake St $459,999 1,698 3 / 2.5 Est. Feb 21, 2027 listing
+ M/I Homes Bay Harbor, Coastal Scheme 4444 Westlake St $419,999 1,698 3 / 2.5 Est. Feb 21, 2027 listing
  M/I Homes Annapolis 4454 Sunset Garden St $567,999 2,406 3 / 2.5 Move-in ready listing
  M/I Homes Annapolis 8221 Seaflower Pkwy $569,999 2,406 3 / 2.5 Move-in ready listing
  M/I Homes Annapolis 4422 Sunset Garden St $567,999 2,406 3 / 2.5 Move-in ready listing
@@ -3198,7 +3198,7 @@ Home
  The Rubytail $689,990 2,850–2,992 4 3 + 1 half 2-car 
  The Bonham $694,990 2,882 4 3–4 + 0–1 half 3-car 
  The Del Ray $699,990 3,022–3,777 4–5 3–4 2–3 car 
- The Colston $709,990 3,030–3,026 4 3 4-car 
+ The Colston $709,990 3,004–3,026 4 3 4-car
 
  Base prices as published on September 3, 2026, excluding lot premium and options. The Bungalow collection sits on 45-foot rear-load lots: garage in the alley, porch on the street, one- and two-story plans from 1,615 to 2,193 square feet. The Classic collection is on 60-foot lots, all one-story plans with optional bonus rooms that push square footage as high as 3,777, and a four-car garage on the Colston.
 

@@ -12,10 +12,16 @@ def num(s):
     return int(m.group(0).replace(",", "")) if m else 0
 
 
+def base_price(value):
+    """Extract a dollar price with an optional builder starting-price prefix."""
+    match = re.match(r"^(?:Starting at:\s*)?(\$[\d,]+)", (value or "").strip(), re.I)
+    return match.group(1) if match else ""
+
+
 def pages():
     plans = all_plans()
     qmis = all_qmis()
-    prices = [num(p.get("price", "")) for _, _, p in plans if p.get("price", "").strip().startswith("$") and num(p.get("price", "")) > 100000]
+    prices = [num(base_price(p.get("price"))) for _, _, p in plans if base_price(p.get("price")) and num(base_price(p.get("price"))) > 100000]
     sqfts = [num(p.get("sqft", "")) for _, _, p in plans if num(p.get("sqft", ""))]
     chips = '<a href="#" class="chip is-active" data-filter="plan:all" role="button" aria-pressed="true">All builders</a>' + "".join(
         f'<a href="#" class="chip" data-filter="plan:{b["slug"]}" role="button" aria-pressed="false">{esc(b["short"])}</a>' for b in BUILDERS)
@@ -25,8 +31,7 @@ def pages():
         v = (v or "").split(" A/C")[0].split("(")[0].replace(" sq ft", "").strip()
         return v
     def short_price(v):
-        v = (v or "").strip()
-        return v if v.startswith("$") and len(v) <= 14 else ("On request" if not v.startswith("$") else v.split("(")[0].strip())
+        return base_price(v) or "On request"
     def tidy(v, n=16):
         v = re.sub(r"\s*\(.*?\)", "", str(v or "")).split(";")[0].strip()
         return "—" if v.lower() in ("unverified", "") else v[:n]
@@ -40,7 +45,7 @@ def pages():
         baths = tidy(p.get("baths", ""), 10) + (f" + {tidy(p['half_baths'], 4)}½" if p.get("half_baths") and p["half_baths"] not in ("", "0") else "")
         link = f'<a href="{esc(p["url"])}" target="_blank" rel="noopener nofollow">plan</a>' if p.get("url") else ""
         prow.append(f'<tr data-filter-group="plan" data-cat="{b["slug"]}"><td><a href="/builders/{b["slug"]}/">{esc(b["short"])}</a></td><td><b>{esc(p["name"])}</b></td><td>{esc(coll(c["name"]))}</td><td>{esc(tidy(c.get("lot_width", ""), 12))}</td>'
-                    f'<td class=num data-sort="{num(p.get("sqft", ""))}" title="{esc(p.get("sqft", ""))}">{esc(short_sqft(p.get("sqft", "")))}</td><td>{esc(st)}</td><td>{esc(tidy(p.get("beds", ""), 8))}</td><td>{esc(baths)}</td><td>{esc(tidy(p.get("garage", ""), 14))}</td><td class=num data-sort="{num(p.get("price", "")) if p.get("price", "").strip().startswith("$") else 0}" title="{esc(p.get("price", ""))}">{esc(short_price(p.get("price", "")))}</td><td>{link}</td></tr>')
+                    f'<td class=num data-sort="{num(p.get("sqft", ""))}" title="{esc(p.get("sqft", ""))}">{esc(short_sqft(p.get("sqft", "")))}</td><td>{esc(st)}</td><td>{esc(tidy(p.get("beds", ""), 8))}</td><td>{esc(baths)}</td><td>{esc(tidy(p.get("garage", ""), 14))}</td><td class=num data-sort="{num(base_price(p.get("price")))}" title="{esc(p.get("price", ""))}">{esc(short_price(p.get("price", "")))}</td><td>{link}</td></tr>')
     qrow = []
     for b, q in qmis:
         link = f'<a href="{esc(q["url"])}" target="_blank" rel="noopener nofollow">listing</a>' if q.get("url") else ""
@@ -52,7 +57,7 @@ def pages():
                  f'<p class="table-note">{len(qmis)} priced listings shown. Public listings checked {esc(F.QMI_AS_OF)}; this is not an exhaustive count. Confirm price and estimated completion with the builder.</p>')
     intro = (f"<strong>SeaFlower offers {len(plans)} floor plans from five builders, from about {min(sqfts):,} to {max(sqfts):,} square feet, with published base prices from "
              f"${min(prices):,} to ${max(prices):,}.</strong> Issa Homes estate plans are priced on request above $1.25 million. {len(qmis)} verified priced quick move-ins are shown below. "
-             "Every price below is quoted exactly as the builder publishes it and excludes lot premiums, options and closing costs.")
+             "Base plan prices exclude lot premiums and options. Quick move-in prices are advertised for specific homes; confirm inclusions and closing costs with the builder.")
     PRICE_MD = """
 ## What "base price" leaves out
 

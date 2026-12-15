@@ -219,7 +219,7 @@ BUILDER = {
                 {
                     "name": "The Colston",
                     "price": "$709,990",
-                    "sqft": "3,030–3,026",
+                    "sqft": "3,004–3,026",
                     "stories": "1",
                     "beds": "4",
                     "baths": "3",
