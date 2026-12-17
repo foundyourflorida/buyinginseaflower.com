@@ -13,7 +13,7 @@ BUILDER = {
         "rear-load Bungalow Homes on 45-foot homesites (from $469,990) and Classic Homes "
         "on 60-foot homesites (from $624,990) — in SeaFlower's middle price tier."
     ),
-    "price_phrase": "From the $500s (Bungalow Homes) and from the $600s (Classic Homes)",
+    "price_phrase": "From $469,990 (Bungalow Homes) and $624,990 (Classic Homes)",
     "price_low": 469990,
     "price_high": 709990,
     "lot_widths": ["45'", "60'"],
@@ -39,15 +39,14 @@ BUILDER = {
         {
             "name": "SeaFlower – Bungalow Homes",
             "lot_width": "45'",
-            "price_phrase": "From the $500s",
+            "price_phrase": "From $469,990",
             "sqft": "1,615–2,193",
             "plan_count": 4,
             "summary": (
                 "Detached single-family bungalow homes on 45-foot homesites with rear-load "
                 "garages: four plans (only the Marina is two-story) with two to four bedrooms, "
                 "two to three full baths and two- to three-car garages. DWH says it is 'now "
-                "selling a new phase of homes'; base prices start at $469,990 (the neighborhood "
-                "page's hidden card value reads 'From the $469s')."
+                "selling a new phase of homes'; published base prices start at $469,990."
             ),
             "url": "https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-bungalow-homes",
             "plans": [
@@ -111,7 +110,7 @@ BUILDER = {
         {
             "name": "SeaFlower – Classic Homes",
             "lot_width": "60'",
-            "price_phrase": "From the $600s",
+            "price_phrase": "From $624,990",
             "sqft": "2,343–3,777",
             "plan_count": 8,
             "summary": (
@@ -235,19 +234,9 @@ BUILDER = {
         },
     ],
     "base_price_update": "Dec 10, 2026",
-    "qmi_verified": "2026-12-12",
-    "qmi_note": 'See the builder’s Bungalow and Classic collection pages for inventory not shown.',
-    "quick_move_ins": [
-        {'plan': 'The Rubytail',
-         'address': '4807 Southampton Street, Bradenton, FL 34210',
-         'price': '$1,076,990',
-         'sqft': '2,850',
-         'beds': '4',
-         'baths': '3.5',
-         'garage': '2-car',
-         'ready': 'Est. Apr 1, 2027',
-         'url': 'https://www.davidweekleyhomes.com/homes-ready-soon/fl/sarasota/bradenton/seaflower-classic-homes/39480055'},
-    ],
+    "qmi_verified": "2026-12-17",
+    "qmi_note": "No priced homes verified on the public builder pages on Dec 17. The former 4807 Southampton Street listing now points to the Classic Homes collection, so its current price and availability are unconfirmed. That does not mean the home sold.",
+    "quick_move_ins": [],
     "sales_office": {
         "address": "7635 Addison Ave., Bradenton, FL 34210",
         "phone": "(941) 306-4384",

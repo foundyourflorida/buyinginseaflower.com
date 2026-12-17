@@ -228,7 +228,7 @@ BUILDER = {
         },
     ],
     "base_price_update": "Dec 9, 2026",
-    "qmi_verified": "2026-12-11",
+    "qmi_verified": "2026-12-17",
     "qmi_note": 'Completion months are builder estimates, not closing commitments.',
     "quick_move_ins": [
         {'plan': 'Contour',
@@ -283,7 +283,7 @@ BUILDER = {
          'beds': '3',
          'baths': '2.5',
          'garage': '2-car',
-         'ready': 'Available now (builder)',
+         'ready': 'Est. Dec 2026',
          'url': 'https://www.pulte.com/homes/florida/sarasota/bradenton/seaflower-211383/burbank-698350/1153262'},
     ],
     "sales_office": {
