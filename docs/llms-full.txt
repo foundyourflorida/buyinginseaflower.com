@@ -802,11 +802,13 @@ Home
 
  Plan Address Price Sq ft Beds / baths Status 
  Carmel 4440 Westlake Street $399,999 1,694 3 / 2 full Est. Feb 21, 2027 listing
- Ruby 8136 Laurel Garden Avenue $437,999 1,486 2 / 2 Est. Feb 11, 2027 listing
- Ruby 8132 Laurel Garden Avenue $438,999 1,486 2 / 2 Est. Feb 11, 2027 listing
- Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 15, 2027 listing
- Ruby 8222 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 15, 2027 listing
+ Ruby 8136 Laurel Garden Avenue $437,999 1,486 2 / 2 Est. Feb 4, 2027 listing
+ Ruby 8132 Laurel Garden Avenue $438,999 1,486 2 / 2 Est. Feb 4, 2027 listing
+ Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 16, 2027 listing
+ Ruby 8222 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 16, 2027 listing
  Topaz 8140 Laurel Garden Avenue $469,999 1,671 2 / 2 Est. Mar 21, 2027 listing
+ Ruby 8206 Laurel Garden Avenue $436,999 1,486 2 / 2 Est. Apr 3, 2027 listing
+ Ruby 8148 Laurel Garden Avenue $442,999 1,486 2 / 2 Est. Apr 3, 2027 listing
  Bay Harbor, Coastal Scheme 2 4414 Sunset Garden St $415,999 1,706 3 / 2.5 Move-in ready listing
  Bay Harbor, Coastal Scheme 2 4444 Westlake St $419,999 1,698 3 / 2.5 Est. Feb 21, 2027 listing
  Bay Harbor 8331 Reflection Parkway $429,999 1,698 3 / 2.5 Est. May 6, 2027 listing
@@ -831,6 +833,8 @@ Home
 
  Incentives and promotions
 
+ Active Fly & Buy (M/I Homes of Sarasota) (as of 2026-12-18)
+ M/I links this division offer from its SeaFlower page. M/I Homes of Sarasota advertises up to $2,000 toward documented eligible travel and accommodations, payable at closing on a qualifying home purchased Oct 8, 2026 through Apr 30, 2027. Present proof of expenses at contract; M/I may request other documentation. Confirm eligibility and whether it can be combined with any other offer before booking travel. source
  Active Holiday of Homes (Sarasota-area promotion) (as of 2026-12-09)
  SeaFlower is listed in the division campaign. For select quick move-ins that can close by Dec 31, 2026, M/I advertises up to $160,000 off on new contracts and up to $10,000 in closing-cost help with M/I Financial, subject to loan and community caps. Amounts vary by home; no SeaFlower lot or amount is confirmed. No other offers, cancellations, rewrites or transfers. source
  Expired Summer Savings in SeaFlower (as of 2026-09-03)
@@ -2021,11 +2025,13 @@ Home
 
  Builder Plan Address Price Sq ft Beds / baths Status 
  M/I Homes Carmel 4440 Westlake Street $399,999 1,694 3 / 2 full; confirm powder room Est. Feb 21, 2027 listing
- M/I Homes Ruby 8136 Laurel Garden Avenue $437,999 1,486 2 / 2 Est. Feb 11, 2027 listing
- M/I Homes Ruby 8132 Laurel Garden Avenue $438,999 1,486 2 / 2 Est. Feb 11, 2027 listing
- M/I Homes Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 15, 2027 listing
- M/I Homes Ruby 8222 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 15, 2027 listing
+ M/I Homes Ruby 8136 Laurel Garden Avenue $437,999 1,486 2 / 2 Est. Feb 4, 2027 listing
+ M/I Homes Ruby 8132 Laurel Garden Avenue $438,999 1,486 2 / 2 Est. Feb 4, 2027 listing
+ M/I Homes Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 16, 2027 listing
+ M/I Homes Ruby 8222 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 16, 2027 listing
  M/I Homes Topaz 8140 Laurel Garden Avenue $469,999 1,671 2 / 2 Est. Mar 21, 2027 listing
+ M/I Homes Ruby 8206 Laurel Garden Avenue $436,999 1,486 2 / 2 Est. Apr 3, 2027 listing
+ M/I Homes Ruby 8148 Laurel Garden Avenue $442,999 1,486 2 / 2 Est. Apr 3, 2027 listing
  M/I Homes Bay Harbor, Coastal Scheme 4414 Sunset Garden St $415,999 1,706 3 / 2.5 Move-in ready listing
  M/I Homes Bay Harbor, Coastal Scheme 4444 Westlake St $419,999 1,698 3 / 2.5 Est. Feb 21, 2027 listing
  M/I Homes Bay Harbor 8331 Reflection Parkway $429,999 1,698 3 / 2.5 Est. May 6, 2027 listing
@@ -2043,7 +2049,7 @@ Home
  Cardel Coral 7612 Merritt Ave $723,781 2,048 3 / 3 Move-in ready listing
  Cardel Coral 7615 Merritt Ave $739,481 2,048 3 / 3 Move-in ready listing
 
- 22 priced listings shown. Public listings checked December 17, 2026; this is not an exhaustive count. Confirm price and estimated completion with the builder.
+ 24 priced listings shown. Public listings checked December 18, 2026; this is not an exhaustive count. Confirm price and estimated completion with the builder.
 
  Get this week's quick move-in list with incentives
  I update the inventory list weekly with the incentives builders are not putting on the website. I will send the current one.
@@ -2285,7 +2291,7 @@ Home
 
  Is SeaFlower gated? No gates appear on the site plan or in any developer material, and the internal streets are being turned over to Manatee County as public roads. Treat it as a non-gated community.
 
- What amenities are there, and when do they open? The Garden Club is the resident-only amenity campus on Lake Flores Park: Plumeria Hall (lounge, catering kitchen, conference room), a Gathering Hall for events, a fitness center with studio, a zero-entry resort pool with lap lanes and spa, four pickleball courts, an event lawn and amphitheater, a fire pit and a playground. It broke ground in July 2025 and is scheduled to open in fall 2026. Around it are the 2.5-mile Lake Flores Trail, a nature trail, two dog parks and pocket parks.
+ What amenities are there, and when do they open? The Garden Club is the resident-only amenity campus on Lake Flores Park: Plumeria Hall (lounge, catering kitchen, conference room), a Gathering Hall for events, a fitness center with studio, a zero-entry resort pool with lap lanes and spa, four pickleball courts, an event lawn and amphitheater, a fire pit and a playground. It broke ground in July 2025. M/I Homes advertises open amenities, but that banner does not identify which Garden Club facilities are open. Ask the developer or HOA for the current resident-access schedule. Around it are the 2.5-mile Lake Flores Trail, a nature trail, two dog parks and pocket parks.
 
  Is there really only one pool for 4,000 homes? For Phase One, yes: one amenity campus, The Garden Club, serves the 1,063 Phase One homes. Amenity plans for later phases have not been published. In my experience the developer sizes the first amenity center for the first phase and adds facilities as later phases open, but I would not buy on the assumption of a second pool until it is on a plan. The Village Center, the trail and the beach three miles away do a lot of the lifestyle work here.
  Insider perspective 
@@ -2342,13 +2348,13 @@ Home
  Prices, HOA, CDD, taxes and insurance
  11 questions 
  The recurring numbers and the one-time ones.
- What are the HOA fees and what do they cover? $300.88 a month for a single-family home, $308.43 for a townhome and $327.70 for a twin villa, per the developer's December 2025 information sheet and David Weekley's pages. The fee includes 1-Gig fiber internet, front and rear yard landscape maintenance, the parks and trails, and operation of The Garden Club. Townhome and villa fees add exterior maintenance, insurance and reserves. The clubhouse portion is abated until The Garden Club is substantially complete, so expect a step up after it opens.
+ What are the HOA fees and what do they cover? $300.88 a month for a single-family home, $308.43 for a townhome and $327.70 for a twin villa, per the developer's December 2025 information sheet and David Weekley's pages. The fee includes 1-Gig fiber internet, front and rear yard landscape maintenance, the parks and trails, and operation of The Garden Club. Townhome and villa fees add exterior maintenance, insurance and reserves. The December 2025 sheet tied clubhouse assessment abatement to substantial completion. Ask the HOA for the current fee and abatement status for the specific home.
 
  Is there a CDD? How much, and for how long? Yes, the Lake Flores Community Development District, created by Manatee County in January 2022. In the FY2027 proposed budget the annual assessment is $1,473 for a townhome, $1,581 for a twin villa, $1,750 to $2,979 for Phase 1B1 lots, $2,092 to $3,409 for Phase 1B2 lots, and $3,335 to $4,605 for Phase 1C lots, depending on lot width. Debt portions run until the bonds mature (2054 to 2056) and can be prepaid; the operations portion (about $400) continues. Full tables on the costs page .
 
  Why do two homes on the same size lot have different CDD fees? Because they are in different phases with different bond series. Phase 1B lots are on the 2023 bonds, and much of one series was prepaid by builders at lot closing, which lowered those assessments in FY2027. Phase 1C lots are on the $20.9 million Series 2026 bonds issued in February 2026, which is why a 50-foot lot there is about $3,899 a year versus $2,280 in Phase 1B2. Ask which phase your lot is in before you compare.
 
- Do I pay HOA and CDD before the amenities are built? Yes. HOA dues start at closing; the CDD assessment appears on the tax bill once the lot is on the roll. The developer has abated the clubhouse portion of the HOA until The Garden Club opens, which is the one concession. Every master-planned community works this way in its first years; the trail, parks and lawn service you are paying for exist now, the pool does not yet.
+ Do I pay HOA and CDD before the amenities are built? Yes. HOA dues start at closing; the CDD assessment appears on the tax bill once the lot is on the roll. The December 2025 information sheet tied a clubhouse assessment abatement to substantial completion. Confirm current charges and amenity access separately with the HOA.
 
  What will my property taxes be? The tax district covering SeaFlower (Cedar Hammock Fire Control District, unincorporated Manatee County) adopted 14.6100 mills for 2025; David Weekley's pages show 14.671, the 2024 rate. Rule of thumb: taxable value times 1.46%, plus the CDD assessment. A $600,000 home with a $50,000 homestead exemption is roughly $8,000 a year before the CDD. Use the Manatee County Property Appraiser's estimator for a specific parcel.
 
