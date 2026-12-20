@@ -306,6 +306,13 @@ BUILDER = {
     ],
     "incentives": [
         {
+            "title": "Lower Payments — 7/6 conventional ARM (M/I Homes of Sarasota)",
+            "detail": "M/I Financial (NMLS #50684) division offer linked by SeaFlower: 4.875% rate years 1–7 / 5.914% APR, 30-year 7/6 ARM ($500K price, 20% down). New contracts from Dec 2, 2026; close by Jan 29, 2027; primary home, 720+ FICO, lender approval. Rates/payments adjust after 7 years and every 6 months thereafter; lifetime rate 2.75–9.875%. No rewrites, transfers or cancellations. Lot and rate lock unconfirmed; see source.",
+            "status": "active",
+            "as_of": "2026-12-20",
+            "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/lower-payments",
+        },
+        {
             "title": "Fly & Buy (M/I Homes of Sarasota)",
             "detail": "M/I links this division offer from its SeaFlower page. M/I Homes of Sarasota advertises up to $2,000 toward documented eligible travel and accommodations, payable at closing on a qualifying home purchased Oct 8, 2026 through Apr 30, 2027. Present proof of expenses at contract; M/I may request other documentation. Confirm eligibility and whether it can be combined with any other offer before booking travel.",
             "status": "active",
