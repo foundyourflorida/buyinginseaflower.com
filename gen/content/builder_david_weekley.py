@@ -304,16 +304,13 @@ BUILDER = {
         {
             "title": "Special Employee Discount Event — 7% off base price",
             "detail": (
-                "'From September 1-30, 2026, you'll receive 7% off the base price of your new "
-                "home ... in select Tampa-, Manatee- and Sarasota-area communities.' Maximum "
-                "incentive $40,000; does not apply to options, lot premiums or other incentives; "
-                "must be presented to the Sales Consultant before contract signing; not valid on "
-                "previously written contracts. Fine print: 'The communities of Central Living – "
-                "South Tampa, Central Living – Urban City Home, South Tampa – Urban Collection and "
-                "SeaFlower are excluded from this offer.'"
+                "Through December 31, 2026 (extended from September), David Weekley advertises 7% off "
+                "base price, capped at $40,000, in select Tampa, Manatee and Sarasota communities. "
+                "SeaFlower is expressly excluded. The discount excludes options, lot premiums and other "
+                "incentives; no previously written contracts."
             ),
             "status": "excluded",
-            "as_of": "2026-09-03",
+            "as_of": "2026-12-21",
             "url": "https://www.davidweekleyhomes.com/promo/employee-pricing-tam",
         },
         {
@@ -332,13 +329,11 @@ BUILDER = {
         {
             "title": "Open House Weekends in Tampa and Sarasota",
             "detail": (
-                "'Every third weekend of the month in 2026. Saturdays and Sundays. Noon-3 p.m.' "
-                "Remaining 2026 dates: September 19-20, October 17-18, November 21-22, December "
-                "19-20. No incentive attached; applies to 'any of our Tampa-, Manatee- or "
-                "Sarasota-area communities' (SeaFlower not named individually)."
+                "The 2026 third-weekend open house series ended December 19–20, 2026. "
+                "No discount was attached. Check the builder for 2027 dates; no new event schedule is confirmed."
             ),
-            "status": "active",
-            "as_of": "2026-09-03",
+            "status": "expired",
+            "as_of": "2026-12-21",
             "url": "https://www.davidweekleyhomes.com/promo/open-house-weekends-tampa-sarasota",
         },
         {

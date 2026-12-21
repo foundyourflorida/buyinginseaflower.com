@@ -228,7 +228,7 @@ BUILDER = {
         },
     ],
     "base_price_update": "Dec 9, 2026",
-    "qmi_verified": "2026-12-19",
+    "qmi_verified": "2026-12-21",
     "qmi_note": 'Completion months are builder estimates, not closing commitments. 7606 Fulham Avenue is no longer on the public list; its current status is unconfirmed.',
     "quick_move_ins": [
         {'plan': 'Hallmark',
@@ -274,7 +274,7 @@ BUILDER = {
          'beds': '3',
          'baths': '2.5',
          'garage': '2-car',
-         'ready': 'Est. Dec 2026',
+         'ready': 'Available now (builder)',
          'url': 'https://www.pulte.com/homes/florida/sarasota/bradenton/seaflower-211383/burbank-698350/1153262'},
         {'plan': 'Burbank',
          'address': '8111 Addison Avenue, Bradenton, FL 34210 (Homesite 29900)',
