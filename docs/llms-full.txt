@@ -295,7 +295,7 @@ Home
  1C Cottage 50' 140 
  1C Classic 60' 136 
 
- Lot counts from the Lake Flores CDD FY2027 assessment roll. Phase 1C is financed by the Series 2026 bonds, which is why its CDD assessment is higher.
+ Lot counts from the Lake Flores CDD FY2027 adopted assessment schedule. Phase 1C is financed by the Series 2026 bonds, which is why its CDD assessment is higher.
 
  Trent's take
  Ask which phase your lot sits in before you sign. It changes your CDD line by more than $1,500 a year between Phase 1B2 and Phase 1C on the same 50-foot lot, and it tells you whether the streets around you are finished or still a construction zone. The best premium lots in each release, lake, park and corner, go in the first few weeks.
@@ -804,8 +804,8 @@ Home
  Carmel 4440 Westlake Street $399,999 1,694 3 / 2 full Est. Feb 21, 2027 listing
  Ruby 8136 Laurel Garden Avenue $437,999 1,486 2 / 2 Est. Feb 6, 2027 listing
  Ruby 8132 Laurel Garden Avenue $438,999 1,486 2 / 2 Est. Feb 6, 2027 listing
- Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 16, 2027 listing
- Ruby 8222 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 16, 2027 listing
+ Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 14, 2027 listing
+ Ruby 8222 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 14, 2027 listing
  Topaz 8140 Laurel Garden Avenue $469,999 1,671 2 / 2 Est. Mar 21, 2027 listing
  Ruby 8206 Laurel Garden Avenue $436,999 1,486 2 / 2 Est. Apr 3, 2027 listing
  Ruby 8148 Laurel Garden Avenue $442,999 1,486 2 / 2 Est. Apr 3, 2027 listing
@@ -818,7 +818,7 @@ Home
  Annapolis 4422 Sunset Garden St $567,999 2,406 3 / 2.5 Move-in ready listing
  Annapolis 4418 Sunset Garden St $579,999 2,406 3 / 3 Move-in ready listing
 
- Public listings checked Dec 19, 2026. Inventory and pricing can change. Includes townhomes and villas with verified public listings. Ready dates are builder estimates. Confirm the remaining details, availability and any unlisted homes with M/I.
+ Public listings checked Dec 22, 2026. Inventory and pricing can change. Includes townhomes and villas with verified public listings. Ready dates are builder estimates. Confirm the remaining details, availability and any unlisted homes with M/I.
 
  Model homes and sales office
 
@@ -1586,10 +1586,10 @@ Home
 
  Item As quoted 
  HOA (as quoted by builder) $300.88/month for single-family per the Dec 8, 2025 '2026 SeaFlower HOA and CDD Information Sheet' (community-level; Cardel publishes no figure). Cardel states 'Full yard landscape maintenance and internet are included in the HOA.' Covers common areas, parks, trails and landscaping, 1 Gig fiber internet to each home, front and rear yard landscape maintenance, and The Garden Club clubhouse (clubhouse assessment abated until construction is substantially complete). Line items: Common Area Operating $62.90 + Single Family Landscaping $151.67 + Clubhouse $46.31 + Internet $40.00. Billed monthly through ICON Management Services Florida. Townhome $308.43; Villa $327.70. 
- CDD (as quoted by builder) Lake Flores Community Development District (est. Jan 11, 2022; manager Wrathell, Hunt and Associates, 877-276-0889). FY2026 adopted total annual assessment per unit (O&M + debt service): Phase 1B1 SF 50' $4,108.34 / SF 60' $4,849.55 (or $2,014.81 / $2,337.31 where the Series 2023A-2 portion was prepaid); Phase 1B2 SF 50' $3,905.03 / SF 60' $4,611.21; Phase 1C $29.00 (no bonds yet). FY2027 adopted (projected on-roll): Phase 1B1 SF 50' $2,011.00 / SF 60' $2,333.50; Phase 1B2 SF 50' $2,279.75 / SF 60' $2,656.01; Phase 1C (Series 2026 bonds) SF 50' $3,899.09 / SF 60' $4,604.78. O&M portion roughly $370–$402/yr. Which phase/bond series covers Cardel's Merritt Ave, Highgrove Ave and Flower Fields Trail lots is unverified.
+ CDD (as quoted by builder) Lake Flores Community Development District (est. Jan 11, 2022; manager Wrathell, Hunt and Associates, 877-276-0889). FY2026 adopted total annual assessment per unit (O&M + debt service): Phase 1B1 SF 50' $4,108.34 / SF 60' $4,849.55 (or $2,014.81 / $2,337.31 where the Series 2023A-2 portion was prepaid); Phase 1B2 SF 50' $3,905.03 / SF 60' $4,611.21; Phase 1C $29.00 (no bonds yet). FY2027 adopted (projected on-roll for 1B1/1B2; off-roll for 1C): Phase 1B1 SF 50' $2,011.00 / SF 60' $2,333.50; Phase 1B2 SF 50' $2,279.75 / SF 60' $2,656.01; Phase 1C (Series 2026 bonds) SF 50' $3,899.09 / SF 60' $4,604.78. O&M portion roughly $370–$402/yr. Which phase/bond series covers Cardel's Merritt Ave, Highgrove Ave and Flower Fields Trail lots is unverified.
  Tax rate (as quoted) unverified 
 
- Cardel does not publish HOA or CDD dollar figures; all fee numbers are community-level. HOA capital contribution / working-capital fee at closing not listed on the Dec 2025 sheet (unverified). The HOA budget is described as 'conceptual and subject to further refinements', reflects full Phase 1 build-out, and the HOA has not elected statutory reserves. The FY2027 figures are from the adopted budget’s projected on-roll schedule. Confirm the effective assessment for the parcel. Full HOA and CDD tables by phase and lot are on the costs and fees page .
+ Cardel does not publish HOA or CDD dollar figures; all fee numbers are community-level. HOA capital contribution / working-capital fee at closing not listed on the Dec 2025 sheet (unverified). The HOA budget is described as 'conceptual and subject to further refinements', reflects full Phase 1 build-out, and the HOA has not elected statutory reserves. The FY2027 figures are from the adopted budget’s projected on-roll and off-roll schedules. Confirm the effective assessment and collection method for the parcel. Full HOA and CDD tables by phase and lot are on the costs and fees page .
 
  Warranty, lender, design center and construction
 
@@ -2031,8 +2031,8 @@ Home
  M/I Homes Carmel 4440 Westlake Street $399,999 1,694 3 / 2 full; confirm powder room Est. Feb 21, 2027 listing
  M/I Homes Ruby 8136 Laurel Garden Avenue $437,999 1,486 2 / 2 Est. Feb 6, 2027 listing
  M/I Homes Ruby 8132 Laurel Garden Avenue $438,999 1,486 2 / 2 Est. Feb 6, 2027 listing
- M/I Homes Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 16, 2027 listing
- M/I Homes Ruby 8222 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 16, 2027 listing
+ M/I Homes Ruby 8218 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 14, 2027 listing
+ M/I Homes Ruby 8222 Laurel Garden Avenue $439,999 1,486 2 / 2 Est. Jan 14, 2027 listing
  M/I Homes Topaz 8140 Laurel Garden Avenue $469,999 1,671 2 / 2 Est. Mar 21, 2027 listing
  M/I Homes Ruby 8206 Laurel Garden Avenue $436,999 1,486 2 / 2 Est. Apr 3, 2027 listing
  M/I Homes Ruby 8148 Laurel Garden Avenue $442,999 1,486 2 / 2 Est. Apr 3, 2027 listing
@@ -2108,7 +2108,7 @@ Home
  What a SeaFlower home really costs per month 
 
  A SeaFlower home carries four recurring costs on top of the mortgage:
- an HOA fee of $300.88 a month for a single-family home ($308.43 townhome, $327.70 villa) that includes 1-Gig fiber and full yard maintenance; a Lake Flores CDD assessment of roughly $1,475 to $4,605 a year depending on your phase and lot width, billed on the tax bill; Manatee County property taxes at about 14.61 mills; and homeowner's insurance. On a $486,000 bungalow with 20% down at 6.5%, that works out to roughly $3,730 a month all-in. Figures verified September 3, 2026.
+ an HOA fee of $300.88 a month for a single-family home ($308.43 townhome, $327.70 villa) that includes 1-Gig fiber and full yard maintenance; a Lake Flores CDD assessment of roughly $1,475 to $4,605 a year depending on your phase and lot width (confirm the parcel and collection method); Manatee County property taxes at about 14.61 mills; and homeowner's insurance. On a $486,000 bungalow with 20% down at 6.5%, that works out to roughly $3,730 a month all-in. Figures verified September 3, 2026.
 
  Updated September 3, 2026 Sources: Lake Flores CDD budgets, developer HOA sheet, builder pages 
 
@@ -2148,13 +2148,13 @@ Home
 
  A Community Development District is a special-purpose government that sells tax-exempt bonds to build a community's infrastructure and pays them back through an annual assessment on each lot. At SeaFlower the district is the Lake Flores Community Development District , created by Manatee County in January 2022 and managed by Wrathell, Hunt and Associates. It paid for stormwater management, the wetlands and conservation areas, the multi-modal trail, the alleys and the streetlights.
 
- Your assessment has two parts: debt service on the bonds for your phase, and an operations-and-maintenance charge (about $400 a year). It shows up as a non-ad valorem line on your Manatee County tax bill every November, with up to a 4% discount for paying early. Because the debt is fixed to the lot, it does not go up with your home's value, and it can be prepaid in a lump sum.
+ Your assessment has two parts: debt service on the bonds for your phase, and an operations-and-maintenance charge (about $400 a year). On-roll assessments appear as a non-ad valorem line on the Manatee County tax bill, with an early-payment discount where applicable. The FY2027 schedule also lists off-roll assessments; confirm the collection method for your exact parcel. Because the debt is fixed to the lot, it does not go up with your home's value, and it can be prepaid in a lump sum.
 
  The number depends on which phase your lot is in and how wide it is. Phase 1C lots carry the Series 2026 bonds, which is why they are noticeably higher than Phase 1B lots of the same width.
 
  Lake Flores CDD assessments by phase and lot
 
- FY2027 adopted budget: projected on-roll assessments
+ FY2027 adopted budget: projected assessments
 
  Phase Lot Per year 
  Phase N1 Townhome $1,473.49 
@@ -2173,7 +2173,7 @@ Home
  Phase 1C 50' $3,899.09 
  Phase 1C 60' $4,604.78 
 
- Adopted budget, p. 14 (projected annual on-roll totals per unit; confirm the specific parcel). Phase N1 and 1B include $398.48 operations and maintenance; Phase 1C includes $370.58.
+ Adopted budget, p. 14, checked Dec 22, 2026. N1 and 1B are projected on-roll totals ($398.48 O&M); Phase 1C is projected off-roll ($370.58 O&M). Confirm the parcel assessment and collection method; off-roll figures are not proof of a current tax-bill charge.
 
  FY2026, by product (developer information sheet)
 
@@ -2354,7 +2354,7 @@ Home
  The recurring numbers and the one-time ones.
  What are the HOA fees and what do they cover? $300.88 a month for a single-family home, $308.43 for a townhome and $327.70 for a twin villa, per the developer's December 2025 information sheet and David Weekley's pages. The fee includes 1-Gig fiber internet, front and rear yard landscape maintenance, the parks and trails, and operation of The Garden Club. Townhome and villa fees add exterior maintenance, insurance and reserves. The December 2025 sheet tied clubhouse assessment abatement to substantial completion. Ask the HOA for the current fee and abatement status for the specific home.
 
- Is there a CDD? How much, and for how long? Yes, the Lake Flores Community Development District, created by Manatee County in January 2022. In the FY2027 proposed budget the annual assessment is $1,473 for a townhome, $1,581 for a twin villa, $1,750 to $2,979 for Phase 1B1 lots, $2,092 to $3,409 for Phase 1B2 lots, and $3,335 to $4,605 for Phase 1C lots, depending on lot width. Debt portions run until the bonds mature (2054 to 2056) and can be prepaid; the operations portion (about $400) continues. Full tables on the costs page .
+ Is there a CDD? How much, and for how long? Yes, the Lake Flores Community Development District, created by Manatee County in January 2022. In the FY2027 adopted budget the projected annual assessment is $1,473 for a townhome, $1,581 for a twin villa, $1,750 to $2,979 for Phase 1B1 lots, $2,092 to $3,409 for Phase 1B2 lots, and $3,335 to $4,605 for Phase 1C lots, depending on lot width. N1 and 1B are on-roll; Phase 1C is off-roll in the adopted schedule. Confirm the actual parcel and collection method. Debt portions run until the bonds mature (2054 to 2056) and can be prepaid; the operations portion (about $400) continues. Full tables on the costs page .
 
  Why do two homes on the same size lot have different CDD fees? Because they are in different phases with different bond series. Phase 1B lots are on the 2023 bonds, and much of one series was prepaid by builders at lot closing, which lowered those assessments in FY2027. Phase 1C lots are on the $20.9 million Series 2026 bonds issued in February 2026, which is why a 50-foot lot there is about $3,899 a year versus $2,280 in Phase 1B2. Ask which phase your lot is in before you compare.
 
@@ -3101,6 +3101,8 @@ Home
  The FY2027 proposed assessments
 
  Presented in May 2026 and heard in August 2026. Per lot, per year, including operations and maintenance:
+
+ Dec 22, 2026 update: The adopted FY2027 budget, p. 14, confirms these totals. Its N1 and 1B figures are projected on-roll; Phase 1C figures are projected off-roll. Confirm the actual assessment and collection method for the specific parcel before relying on the estimate.
 
  Phase Lot FY2027 proposed, per year 
  Phase N1 Townhome $1,473.49 

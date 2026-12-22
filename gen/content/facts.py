@@ -110,7 +110,7 @@ CDD = {
     "pays_for": "stormwater management, wetlands and conservation areas, the multi-modal trail, alleys and streetlights",
     "bonds": "Series 2023A-1 ($23,375,000, final maturity 2054), Series 2023A-2, and Series 2026 ($20,885,000 issued Feb 24, 2026 for Phase 1C)",
     "om": "$402.29 per unit in FY2026; about $398 (Phases 1B and N1) or $371 (Phase 1C) in the adopted FY2027 budget",
-    "collection": "Billed on the Manatee County property-tax bill each November, with up to a 4% discount for early payment",
+    "collection": "On-roll assessments are billed on the Manatee County property-tax bill; the FY2027 schedule also includes off-roll Phase 1C assessments. Confirm collection method for the exact parcel.",
     "fy2026": [("Row Homes / townhomes", "$1,477.30"), ("Village Homes / twin villas", "$1,584.80"), ("Bungalow 42'", "$1,756.81"), ("Bungalow 45'", "$1,853.56"), ("Cottage 50'", "$2,014.81"), ("Classic 60'", "$2,337.31"), ("Estate 80'", "$2,982.32")],
     "fy2027": [
         ("Phase N1", "Townhome", "$1,473.49"), ("Phase N1", "Twin villa", "$1,580.99"),

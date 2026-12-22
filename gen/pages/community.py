@@ -77,7 +77,7 @@ def pages():
     {photo_banner("aerial-lake-flores", "Phase One around Lake Flores, looking west to the Gulf (rendering courtesy of the developer)")}
     <p class="lead">Phase One is 1,063 homes in four sub-phases around Lake Flores. As of April 2026, 784 of those homesites had been released, with 400 lots finished and 384 more under construction through 2026. Phase Two is expected to start around 2027.</p>
     <div class="grid grid-2" style="align-items:start">
-      <div>{table(["Phase", "Product", "Lots"], [(p, prod, n) for p, prod, n, w in F.LOT_MIX], numeric_cols=(2,), note="Lot counts from the Lake Flores CDD FY2027 assessment roll. Phase 1C is financed by the Series 2026 bonds, which is why its CDD assessment is higher.")}</div>
+      <div>{table(["Phase", "Product", "Lots"], [(p, prod, n) for p, prod, n, w in F.LOT_MIX], numeric_cols=(2,), note="Lot counts from the Lake Flores CDD FY2027 adopted assessment schedule. Phase 1C is financed by the Series 2026 bonds, which is why its CDD assessment is higher.")}</div>
       <div>
         {trent_take("Ask which phase your lot sits in before you sign. It changes your CDD line by more than $1,500 a year between Phase 1B2 and Phase 1C on the same 50-foot lot, and it tells you whether the streets around you are finished or still a construction zone. The best premium lots in each release, lake, park and corner, go in the first few weeks.")}
         <p class="note" style="margin-top:12px">Full buildout: {esc(F.COMMUNITY['buildout']['homes'])} homes, {esc(F.COMMUNITY['buildout']['apartments'])} apartments, {esc(F.COMMUNITY['buildout']['hotel_rooms'])} hotel rooms and {esc(F.COMMUNITY['buildout']['commercial'])}.</p>

@@ -79,6 +79,8 @@ Three bond series are outstanding: Series 2023A-1 ($23,375,000, maturing in 2054
 
 Presented in May 2026 and heard in August 2026. Per lot, per year, including operations and maintenance:
 
+**Dec 22, 2026 update:** The adopted FY2027 budget, p. 14, confirms these totals. Its N1 and 1B figures are projected on-roll; Phase 1C figures are projected off-roll. Confirm the actual assessment and collection method for the specific parcel before relying on the estimate.
+
 {cdd_table_html()}
 
 Two patterns matter. Phase 1B lots dropped in FY2027 because builders prepaid much of the 2023A-2 series at lot closing. Phase 1C lots are higher because the Series 2026 bonds are new and not prepaid; a 50-foot lot is $3,899 in Phase 1C versus $2,280 in Phase 1B2. David Weekley quotes $2,095.84 (Bungalow) and $2,660.36 (Classic) on its pages, which line up with the Phase 1B2 45- and 60-foot figures.

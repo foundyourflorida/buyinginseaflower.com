@@ -30,7 +30,7 @@ EXAMPLES = [
 INTRO = (
     "<strong>A SeaFlower home carries four recurring costs on top of the mortgage:</strong> an HOA fee of $300.88 a month for a single-family home "
     "($308.43 townhome, $327.70 villa) that includes 1-Gig fiber and full yard maintenance; a Lake Flores CDD assessment of roughly $1,475 to $4,605 a year "
-    "depending on your phase and lot width, billed on the tax bill; Manatee County property taxes at about 14.61 mills; and homeowner's insurance. "
+    "depending on your phase and lot width (confirm the parcel and collection method); Manatee County property taxes at about 14.61 mills; and homeowner's insurance. "
     "On a $486,000 bungalow with 20% down at 6.5%, that works out to roughly " + "{TOTAL_EXAMPLE}" + " a month all-in. Figures verified " + F.AS_OF + "."
 )
 
@@ -57,7 +57,7 @@ CDD_MD = """
 
 A Community Development District is a special-purpose government that sells tax-exempt bonds to build a community's infrastructure and pays them back through an annual assessment on each lot. At SeaFlower the district is the **Lake Flores Community Development District**, created by Manatee County in January 2022 and managed by Wrathell, Hunt and Associates. It paid for stormwater management, the wetlands and conservation areas, the multi-modal trail, the alleys and the streetlights.
 
-Your assessment has two parts: debt service on the bonds for your phase, and an operations-and-maintenance charge (about $400 a year). It shows up as a non-ad valorem line on your Manatee County tax bill every November, with up to a 4% discount for paying early. Because the debt is fixed to the lot, it does not go up with your home's value, and it can be prepaid in a lump sum.
+Your assessment has two parts: debt service on the bonds for your phase, and an operations-and-maintenance charge (about $400 a year). On-roll assessments appear as a non-ad valorem line on the Manatee County tax bill, with an early-payment discount where applicable. The FY2027 schedule also lists off-roll assessments; confirm the collection method for your exact parcel. Because the debt is fixed to the lot, it does not go up with your home's value, and it can be prepaid in a lump sum.
 
 The number depends on which phase your lot is in and how wide it is. Phase 1C lots carry the Series 2026 bonds, which is why they are noticeably higher than Phase 1B lots of the same width.
 """
@@ -138,8 +138,8 @@ def pages():
     <div class="prose">{md(CDD_MD)}</div>
 
     <h3 id="cdd-tables">Lake Flores CDD assessments by phase and lot</h3>
-    <p class="table-title">FY2027 adopted budget: projected on-roll assessments</p>
-    {table(["Phase", "Lot", "Per year"], cdd27, numeric_cols=(2,), note="Adopted budget, p. 14 (projected annual on-roll totals per unit; confirm the specific parcel). Phase N1 and 1B include $398.48 operations and maintenance; Phase 1C includes $370.58.")}
+    <p class="table-title">FY2027 adopted budget: projected assessments</p>
+    {table(["Phase", "Lot", "Per year"], cdd27, numeric_cols=(2,), note="Adopted budget, p. 14, checked Dec 22, 2026. N1 and 1B are projected on-roll totals ($398.48 O&M); Phase 1C is projected off-roll ($370.58 O&M). Confirm the parcel assessment and collection method; off-roll figures are not proof of a current tax-bill charge.")}
     <p class="table-title">FY2026, by product (developer information sheet)</p>
     {table(["Product", "Per year"], cdd26, numeric_cols=(1,), note="From the developer's HOA and CDD information sheet dated Dec 8, 2025; includes $402.29 operations and maintenance.")}
     <p class="note">{esc(F.CDD['builder_quotes'])} Bonds outstanding: {esc(F.CDD['bonds'])}. District manager: {esc(F.CDD['manager'])}.</p>
