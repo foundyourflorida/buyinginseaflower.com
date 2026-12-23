@@ -22,22 +22,22 @@ def money(x):
 EXAMPLES = [
     ("M/I Homes townhome (Row Home), Phase N1", 410000, 308.43, 1473.49, 2200),
     ("Pulte Scenic-series home on a 42' lot, Phase 1C", 430000, 300.88, 3334.52, 3000),
-    ("David Weekley Bungalow on a 45' lot, Phase 1B2", 486000, 300.88, 2091.63, 3200),
-    ("David Weekley Classic on a 60' lot, Phase 1B2", 655000, 300.88, 2656.01, 3800),
+    ("David Weekley Bungalow on a 45' lot, Phase 1B2", 486000, 305.56, 2091.63, 3200),
+    ("David Weekley Classic on a 60' lot, Phase 1B2", 655000, 305.56, 2656.01, 3800),
     ("Cardel Classic on a 60' lot, Phase 1C", 700000, 300.88, 4604.78, 4000),
 ]
 
 INTRO = (
-    "<strong>A SeaFlower home carries four recurring costs on top of the mortgage:</strong> an HOA fee of $300.88 a month for a single-family home "
-    "($308.43 townhome, $327.70 villa) that includes 1-Gig fiber and full yard maintenance; a Lake Flores CDD assessment of roughly $1,475 to $4,605 a year "
+    "<strong>A SeaFlower home carries four recurring costs on top of the mortgage:</strong> HOA assessments (the Dec 8, 2025 developer sheet estimated $300.88 single-family, "
+    "$308.43 townhome and $327.70 villa; David Weekley lists $305.56/month excluding amenity fees as of Dec 23, 2026; confirm current total); a Lake Flores CDD assessment of roughly $1,475 to $4,605 a year "
     "depending on your phase and lot width (confirm the parcel and collection method); Manatee County property taxes at about 14.61 mills; and homeowner's insurance. "
-    "On a $486,000 bungalow with 20% down at 6.5%, that works out to roughly " + "{TOTAL_EXAMPLE}" + " a month all-in. Figures verified " + F.AS_OF + "."
+    "On a $486,000 bungalow with 20% down at 6.5%, that works out to roughly " + "{TOTAL_EXAMPLE}" + " a month on the stated assumptions, before any additional HOA amenity fees. Other baseline figures dated " + F.AS_OF + "."
 )
 
 HOA_MD = """
 ## HOA: what $300.88 a month buys
 
-The SeaFlower Homeowners Association is managed by ICON Management. The monthly assessment covers 1-Gig fiber internet to every home, front and rear yard landscape maintenance, the parks and trails, and operation of The Garden Club once it opens. Townhome and villa owners pay a little more because their fee also funds exterior maintenance, insurance and reserves on the shared structures.
+The SeaFlower Homeowners Association is managed by ICON Management. The table below is the Dec 8, 2025 developer information sheet, not the current adopted HOA budget. Both [David Weekley Bungalow](https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-bungalow-homes) and [Classic](https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-classic-homes) pages listed $305.56/month excluding amenity fees when checked Dec 23, 2026. Do not treat this builder figure as a final assessment for all homes. Confirm the current amount and amenity assessment with ICON. The dated sheet describes 1-Gig fiber internet to every home, front and rear yard landscape maintenance, the parks and trails, and operation of The Garden Club once it opens. The dated townhome and villa estimates also cover exterior maintenance, insurance and reserves on the shared structures.
 
 | Home type | Monthly HOA | What is different |
 |---|---|---|
@@ -91,8 +91,8 @@ ONE_TIME_MD = """
 """
 
 FAQ = [
-    ("Does SeaFlower have a CDD?", "Yes. SeaFlower sits in the Lake Flores Community Development District, created by Manatee County in January 2022. The annual assessment ranges from about $1,475 for a townhome to about $4,605 for a 60-foot lot in Phase 1C, based on the FY2027 adopted budget, and it is billed on your property-tax bill."),
-    ("How much is the HOA at SeaFlower?", "$300.88 a month for a single-family home, $308.43 for a townhome and $327.70 for a twin villa, per the developer's December 2025 information sheet and David Weekley's community pages. The fee includes 1-Gig fiber internet and front and rear yard maintenance. The clubhouse portion is abated until The Garden Club opens."),
+    ("Does SeaFlower have a CDD?", "Yes. SeaFlower sits in the Lake Flores Community Development District, created by Manatee County in January 2022. The annual assessment ranges from about $1,475 for a townhome to about $4,605 for a 60-foot lot in Phase 1C, based on the FY2027 adopted budget, with N1 and 1B on-roll and 1C off-roll in the adopted schedule. Confirm parcel and collection method."),
+    ("How much is the HOA at SeaFlower?", "The December 2025 developer sheet estimated $300.88 single-family, $308.43 townhome and $327.70 twin villa per month. David Weekley lists $305.56/month excluding amenity fees as checked Dec 23, 2026. The current HOA budget, exact total and clubhouse abatement must be confirmed with ICON."),
     ("What is the property-tax rate at SeaFlower?", "About 14.61 mills for 2025 in the Cedar Hammock Fire Control District that covers west Bradenton (David Weekley's pages show 14.671, the 2024 rate), or roughly $1,461 per $100,000 of taxable value before the homestead exemption. Confirm with the Manatee County Property Appraiser."),
     ("Is the CDD fee the same for every home?", "No. It depends on the phase and lot width. In the FY2027 adopted budget a 50-foot lot is $2,011 in Phase 1B1, $2,280 in Phase 1B2 and $3,899 in Phase 1C. Ask the builder which phase your lot is in."),
     ("Can I prepay the CDD?", "Yes. The bond portion is attached to the lot and can be paid off in a lump sum, which removes the debt-service part of the annual assessment. The operations-and-maintenance portion continues. Ask the district manager, Wrathell, Hunt and Associates, for a payoff figure."),
@@ -131,7 +131,7 @@ def pages():
     <h2 id="worked-examples">Worked monthly examples</h2>
     <p class="lead">Five real product types at SeaFlower, using the builders' own base prices and the district's own assessment tables. Change the assumptions and the total moves, but the proportions hold.</p>
     {table(["Home", "Price", "Principal & interest", "Taxes", "HOA", "CDD", "Insurance", "Total / month"], rows, cls="pricing-table", numeric_cols=(1, 2, 3, 4, 5, 6, 7),
-           note=f"Assumptions: {int(DOWN*100)}% down, 30-year fixed at {RATE*100:.1f}% (builder-lender buydowns are often lower), taxes at {F.TAXES['millage']} mills on price less a $50,000 homestead exemption, insurance estimated. CDD from the FY2027 adopted budget. Prices are illustrative base prices near each builder's published starting point; lot premiums and options are extra.")}
+           note=f"Assumptions: {int(DOWN*100)}% down, 30-year fixed at {RATE*100:.1f}% (builder-lender buydowns are often lower), taxes at {F.TAXES['millage']} mills on price less a $50,000 homestead exemption, insurance estimated. CDD from the FY2027 adopted budget. Prices are illustrative base prices; lot premiums and options are extra. HOA assumptions use the Dec 2025 sheet except David Weekley’s Dec 23, 2026 builder quote excluding amenity fees; actual dues and amenity charges may differ.")}
     {trent_take("Builders advertise a monthly payment on quick move-ins using a bought-down rate. That payment is real, but it usually leaves out the CDD, which lands in your escrow the first November. Ask for the payment with taxes at full value, CDD included, and insurance quoted. If the rep cannot produce it, I can.")}
 
     <div class="prose">{md(HOA_MD)}</div>
@@ -158,8 +158,8 @@ def pages():
         ("Lake Flores CDD FY2026 adopted budget", F.CDD['site'] + "/_assets/documents/fy-2026/2026-LFCDD-budget.pdf", "2025"),
         ("Lake Flores CDD: about the district", F.CDD['site'] + "/about", "Sep 3, 2026"),
         ("2026 SeaFlower HOA and CDD information sheet", "https://online.flippingbook.com/view/1053165353/1/", "Dec 8, 2025"),
-        ("David Weekley Homes: SeaFlower Classic Homes (HOA, CDD, tax rate)", "https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-classic-homes", "Sep 3, 2026"),
-        ("David Weekley Homes: SeaFlower Bungalow Homes", "https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-bungalow-homes", "Sep 3, 2026"),
+        ("David Weekley Homes: SeaFlower Classic Homes (HOA, CDD, tax rate)", "https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-classic-homes", "Dec 23, 2026 (HOA quote)"),
+        ("David Weekley Homes: SeaFlower Bungalow Homes", "https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-bungalow-homes", "Dec 23, 2026 (HOA quote)"),
         ("SeaFlower HOA portal (ICON Management)", F.HOA['portal'], "Sep 3, 2026"),
         ("Florida Statutes 190.048 (CDD disclosure) and 720.401 (HOA disclosure)", "https://www.leg.state.fl.us/statutes/", "Sep 3, 2026"),
     ])}
@@ -175,6 +175,6 @@ def pages():
                "mainEntityOfPage": SITE["domain"] + "/costs/", "about": {"@id": SITE["domain"] + "/#seaflower"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".speakable"]}}]
     return [dict(
         path="/costs/", title="SeaFlower HOA Fees, Lake Flores CDD, Taxes and Insurance: The Real Monthly Cost",
-        description="SeaFlower's HOA is $300.88 a month for single-family homes and includes fiber and yard care; the Lake Flores CDD runs about $1,475 to $4,605 a year by phase and lot width. Worked monthly examples, official CDD tables, tax and insurance math, verified Sept 2026.",
+        description="Compare SeaFlower's dated developer HOA estimates and David Weekley's $305.56 builder quote excluding amenity fees (Dec 23, 2026); the Lake Flores CDD runs about $1,475 to $4,605 a year by phase and lot width. Worked monthly examples, official CDD tables, tax and insurance examples.",
         body=body, schema=schema, priority="0.9", changefreq="monthly", type="article", published=F.AS_OF_ISO, modified=F.AS_OF_ISO,
     )]

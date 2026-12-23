@@ -272,8 +272,7 @@ BUILDER = {
     ],
     "fees": {
         "hoa": (
-            "SeaFlower Homeowners Association $300.88 per month includes front and rear lawn "
-            "maintenance. Excludes amenity fees."
+            "Both David Weekley SeaFlower collection pages list $305.56/month as checked Dec 23, 2026, including front and rear lawn maintenance and excluding amenity fees. The Dec 8, 2025 developer sheet listed $300.88. Current adopted HOA budget and lot-specific total are not verified."
         ),
         "cdd": "$2,095.84 per year (Bungalow Homes page); $2,660.36 per year (Classic Homes page)",
         "tax_rate": (
@@ -517,7 +516,7 @@ BUILDER = {
         (
             "DWH's 'Taxes: 14.671' is Manatee County's 2024 millage; the 2025 adopted rate is 14.6100 "
             "and the 2026 proposed rate is 14.5666. HOA/CDD figures also differ between DWH "
-            "($300.88/mo; $2,095.84 / $2,660.36 per yr) and Jome ($299.78/mo; $1,853.56 / $2,337.31+) "
+            "($305.56/mo excluding amenity fees as checked Dec 23, 2026; $2,095.84 / $2,660.36 per yr) and Jome ($299.78/mo; $1,853.56 / $2,337.31+) "
             "— confirm current assessments before contracting."
         ),
         (

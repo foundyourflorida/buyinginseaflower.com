@@ -122,7 +122,7 @@ BUILDER = {
             ],
         },
     ],
-    "qmi_verified": "2026-12-22",
+    "qmi_verified": "2026-12-23",
     "qmi_note": 'Includes townhomes and villas with verified public listings. Ready dates are builder estimates. Confirm the remaining details, availability and any unlisted homes with M/I.',
     "quick_move_ins": [
         {'plan': 'Carmel',
@@ -177,7 +177,7 @@ BUILDER = {
          'beds': '2',
          'baths': '2',
          'garage': '2-car front load',
-         'ready': 'Est. Mar 21, 2027',
+         'ready': 'Est. Mar 22, 2027',
          'url': 'https://www.mihomes.com/new-homes/florida/sarasota-metro/bradenton/seaflower/topaz-plan/8140-laurel-garden-avenue'},
         {'plan': 'Ruby',
          'address': '8206 Laurel Garden Avenue (Homesite 38, MLS R4912498)',
@@ -269,6 +269,15 @@ BUILDER = {
          'garage': '2-car rear load (detached)',
          'ready': 'Move-in ready',
          'url': 'https://www.mihomes.com/new-homes/florida/sarasota-metro/bradenton/seaflower/annapolis-plan/4418-sunset-garden-street'},
+        {'plan': 'Annapolis',
+         'address': '8019 Seaflower Parkway (Homesite 155, MLS R4912001)',
+         'price': '$594,999',
+         'sqft': '2,406',
+         'beds': '3',
+         'baths': '3.5',
+         'garage': '2-car rear load',
+         'ready': 'Move-in ready',
+         'url': 'https://www.mihomes.com/new-homes/florida/sarasota-metro/bradenton/seaflower/annapolis-plan/8019-seaflower-parkway'},
     ],
     "sales_office": {
         "address": "8015 SeaFlower Parkway, Bradenton, Florida 34210 (Bay Harbor model)",
@@ -305,6 +314,7 @@ BUILDER = {
         "Jome lists Sea Breeze Elementary (1.1 mi), \"Just For Girls Middle School\" (1.6 mi) and Bayshore High School (3.2 mi) as nearest schools for the M/I address; Just For Girls is a single-gender academy, not a zoned public middle school, so Jome's nearest-school data is unreliable — official Manatee County zoning for 34210 is unverified (source: Jome, updated 2026-09-03)",
     ],
     "incentives": [
+        {"title": "Holiday of Homes Tours — December 26–27", "detail": "SeaFlower is listed for the division open houses on Dec 26, 2026 (10 AM–6 PM) and Dec 27 (noon–6 PM). M/I advertises up to $160,000 savings on qualifying select quick move-ins, new contracts only; no combining, prior contracts, cancellations, rewrites or transfers. No lot-specific saving confirmed; RSVP and confirm with M/I. See separate Holiday of Homes offer for closing deadline.", "status": "active", "as_of": "2026-12-23", "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/events/2026-holiday-of-homes-open-houses"},
         {
             "title": "Lower Payments — 7/6 conventional ARM (M/I Homes of Sarasota)",
             "detail": "M/I Financial (NMLS #50684) division offer linked by SeaFlower: 4.875% rate years 1–7 / 5.914% APR, 30-year 7/6 ARM ($500K price, 20% down). New contracts from Dec 2, 2026; close by Jan 29, 2027; primary home, 720+ FICO, lender approval. Rates/payments adjust after 7 years and every 6 months thereafter; lifetime rate 2.75–9.875%. No rewrites, transfers or cancellations. Lot and rate lock unconfirmed; see source.",

@@ -107,15 +107,15 @@ def pages():
     var m = t.length ? t.filter(function(x){ return b.indexOf(x) !== -1; }) : b.slice();
     if (!m.length) m = t.length ? t : b;
     m = m.slice(0, 3);
-    var price = MID[answers.budget] || 525000, hoa = (m[0] === 'mi-homes') ? 308.43 : 300.88, cdd = CDD[answers.budget] || 2100, ins = price < 500000 ? 2600 : (price < 750000 ? 3400 : 4200);
+    var price = MID[answers.budget] || 525000, hoa = (m[0] === 'mi-homes') ? 308.43 : (m[0] === 'david-weekley-homes' ? 305.56 : 300.88), cdd = CDD[answers.budget] || 2100, ins = price < 500000 ? 2600 : (price < 750000 ? 3400 : 4200);
     var tax = Math.max(price - 50000, 0) * 14.61 / 1000 / 12, monthly = pi(price) + tax + hoa + cdd/12 + ins/12;
     var names = m.map(function(s){ return B[s].short; });
     document.getElementById('match-title').textContent = names.join(' + ');
     document.getElementById('match-sub').textContent = m.map(function(s){ return B[s].short + ': ' + B[s].price; }).join(' · ');
     var full = [];
     m.forEach(function(s){ full.push('<b>' + B[s].name + '</b>: ' + B[s].plans + ' plans, ' + B[s].sqft + ' sq ft, ' + B[s].lots + ' lots, ' + B[s].qmi + ' priced quick move-ins shown. <a href="' + B[s].url + '">Profile</a>'); });
-    full.push('<b>Estimated monthly at ' + money(price) + '</b>: about ' + money(monthly) + ' with 20%% down at 6.5%%, taxes at full value, HOA ' + money(hoa) + ', CDD about ' + money(cdd) + '/yr and insurance estimated.');
-    var notes = { beach: 'Beach note: 3.2 miles to the sand, 8 minutes to Bradenton Beach off-peak; in season go before 10 a.m. or after 1:30 p.m.', cost: 'Cost note: Phase 1B lots carry a lower CDD than Phase 1C for the same width; ask which phase before you compare two lots.', yard: 'Yard note: 50\\' and 60\\' front-garage lots (Cardel, Pulte) give the deepest back yards and the easiest pool; rear-load lots trade yard for porch.', adu: 'ADU note: Cardel garage suites, Pulte\\'s Mabel II and Issa\\'s garage-apartment plans are the built-in options; one year owner occupancy before renting.', movein: 'Move-in note: 35 quick move-in homes were listed on ' + '%s' + '; the biggest discounts and rate buydowns are on inventory past its ready date.' };
+    full.push('<b>Estimated monthly at ' + money(price) + '</b>: about ' + money(monthly) + ' with 20%% down at 6.5%%, taxes at full value, HOA ' + money(hoa) + ', CDD about ' + money(cdd) + '/yr and insurance estimated. HOA estimate based on Dec 2025 sheet or the Dec 23 David Weekley quote excluding amenity fees; confirm the actual total.');
+    var notes = { beach: 'Beach note: 3.2 miles to the sand, 8 minutes to Bradenton Beach off-peak; in season go before 10 a.m. or after 1:30 p.m.', cost: 'Cost note: Phase 1B lots carry a lower CDD than Phase 1C for the same width; ask which phase before you compare two lots.', yard: 'Yard note: 50\\' and 60\\' front-garage lots (Cardel, Pulte) give the deepest back yards and the easiest pool; rear-load lots trade yard for porch.', adu: 'ADU note: Cardel garage suites, Pulte\\'s Mabel II and Issa\\'s garage-apartment plans are the built-in options; one year owner occupancy before renting.', movein: 'Move-in note: ' + Object.values(B).reduce(function(n, x){return n+x.qmi;},0) + ' verified priced listings shown in the guide, checked ' + '%s' + '; confirm live inventory and any incentives with the builder.' };
     full.push(notes[answers.priority] || notes.cost);
     if (answers.timeline === 't1' || answers.timeline === 't2') full.push('Timing note: your window points to a quick move-in; the last two weeks of a fiscal quarter (September, December) are when builders clear inventory.');
     else full.push('Timing note: a to-be-built home takes 7 to 14 months depending on builder; lot releases and structural options are decided before the slab.');
@@ -139,7 +139,7 @@ def pages():
   f1.addEventListener('submit', function(){ var n = document.getElementById('gq-name').value, em = document.getElementById('gq-email').value; document.querySelectorAll('.copy-name').forEach(function(x){ x.value = n; }); document.querySelectorAll('.copy-email').forEach(function(x){ x.value = em; }); }, true);
 })();
 </script>
-""" % (json.dumps(BUILDER_DATA), F.AS_OF)
+""" % (json.dumps(BUILDER_DATA), F.QMI_AS_OF)
     return [dict(path="/guide/", title="Which SeaFlower Home Fits You? Free 60-Second Match + Buyer's Guide",
                  description="Answer five quick questions and get a personalized SeaFlower match: the builders and lot types for your budget, the real monthly number with HOA, CDD and taxes, insider notes, and the free Buyer's Guide.",
                  body=body, extra_body=quiz_js, body_class="is-landing", nav="/guide/", noindex=False, priority="0.9", changefreq="weekly",

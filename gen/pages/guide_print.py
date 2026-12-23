@@ -73,11 +73,11 @@ def pages():
 
 <section class="print-section">
   <h2>3. What it costs per month</h2>
-  {table(["Home type", "Monthly HOA"], F.HOA["fees"], note=F.HOA["includes"] + " " + F.HOA["abated"])}
-  <h3>Lake Flores CDD, FY2027 proposed, per year</h3>
+  {table(["Home type", "Monthly HOA"], F.HOA["fees"], note=F.HOA["quote_note"] + " " + F.HOA["includes"] + " " + F.HOA["abated"])}
+  <h3>Lake Flores CDD, FY2027 adopted, per year</h3>
   {table(["Phase", "Lot", "Per year"], F.CDD["fy2027"], numeric_cols=(2,))}
   <h3>Worked examples</h3>
-  {table(["Home", "Price", "P&I", "Taxes", "HOA", "CDD", "Insurance", "Total / mo"], ex_rows, numeric_cols=(1, 2, 3, 4, 5, 6, 7), note=f"{int(DOWN*100)}% down, 30-year fixed at {RATE*100:.1f}%, taxes at {F.TAXES['millage']} mills less a $50,000 homestead exemption, insurance estimated.")}
+  {table(["Home", "Price", "P&I", "Taxes", "HOA", "CDD", "Insurance", "Total / mo"], ex_rows, numeric_cols=(1, 2, 3, 4, 5, 6, 7), note=f"{int(DOWN*100)}% down, 30-year fixed at {RATE*100:.1f}%, taxes at {F.TAXES['millage']} mills less a $50,000 homestead exemption, insurance estimated. David Weekley HOA uses the Dec 23 builder quote excluding amenity fees; other estimates use the Dec 2025 sheet. Confirm exact current dues.")}
   <p>{esc(F.TAXES['new_construction'])} {esc(F.TAXES['homestead'])}</p>
 </section>
 

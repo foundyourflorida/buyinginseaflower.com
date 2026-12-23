@@ -427,3 +427,8 @@ from .posts2 import POSTS2  # noqa: E402
 POSTS = POSTS + POSTS2
 from .posts3 import POSTS3  # noqa: E402
 POSTS = POSTS + POSTS3
+
+# A dated clarification, not a rewrite of September estimates.
+for _post in POSTS:
+    if any(_amount in _post["body"] for _amount in ("$300.88", "$308.43", "$327.70")):
+        _post["body"] = "**December 23, 2026 HOA update:** The HOA figures below come from the December 8, 2025 developer information sheet and the September 2026 snapshot. David Weekley’s [Bungalow](https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-bungalow-homes) and [Classic](https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-classic-homes) pages now list $305.56/month excluding amenity fees. This is a builder quote, not the current adopted HOA budget. Confirm the actual dues and amenity assessment with ICON; see [current cost notes](/costs/).\n\n" + _post["body"]

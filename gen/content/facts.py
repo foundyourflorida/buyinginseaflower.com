@@ -2,7 +2,7 @@
 Update the AS_OF date when you re-verify."""
 
 AS_OF = "September 3, 2026"
-QMI_AS_OF = "December 18, 2026"
+QMI_AS_OF = "December 23, 2026"
 AS_OF_ISO = "2026-09-03"
 
 COMMUNITY = {
@@ -97,9 +97,10 @@ HOA = {
     "manager": "ICON Management (Community Association Manager Alicia Green, (512) 336-9112)",
     "portal": "https://icon.cincwebaxis.com/seaflower/home/",
     "fees": [("Single-family home", "$300.88 per month"), ("Townhome", "$308.43 per month"), ("Twin villa", "$327.70 per month")],
+    "quote_note": "The table reflects the Dec 8, 2025 developer estimates, not a verified current HOA budget. David Weekley’s Bungalow and Classic pages list $305.56/month on Dec 23, 2026, excluding amenity fees. Confirm the current total and abatement with the HOA for the exact home.",
     "includes": "1-Gig fiber internet to each home, front and rear yard landscape maintenance, common areas, parks, trails and The Garden Club operations. Townhome and villa fees add exterior maintenance, insurance and reserves.",
     "abated": "The December 2025 information sheet tied clubhouse assessment abatement to substantial completion of The Garden Club. Confirm the current abatement and fee for the specific home.",
-    "source": "2026 SeaFlower HOA and CDD Information Sheet dated Dec 8, 2025; David Weekley community pages ($300.88, front and rear lawn maintenance, excludes amenity fees)",
+    "source": "2026 SeaFlower HOA and CDD Information Sheet dated Dec 8, 2025 (estimates). David Weekley Bungalow and Classic collection pages checked Dec 23, 2026 list $305.56/month excluding amenity fees. Current HOA budget and specific total unconfirmed.",
 }
 
 CDD = {
