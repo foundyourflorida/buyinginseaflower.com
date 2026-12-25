@@ -114,7 +114,7 @@ BUILDER = {
                 },
                 {
                     "name": "Flagler",
-                    "price": "Not published (spec at 7804 Lake Flores Ave listed at $1,720,000)",
+                    "price": "Not published (Sep 3, 2026 research recorded $1,720,000 for the 7804 Lake Flores Ave spec; current price and availability unconfirmed)",
                     "sqft": "3,725 sq ft A/C / 4,854 total",
                     "stories": "2",
                     "beds": "4",
@@ -149,7 +149,7 @@ BUILDER = {
             "plans": [
                 {
                     "name": "Amelia",
-                    "price": "Not published (spec at 7808 Lake Flores Ave listed at $1,567,560)",
+                    "price": "Not published (Sep 3, 2026 research recorded $1,567,560 for the 7808 Lake Flores Ave spec; current price and availability unconfirmed)",
                     "sqft": "2,954 sq ft A/C / 4,142 total",
                     "stories": "1",
                     "beds": "4",
@@ -247,10 +247,10 @@ BUILDER = {
         },
     ],
     "fees": {
-        "hoa": "\"$299/monthly HOA\" (ICON Management; \"HOA fee includes Maintenance Grounds\") on both Issa MLS listings. Developer's 2026 SeaFlower HOA and CDD Information Sheet (12/8/25): Single Family $300.88 per month, managed by ICON Management Services Florida, including 1 Gig fiber internet and front and rear yard landscape maintenance; the amenity center (clubhouse) assessment is abated until construction is substantially completed.",
-        "cdd": "Lake Flores Community Development District (Manatee County Ordinance 22-04; manager Wrathell, Hunt and Associates, (877) 276-0889), collected on the Manatee County tax bill. Developer info sheet for Estate Homes (80'): $2,580.03 debt + $402.29 O&M = $2,982.32 per year. FY2026 adopted budget, SF 80' lots: Phase 1B1 $6,331.97 per unit ($402.29 O&M + $2,580.03 Series 2023A-1 + $3,349.66 Series 2023A-2) on 18 lots, or $2,982.32 on the 3 lots where the 2023A-2 portion was prepaid; Phase 1B2 $6,023.57 per unit. FY2027 adopted (projected on-roll schedule): Phase 1B1 $2,978.51 ($398.48 O&M + $2,580.03 debt); Phase 1B2 $3,408.52 ($398.48 + $3,010.04). Early-payment discounts up to 4%.",
+        "hoa": "September 3, 2026 listing research recorded $299/month (ICON Management; grounds maintenance) on both Issa listings. Not a verified current Issa HOA rate. Developer's 2026 SeaFlower HOA and CDD Information Sheet (12/8/25): Single Family $300.88 per month, managed by ICON Management Services Florida, including 1 Gig fiber internet and front and rear yard landscape maintenance; the amenity center (clubhouse) assessment is abated until construction is substantially completed.",
+        "cdd": "Lake Flores Community Development District (Manatee County Ordinance 22-04; manager Wrathell, Hunt and Associates, (877) 276-0889), collected on the Manatee County tax bill. Developer info sheet for Estate Homes (80'): $2,580.03 debt + $402.29 O&M = $2,982.32 per year. FY2026 adopted budget, SF 80' lots: Phase 1B1 $6,331.97 per unit ($402.29 O&M + $2,580.03 Series 2023A-1 + $3,349.66 Series 2023A-2) on 18 lots, or $2,982.32 on the 3 lots where the 2023A-2 portion was prepaid; Phase 1B2 $6,023.57 per unit. FY2027 adopted (on-roll assessment schedule): Phase 1B1 $2,978.51 ($398.48 O&M + $2,580.03 debt); Phase 1B2 $3,408.52 ($398.48 + $3,010.04). Early-payment discounts up to 4%.",
         "tax_rate": "unverified",
-        "note": "Jome shows CDD fees of 0 for the Issa listings — a data gap, not evidence of no CDD (Jome displays a CDD for David Weekley's SeaFlower listings). Whether Issa lots sit in a separate HOA sub-association is unverified; Pulte's Jome listing shows $899.34 quarterly under Castle Management Group. CDD covers storm water management, wetlands and conservation areas, the multi-modal trail, alleys and streetlights.",
+        "note": "September 3, 2026 listing research showed CDD fees of 0 for the Issa listings — a data gap, not evidence of no CDD. Current HOA association and individual parcel assessments remain unverified. CDD covers storm water management, wetlands and conservation areas, the multi-modal trail, alleys and streetlights.",
     },
     "utilities": [
         "Natural gas: on-demand natural gas water heater and 36\" gas cooktop are standard",
@@ -338,8 +338,8 @@ BUILDER = {
     "watch_outs": [
         "Three different \"from\" prices are live at once: the microsite headers say \"starting from $1,250,000\", the estate-homes body says \"base price starts at $1.3 million\", the features page says \"$1.29 million\", and the Parade listing says \"From the Low $1,300,000s\" — all excluding homesite premium.",
         "Homesite premiums are excluded from every quoted price and are disclosed only on request (the Jan 2026 \"Premiums Brochure\" is an image-only site map with no dollar figures).",
-        "Spec pricing has moved fast: 7808 Lake Flores Ave (Amelia) was raised to $1,390,000 on Apr 6 2026 (+3.0%, implying about $1,350,000 at its Mar 11 listing) and to $1,567,560 on Aug 10 2026 (+12.77%), roughly 16% in five months; both specs sit well above the advertised base.",
-        "Lake Flores CDD applies to Issa's 80-foot lots even though Jome shows $0: about $2,978–$3,409 per year under the FY2027 adopted budget, and up to $6,332 per year where Series 2023A-2 debt was not prepaid at closing — confirm which tier applies to your lot.",
+        "Historical September 3, 2026 listing research recorded 7808 Lake Flores Ave (Amelia) at $1,390,000 on Apr 6 and $1,567,560 on Aug 10, 2026. Issa's current official homesite board does not publish a price for a specific spec; verify the present price and availability before comparing it with base pricing.",
+        "The FY2027 adopted 80-foot on-roll assessment schedule lists $2,978.51 (Phase 1B1) and $3,408.52 (Phase 1B2). The higher $6,331.97 figure was an FY2026 assessment for certain 80-foot lots, not a verified FY2027 charge. Confirm phase, debt and total assessment for the actual parcel.",
         "Plan lineup is in flux: Kingston is named in the intro text but has no plan card; Palm Beach and Sanibel are \"Coming Soon\" with no specs; Hatteras and the Hemingway 3-car share identical square footage with an unexplained relationship.",
     ],
     "open_questions": [
@@ -349,7 +349,7 @@ BUILDER = {
         "Relationship between the Hemingway 3-car and the Hatteras (identical 3,474 / 4,787 sq ft).",
         "Mapping of homesite numbers (374/375) to 7808/7804 Lake Flores Ave, and whether Homesite 332 is 4515 Westlake St; status of the 4511 Westlake St spec (Addison?).",
         "Issa model-specific hours (only \"Open 7 Days a Week\" and generic Parade hours are published).",
-        "Whether the $299/month HOA (ICON Management) applies community-wide or to Issa's section only; Pulte's listing shows Castle Management at $899.34 per quarter.",
+        "Current Issa HOA dues, governing association and amenity assessment: verify with the manager. September 3, 2026 listing research recorded $299/month for Issa and $899.34/quarter for Pulte; neither establishes current community-wide dues.",
         "Which CDD assessment tier applies to a given 80-foot lot (Series 2023A-2 prepaid vs. not prepaid).",
         "Michael Saunders' \"80 Residences\" versus the CDD roll's 48 80-foot lots in Phase One (21 in Phase 1B1 + 27 in Phase 1B2).",
         "Any current incentives, lender or title requirements (web search unavailable; none on builder, brokerage or listing pages).",
