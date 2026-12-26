@@ -124,9 +124,15 @@ CDD = {
 }
 
 TAXES = {
-    "millage": 14.61,
-    "millage_note": "2025 adopted total millage for the Cedar Hammock Fire Control District tax district in unincorporated west Bradenton (14.6100); David Weekley's pages show 14.671, the 2024 rate, and the 2026 proposed rate is 14.5666. Confirm the district for a specific parcel with the Manatee County Property Appraiser.",
-    "homestead": "Florida homestead exemption removes up to $50,000 of assessed value for a primary residence and caps annual assessment increases at 3% (Save Our Homes). File by March 1 of the year after you move in; you must own and occupy by January 1.",
+    "millage": 14.5546,
+    "millage_year": 2026,
+    "millage_2025": 14.6100,
+    "school_millage": 6.2750,
+    "homestead_additional": 26411,
+    "millage_source": "https://www.manateepao.gov/data/Tax_Roll_Data/Millages/2026%20Final%20Adopted%20Millage%20Rates.pdf",
+    "homestead_source": "https://floridarevenue.com/property/Documents/cpi_homestead_exemption.pdf",
+    "millage_note": "2026 adopted total for Cedar Hammock Fire Control tax district 0302 is 14.5546 mills (2025: 14.6100; 2026 proposed: 14.5666). The David Weekley pages still show 14.671, the 2024 rate. Source: Manatee County Property Appraiser 2026 Final Adopted Millage Rates, checked Dec 26, 2026. Confirm the exact parcel tax district; non-ad valorem assessments are separate.",
+    "homestead": "For qualifying 2026 homesteads, the first $25,000 exemption applies to school and non-school levies; up to an additional $26,411 of assessed value above $50,000 is exempt from non-school levies only. The Save Our Homes assessment cap is the lesser of 3% or CPI (2.7% for 2026), not a cap on the tax bill. Generally own and occupy as your permanent home by January 1 and apply by March 1 of the year claimed; confirm eligibility with the property appraiser.",
     "new_construction": "Your first tax bill is usually based on the land only if the home was not complete on January 1. Lenders escrow on the full value, so the second-year jump surprises people.",
 }
 

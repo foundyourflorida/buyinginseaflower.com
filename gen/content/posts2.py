@@ -30,7 +30,7 @@ def plans_table(slug, collection_filter=None):
 def monthly_rows():
     rows = ""
     for label, price, hoa, cdd, ins in [("M/I townhome (Row Home), Phase N1", 410000, 308.43, 1473.49, 2200), ("David Weekley Bungalow, 45' lot, Phase 1B2", 486000, 300.88, 2091.63, 3200), ("Cardel Classic, 60' lot, Phase 1C", 700000, 300.88, 4604.78, 4000)]:
-        pi = payment(price); tax = (price - 50000) * F.TAXES["millage"] / 1000 / 12
+        pi = payment(price); tax = (price - 50000) * F.TAXES["millage_2025"] / 1000 / 12
         rows += f"<tr><td>{label}</td><td class=num>{money(price)}</td><td class=num>{money(pi)}</td><td class=num>{money(tax)}</td><td class=num>{money(hoa)}</td><td class=num>{money(cdd/12)}</td><td class=num>{money(ins/12)}</td><td class=num><b>{money(pi+tax+hoa+cdd/12+ins/12)}</b></td></tr>"
     return f'<div class="table-wrap"><table><thead><tr><th>Home</th><th class=num>Price</th><th class=num>P&amp;I</th><th class=num>Taxes</th><th class=num>HOA</th><th class=num>CDD</th><th class=num>Insurance</th><th class=num>Total / mo</th></tr></thead><tbody>{rows}</tbody></table></div>'
 
@@ -319,13 +319,15 @@ Sources: RCLCO mid-year 2026 rankings via Sarasota Magazine (Jul 31, 2026); buil
          video="8E3fPi_pTcA", body=f"""
 ## Quick answer
 
-At 20% down and a 6.5% 30-year rate, a $410,000 M/I townhome runs about {money(payment(410000) + (410000-50000)*F.TAXES['millage']/1000/12 + 308.43 + 1473.49/12 + 2200/12)} a month all-in, a $486,000 David Weekley Bungalow about {money(payment(486000) + (486000-50000)*F.TAXES['millage']/1000/12 + 300.88 + 2091.63/12 + 3200/12)}, and a $700,000 Cardel Classic in Phase 1C about {money(payment(700000) + (700000-50000)*F.TAXES['millage']/1000/12 + 300.88 + 4604.78/12 + 4000/12)}, including taxes at full value, HOA, the Lake Flores CDD and estimated insurance.
+At 20% down and a 6.5% 30-year rate, a $410,000 M/I townhome runs about {money(payment(410000) + (410000-50000)*F.TAXES['millage_2025']/1000/12 + 308.43 + 1473.49/12 + 2200/12)} a month all-in, a $486,000 David Weekley Bungalow about {money(payment(486000) + (486000-50000)*F.TAXES['millage_2025']/1000/12 + 300.88 + 2091.63/12 + 3200/12)}, and a $700,000 Cardel Classic in Phase 1C about {money(payment(700000) + (700000-50000)*F.TAXES['millage_2025']/1000/12 + 300.88 + 4604.78/12 + 4000/12)}, including taxes at full value, HOA, the Lake Flores CDD and estimated insurance.
 
 ## The three examples
 
+*Historical September 2026 illustration. The older tax shortcut subtracts a single $50,000 from all levies; it does not correctly distinguish the school and non-school homestead exemptions. See the [current costs guide](/costs/) for the adopted 2026 rate and revised estimate.*
+
 {monthly_rows()}
 
-Assumptions: 20% down, 30-year fixed at 6.5% (builder buydowns are often lower), Manatee County taxes at {F.TAXES['millage']} mills on price less a $50,000 homestead exemption, CDD from the FY2027 proposed budget, insurance estimated.
+Assumptions: 20% down, 30-year fixed at 6.5% (builder buydowns are often lower), Manatee County taxes at {F.TAXES['millage_2025']} mills on price less a $50,000 homestead exemption, CDD from the FY2027 proposed budget, insurance estimated.
 
 ## What moves the number
 
@@ -441,7 +443,9 @@ Sources: seaflower.com Garden Club groundbreaking and amenities pages (Jul 14, 2
          video="VIPe5gI3oEU", body=f"""
 ## Quick answer
 
-Florida assesses property as of January 1 and taxes it at the county's millage, about {F.TAXES['millage']} mills for SeaFlower's tax district in 2025. To get the homestead exemption, which removes up to $50,000 of assessed value and caps future assessment increases at 3% a year, you must own and occupy the home as your permanent residence on January 1 and file with the Manatee County Property Appraiser by March 1. A home not substantially complete on January 1 is taxed on the land only for that first year, which is why the first bill looks tiny and the second does not.
+Florida assesses property as of January 1 and taxes it at the county's millage, about {F.TAXES['millage_2025']} mills for SeaFlower's tax district in 2025. To get the homestead exemption, which removes up to $50,000 of assessed value and caps future assessment increases at 3% a year, you must own and occupy the home as your permanent residence on January 1 and file with the Manatee County Property Appraiser by March 1. A home not substantially complete on January 1 is taxed on the land only for that first year, which is why the first bill looks tiny and the second does not.
+
+*Update, Dec 26, 2026: the 2026 adopted rate for district 0302 is 14.5546 mills. The additional homestead exemption is inflation-adjusted and does not apply to school taxes. See the [current costs guide](/costs/) and confirm the exact parcel with the property appraiser.*
 
 ## The calendar that decides your bill
 

@@ -592,7 +592,7 @@ Home
 
  Property taxes and insurance
 
- SeaFlower is in the Cedar Hammock Fire Control District tax district of unincorporated Manatee County, which adopted a total rate of 14.61 mills for 2025. Homeowner's insurance on new construction benefits from the wind-mitigation credits Florida requires insurers to give for current-code homes. The full math, with worked examples, is on the costs and fees page .
+ For a property-tax comparison, the 2026 adopted rate for Cedar Hammock Fire Control tax district 0302 is 14.5546 mills ( Manatee County Property Appraiser , checked Dec 26, 2026). Confirm the exact parcel district and assessed value. Homeowner's insurance on new construction benefits from the wind-mitigation credits Florida requires insurers to give for current-code homes. The full math, with worked examples, is on the costs and fees page .
 
  0:28 3 miles to Anna Maria Island. Bikeable. Golf-cart friendly. This is SeaFlower 
 
@@ -1342,7 +1342,7 @@ Home
  Item As quoted 
  HOA (as quoted by builder) Both David Weekley SeaFlower collection pages list $305.56/month as checked Dec 23, 2026, including front and rear lawn maintenance and excluding amenity fees. The Dec 8, 2025 developer sheet listed $300.88. Current adopted HOA budget and lot-specific total are not verified.
  CDD (as quoted by builder) $2,095.84 per year (Bungalow Homes page); $2,660.36 per year (Classic Homes page) 
- Tax rate (as quoted) Taxes: 14.671 (millage as shown on DWH's pages). Verifier note: 14.6710 is Manatee County's 2024 millage for tax district 0302 (Cedar Hammock Fire Control); the 2025 adopted rate is 14.6100 and the 2026 proposed rate is 14.5666. 
+ Tax rate (as quoted) Taxes: 14.671 (millage as shown on DWH's pages). Verifier note: 14.6710 is Manatee County's 2024 millage for tax district 0302 (Cedar Hammock Fire Control); the 2025 adopted rate is 14.6100 and the 2026 final adopted rate is 14.5546 (Dec 26, 2026 check). Confirm the parcel district.
 
  DWH's figures are primary. Third-party listing site Jome (Sept 3, 2026) shows different numbers — HOA $299.78/month (ICON Management), CDD $1,853.56/yr (Bungalow) and $2,337.31+/yr (Classic), tax rate 1.47%+. DWH's 14.671 millage is the 2024 figure, not current, and SeaFlower's membership in tax district 0302 is inferred only from that match. Confirm current HOA and CDD assessments with the sales office. Full HOA and CDD tables by phase and lot are on the costs and fees page .
 
@@ -1370,7 +1370,7 @@ Home
  Watch-outs
 
  The only active DWH promotion in September 2026 (7% off base price 'Special Employee Discount Event', max $40,000) explicitly excludes SeaFlower, and no SeaFlower-specific rate buydown, flex cash or closing-cost credit is published — ask the on-site team.
- DWH's 'Taxes: 14.671' is Manatee County's 2024 millage; the 2025 adopted rate is 14.6100 and the 2026 proposed rate is 14.5666. HOA/CDD figures also differ between DWH ($305.56/mo excluding amenity fees as checked Dec 23, 2026; $2,095.84 / $2,660.36 per yr) and Jome ($299.78/mo; $1,853.56 / $2,337.31+) — confirm current assessments before contracting.
+ DWH's 'Taxes: 14.671' is Manatee County's 2024 millage; the 2025 adopted rate is 14.6100 and the 2026 final adopted rate is 14.5546 (district 0302; confirm the parcel). HOA/CDD figures also differ between DWH ($305.56/mo excluding amenity fees as checked Dec 23, 2026; $2,095.84 / $2,660.36 per yr) and Jome ($299.78/mo; $1,853.56 / $2,337.31+) — confirm current assessments before contracting.
  Classic-collection sq ft ranges (e.g., Blairmore 2,343–3,172; Del Ray 3,022–3,777) reflect optional bonus rooms / second-floor options; DWH lists all eight Classic plans as one story and warns square footage 'may vary based on bonus rooms and options selected.'
  Construction specifics — block vs. frame, impact-rated glass, finished-floor elevation, flood zone, included-features list, lot premiums — are not published on DWH's SeaFlower pages; get them in writing.
  Preferred lender Grace Home Lending is 75% owned by David Weekley Homes; using it is not required, and DWH's FAQ says preferred-lender 'special incentives' may exist — compare terms with an outside lender.
@@ -2114,9 +2114,9 @@ Home
  What a SeaFlower home really costs per month 
 
  A SeaFlower home carries four recurring costs on top of the mortgage:
- HOA assessments (the Dec 8, 2025 developer sheet estimated $300.88 single-family, $308.43 townhome and $327.70 villa; David Weekley lists $305.56/month excluding amenity fees as of Dec 23, 2026; confirm current total); a Lake Flores CDD assessment of roughly $1,475 to $4,605 a year depending on your phase and lot width (confirm the parcel and collection method); Manatee County property taxes at about 14.61 mills; and homeowner's insurance. On a $486,000 bungalow with 20% down at 6.5%, that works out to roughly $3,735 a month on the stated assumptions, before any additional HOA amenity fees. Other baseline figures dated September 3, 2026.
+ HOA assessments (the Dec 8, 2025 developer sheet estimated $300.88 single-family, $308.43 townhome and $327.70 villa; David Weekley lists $305.56/month excluding amenity fees as of Dec 23, 2026; confirm current total); a Lake Flores CDD assessment of roughly $1,475 to $4,605 a year depending on your phase and lot width (confirm the parcel and collection method); illustrative property taxes at 14.5546 mills (2026 adopted district 0302); and homeowner's insurance. On a $486,000 bungalow with 20% down at 6.5%, that works out to roughly $3,745 a month on the stated assumptions, before any additional HOA amenity fees. Other baseline figures dated September 3, 2026.
 
- Updated September 3, 2026 Sources: Lake Flores CDD budgets, developer HOA sheet, builder pages 
+ Updated September 3, 2026 Sources: Lake Flores CDD budgets, developer HOA sheet, builder pages, 2026 Manatee millage and Florida Department of Revenue
 
  Independent buyer’s guide, not the developer’s or any builder’s site. Figures are as published on the dates noted and must be verified with the builder. Developer’s official site .
 
@@ -2125,13 +2125,13 @@ Home
  Five real product types at SeaFlower, using the builders' own base prices and the district's own assessment tables. Change the assumptions and the total moves, but the proportions hold.
 
  Home Price Principal & interest Taxes HOA CDD Insurance Total / month 
- M/I Homes townhome (Row Home), Phase N1 $410,000 $2,073 $438 $308 $123 $183 $3,126 
- Pulte Scenic-series home on a 42' lot, Phase 1C $430,000 $2,174 $463 $301 $278 $250 $3,466 
- David Weekley Bungalow on a 45' lot, Phase 1B2 $486,000 $2,457 $531 $306 $174 $267 $3,735
- David Weekley Classic on a 60' lot, Phase 1B2 $655,000 $3,312 $737 $306 $221 $317 $4,892
- Cardel Classic on a 60' lot, Phase 1C $700,000 $3,540 $791 $301 $384 $333 $5,349 
+ M/I Homes townhome (Row Home), Phase N1 $410,000 $2,073 $449 $308 $123 $183 $3,136
+ Pulte Scenic-series home on a 42' lot, Phase 1C $430,000 $2,174 $473 $301 $278 $250 $3,476
+ David Weekley Bungalow on a 45' lot, Phase 1B2 $486,000 $2,457 $541 $306 $174 $267 $3,745
+ David Weekley Classic on a 60' lot, Phase 1B2 $655,000 $3,312 $746 $306 $221 $317 $4,901
+ Cardel Classic on a 60' lot, Phase 1C $700,000 $3,540 $800 $301 $384 $333 $5,358
 
- Assumptions: 20% down, 30-year fixed at 6.5% (builder-lender buydowns are often lower), taxes at 14.61 mills on price less a $50,000 homestead exemption, insurance estimated. CDD from the FY2027 adopted budget. Prices are illustrative base prices; lot premiums and options are extra. HOA assumptions use the Dec 2025 sheet except David Weekley’s Dec 23, 2026 builder quote excluding amenity fees; actual dues and amenity charges may differ.
+ Assumptions: 20% down, 30-year fixed at 6.5% (builder-lender buydowns are often lower), illustrative 2026 district 0302 taxes at 14.5546 mills; price assumed assessed value with qualifying $25,000 exemption and up to $26,411 additional non-school exemption; no portability or other exemptions, insurance estimated. CDD from the FY2027 adopted budget. Prices are illustrative base prices; lot premiums and options are extra. HOA assumptions use the Dec 2025 sheet except David Weekley’s Dec 23, 2026 builder quote excluding amenity fees; actual dues and amenity charges may differ.
 
  Trent's take
  Builders advertise a monthly payment on quick move-ins using a bought-down rate. That payment is real, but it usually leaves out the CDD, which lands in your escrow the first November. Ask for the payment with taxes at full value, CDD included, and insurance quoted. If the rep cannot produce it, I can.
@@ -2203,12 +2203,12 @@ Home
 
  Property taxes
 
- The tax district covering SeaFlower (Cedar Hammock Fire Control District, unincorporated Manatee County) adopted a total rate of 14.6100 mills for 2025; David Weekley's pages show 14.671, which is the 2024 rate. That is about $1,461 per $100,000 of taxable value . A Florida homestead exemption removes up to $50,000 of assessed value on your primary residence and caps future assessment increases at 3% a year.
+ The Manatee County Property Appraiser's 2026 final adopted schedule lists 14.5546 mills for Cedar Hammock Fire Control tax district 0302 (2025: 14.6100; David Weekley's published 14.671 matches 2024). That is about $1,455 per $100,000 of taxable value before exemptions and non-ad valorem charges. Confirm the exact parcel's district and taxable value with the property appraiser; this is an illustrative rate, not a quote for every SeaFlower lot. For qualifying 2026 homesteads, the first $25,000 of exemption applies to school and non-school taxes; the additional exemption of up to $26,411 applies only to non-school levies and assessed value above $50,000. Save Our Homes limits assessment increases to the lower of 3% or CPI (2.7% for 2026), not increases in the tax bill. Rates and exemptions for future years may differ. Checked Dec 26, 2026.
 
  Two new-construction quirks. If your home was not finished on January 1, your first bill is usually based on the land only, and the following year jumps to the full value; your lender's escrow estimate should already assume the full value, so check it. And you must own and occupy by January 1, then file for homestead by March 1, to get the exemption that year. Buyers closing in December and buyers closing in January live in very different tax years.
 
  Trent’s take
- The single most common budgeting mistake I see: the buyer takes the first year's tax bill on a quick move-in home, which was assessed as dirt, and assumes that is the number. Use the full purchase price times 1.467%, minus the homestead savings, and you will not be surprised in year two.
+ The single most common budgeting mistake I see: the buyer takes the first year's tax bill on a quick move-in home, which was assessed as dirt, and assumes that is the number. Start with the full completed home value, then use the property appraiser's parcel-specific estimator to account for the actual assessed value, school and non-school exemptions, district and non-ad valorem charges.
 
  Insurance
 
@@ -2230,7 +2230,7 @@ Home
 
  How much is the HOA at SeaFlower? The December 2025 developer sheet estimated $300.88 single-family, $308.43 townhome and $327.70 twin villa per month. David Weekley lists $305.56/month excluding amenity fees as checked Dec 23, 2026. The current HOA budget, exact total and clubhouse abatement must be confirmed with ICON.
 
- What is the property-tax rate at SeaFlower? About 14.61 mills for 2025 in the Cedar Hammock Fire Control District that covers west Bradenton (David Weekley's pages show 14.671, the 2024 rate), or roughly $1,461 per $100,000 of taxable value before the homestead exemption. Confirm with the Manatee County Property Appraiser.
+ What is the property-tax rate at SeaFlower? For 2026, the adopted rate in district 0302 (Cedar Hammock Fire Control) is 14.5546 mills, or about $1,455 per $100,000 taxable value before exemptions and non-ad valorem charges. Confirm the parcel district and estimate with the Manatee County Property Appraiser.
 
  Is the CDD fee the same for every home? No. It depends on the phase and lot width. In the FY2027 adopted budget a 50-foot lot is $2,011 in Phase 1B1, $2,280 in Phase 1B2 and $3,899 in Phase 1C. Ask the builder which phase your lot is in.
 
@@ -2366,11 +2366,11 @@ Home
 
  Do I pay HOA and CDD before the amenities are built? Yes. HOA dues start at closing; the CDD assessment appears on the tax bill once the lot is on the roll. The December 2025 information sheet tied a clubhouse assessment abatement to substantial completion. Confirm current charges and amenity access separately with the HOA.
 
- What will my property taxes be? The tax district covering SeaFlower (Cedar Hammock Fire Control District, unincorporated Manatee County) adopted 14.6100 mills for 2025; David Weekley's pages show 14.671, the 2024 rate. Rule of thumb: taxable value times 1.46%, plus the CDD assessment. A $600,000 home with a $50,000 homestead exemption is roughly $8,000 a year before the CDD. Use the Manatee County Property Appraiser's estimator for a specific parcel.
+ What will my property taxes be? The adopted 2026 rate in Cedar Hammock Fire Control tax district 0302 is 14.5546 mills. With $600,000 assumed assessed value, a qualifying 2026 homestead (first $25,000 exemption plus $26,411 additional non-school exemption) would illustrate about $8,150 in value-based tax before CDD or other non-ad valorem charges. Without exemptions, about $8,733. Use the Manatee County Property Appraiser's parcel estimator to confirm the district, assessed value and exemptions.
 
  Why is the first year's tax bill so low on a new home? Florida assesses property as of January 1. If the house was not substantially complete on January 1, the first bill is based on the land only, which is why listing sites show current taxes of $500 to $1,300 on new SeaFlower homes. The following year it jumps to the full value. Your lender's escrow should assume the full number from day one; check that it does.
 
- How does the homestead exemption work on a new build? Own and occupy the home as your permanent residence on January 1, then file by March 1 (Manatee County accepts applications online). It removes up to $50,000 of assessed value and caps future assessment increases at 3% a year. You will need a Florida driver license or ID, Florida vehicle registration and voter registration or a declaration of domicile. If you sell a Florida homestead to move here, portability can bring part of your old cap with you.
+ How does the homestead exemption work on a new build? Own and occupy the home as your permanent residence on January 1, then file by March 1 (Manatee County accepts applications online). For 2026, the first $25,000 exemption applies to school and non-school taxes, and up to $26,411 additional applies only to non-school taxes on assessed value above $50,000. Save Our Homes limits annual assessment increases to the lesser of 3% or CPI (2.7% for 2026); it does not cap tax bills. You will need a Florida driver license or ID, Florida vehicle registration and voter registration or a declaration of domicile. If you sell a Florida homestead to move here, portability can bring part of your old cap with you.
 
  What closing costs should I expect? Budget 2% to 3% of price before builder credits: lender fees, title, recording, prepaid taxes and insurance, and documentary stamps on the deed at $0.70 per $100 of price. Who pays doc stamps and title is contractual; builders usually shift them to the buyer while offering a closing-cost credit through their affiliated lender. I show clients the net number both ways.
  Insider perspective 
@@ -2449,7 +2449,7 @@ Home
  What you can rent, and what it costs to hold.
  Can I rent out my SeaFlower home? Short-term? Whole-home leasing rules are in the HOA covenants, which are behind the resident portal; a third-party blog claims one year of owner occupancy before leasing, which I have not confirmed in an official document. For ADUs the rule is published: one year of owner occupancy first, then leases of six months or more. Assume no short-term rentals and verify the exact clause before you buy as an investment.
 
- What does it cost to hold a SeaFlower home as an investment? HOA of about $300 a month, the CDD assessment of roughly $1,475 to $4,605 a year by product and phase, property taxes at about 14.61 mills on full value with no homestead cap (non-homestead assessments are capped at 10% a year), and insurance. Lenders cap builder concessions on investment properties at 2% of price, so the incentive math is different from an owner-occupant's.
+ What does it cost to hold a SeaFlower home as an investment? HOA of about $300 a month, the CDD assessment of roughly $1,475 to $4,605 a year by product and phase, illustrative property taxes at the 2026 district 0302 rate of 14.5546 mills on assumed full assessed value with no homestead exemption (confirm parcel district and assessment), and insurance. Lenders cap builder concessions on investment properties at 2% of price, so the incentive math is different from an owner-occupant's.
 
  Are the townhomes and villas good for a lock-and-leave second home? That is what they are designed for. M/I's 68 townhomes (3 bed, 2.5 bath, 2-car) and 90 twin villas (2 bed, 2 bath, 2-car) from $399,999 have exterior maintenance, insurance and reserves inside the HOA fee, so nothing needs your attention when you are away. Confirm what the HOA covers on roofs and exteriors in the villa documents.
 
@@ -4837,6 +4837,8 @@ Home
 
  The three examples
 
+ Historical September 2026 illustration. The older tax shortcut subtracts a single $50,000 from all levies; it does not correctly distinguish the school and non-school homestead exemptions. See the current costs guide for the adopted 2026 rate and revised estimate.
+
  Home Price P&I Taxes HOA CDD Insurance Total / mo 
  M/I townhome (Row Home), Phase N1 $410,000 $2,073 $438 $308 $123 $183 $3,126 
  David Weekley Bungalow, 45' lot, Phase 1B2 $486,000 $2,457 $531 $301 $174 $267 $3,730 
@@ -5184,6 +5186,8 @@ Home
  Quick answer
 
  Florida assesses property as of January 1 and taxes it at the county's millage, about 14.61 mills for SeaFlower's tax district in 2025. To get the homestead exemption, which removes up to $50,000 of assessed value and caps future assessment increases at 3% a year, you must own and occupy the home as your permanent residence on January 1 and file with the Manatee County Property Appraiser by March 1. A home not substantially complete on January 1 is taxed on the land only for that first year, which is why the first bill looks tiny and the second does not.
+
+ Update, Dec 26, 2026: the 2026 adopted rate for district 0302 is 14.5546 mills. The additional homestead exemption is inflation-adjusted and does not apply to school taxes. See the current costs guide and confirm the exact parcel with the property appraiser.
 
  The calendar that decides your bill
 

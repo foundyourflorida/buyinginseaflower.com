@@ -278,7 +278,7 @@ BUILDER = {
         "tax_rate": (
             "Taxes: 14.671 (millage as shown on DWH's pages). Verifier note: 14.6710 is Manatee "
             "County's 2024 millage for tax district 0302 (Cedar Hammock Fire Control); the 2025 "
-            "adopted rate is 14.6100 and the 2026 proposed rate is 14.5666."
+            "adopted rate is 14.6100 and the 2026 final adopted rate is 14.5546 (Dec 26, 2026 check). Confirm the parcel district."
         ),
         "note": (
             "DWH's figures are primary. Third-party listing site Jome (Sept 3, 2026) shows "
@@ -515,7 +515,7 @@ BUILDER = {
         ),
         (
             "DWH's 'Taxes: 14.671' is Manatee County's 2024 millage; the 2025 adopted rate is 14.6100 "
-            "and the 2026 proposed rate is 14.5666. HOA/CDD figures also differ between DWH "
+            "and the 2026 final adopted rate is 14.5546 (district 0302; confirm the parcel). HOA/CDD figures also differ between DWH "
             "($305.56/mo excluding amenity fees as checked Dec 23, 2026; $2,095.84 / $2,660.36 per yr) and Jome ($299.78/mo; $1,853.56 / $2,337.31+) "
             "— confirm current assessments before contracting."
         ),
@@ -582,6 +582,7 @@ BUILDER = {
         {"title": "Suncoast Builders Association — 2026 Parade of Homes winners", "url": "https://paradeofhomesinfo.com/the-winners/", "date": "2026"},
         {"title": "Bradenton Magazine — Buyer demand drives SeaFlower expansion", "url": "https://bradentonmag.com/buyer-demand-drives-seaflower-expansion/", "date": "2026-04-01"},
         {"title": "seaflower.com — RCLCO Mid-Year 2026 national recognition", "url": "https://seaflower.com/seaflower-earns-national-recognition-among-americas-top-selling-master-planned-communities/", "date": "2026-08-06"},
+        {"title": "Manatee County Property Appraiser — 2026 Final Adopted Millage Rates (tax district 0302)", "url": "https://www.manateepao.gov/data/Tax_Roll_Data/Millages/2026%20Final%20Adopted%20Millage%20Rates.pdf", "date": "2026-12-26"},
         {"title": "Manatee County Property Appraiser — 2025 Final Adopted Millage Rates (tax district 0302)", "url": "https://www.manateepao.gov/data/Tax_Roll_Data/Millages/2025%20Final%20Adopted%20Millage%20Rates.pdf", "date": "2026-09-03"},
         {"title": "Jome — SeaFlower Bungalow Series by David Weekley Homes (secondary; HOA/CDD and extra QMI figures)", "url": "https://jome.com/community/fl/329773-seaflower-bungalow-series-by-david-weekley-homes-7650-seaflower-pkwy-west-bradenton-fl-34210", "date": "2026-09-03"},
     ],

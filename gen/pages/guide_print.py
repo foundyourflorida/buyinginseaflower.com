@@ -5,7 +5,7 @@ from ..content import facts as F
 from ..content.builders_index import BUILDERS, TIER_LABEL, all_plans
 from ..content.faqs import FAQS
 from ..html import esc, md
-from .costs import EXAMPLES, payment, money, RATE, DOWN
+from .costs import EXAMPLES, payment, money, RATE, DOWN, homestead_monthly_tax
 
 CHECKLIST = """
 ## Before your first visit
@@ -45,7 +45,7 @@ def pages():
     plan_rows = [(b["short"], p["name"], c.get("lot_width", ""), p.get("sqft", ""), p.get("beds", ""), p.get("baths", ""), p.get("price", "")) for b, c, p in all_plans()]
     ex_rows = []
     for label, price, hoa, cdd, ins in EXAMPLES:
-        pi = payment(price); tax = max(price - 50000, 0) * F.TAXES["millage"] / 1000 / 12
+        pi = payment(price); tax = homestead_monthly_tax(price)
         ex_rows.append((label, money(price), money(pi), money(tax), money(hoa), money(cdd / 12), money(ins / 12), money(pi + tax + hoa + cdd / 12 + ins / 12)))
     top_faq = [(q, a) for cat in ("costs", "process", "safety") for q, a, t in FAQS[cat][:5]]
     faq_html = "".join(f"<h4>{esc(q)}</h4>{md(a, heading_ids=False)}" for q, a in top_faq)
@@ -77,8 +77,8 @@ def pages():
   <h3>Lake Flores CDD, FY2027 adopted, per year</h3>
   {table(["Phase", "Lot", "Per year"], F.CDD["fy2027"], numeric_cols=(2,))}
   <h3>Worked examples</h3>
-  {table(["Home", "Price", "P&I", "Taxes", "HOA", "CDD", "Insurance", "Total / mo"], ex_rows, numeric_cols=(1, 2, 3, 4, 5, 6, 7), note=f"{int(DOWN*100)}% down, 30-year fixed at {RATE*100:.1f}%, taxes at {F.TAXES['millage']} mills less a $50,000 homestead exemption, insurance estimated. David Weekley HOA uses the Dec 23 builder quote excluding amenity fees; other estimates use the Dec 2025 sheet. Confirm exact current dues.")}
-  <p>{esc(F.TAXES['new_construction'])} {esc(F.TAXES['homestead'])}</p>
+  {table(["Home", "Price", "P&I", "Taxes", "HOA", "CDD", "Insurance", "Total / mo"], ex_rows, numeric_cols=(1, 2, 3, 4, 5, 6, 7), note=f"{int(DOWN*100)}% down, 30-year fixed at {RATE*100:.1f}%, illustrative 2026 district 0302 taxes at {F.TAXES['millage']} mills, price assumed assessed value with qualifying $25,000 exemption and up to $26,411 additional non-school exemption, insurance estimated. David Weekley HOA uses the Dec 23 builder quote excluding amenity fees; other estimates use the Dec 2025 sheet. Confirm exact current dues.")}
+  <p>{esc(F.TAXES['new_construction'])} {esc(F.TAXES['homestead'])} {esc(F.TAXES['millage_note'])} <a href="{F.TAXES['millage_source']}">2026 adopted millage schedule</a> · <a href="{F.TAXES['homestead_source']}">2026 exemption amount</a></p>
 </section>
 
 <section class="print-section">

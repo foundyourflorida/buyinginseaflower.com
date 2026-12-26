@@ -30,7 +30,7 @@ EXAMPLES = [
 INTRO = (
     "<strong>A SeaFlower home carries four recurring costs on top of the mortgage:</strong> HOA assessments (the Dec 8, 2025 developer sheet estimated $300.88 single-family, "
     "$308.43 townhome and $327.70 villa; David Weekley lists $305.56/month excluding amenity fees as of Dec 23, 2026; confirm current total); a Lake Flores CDD assessment of roughly $1,475 to $4,605 a year "
-    "depending on your phase and lot width (confirm the parcel and collection method); Manatee County property taxes at about 14.61 mills; and homeowner's insurance. "
+    "depending on your phase and lot width (confirm the parcel and collection method); illustrative property taxes at 14.5546 mills (2026 adopted district 0302); and homeowner's insurance. "
     "On a $486,000 bungalow with 20% down at 6.5%, that works out to roughly " + "{TOTAL_EXAMPLE}" + " a month on the stated assumptions, before any additional HOA amenity fees. Other baseline figures dated " + F.AS_OF + "."
 )
 
@@ -65,12 +65,12 @@ The number depends on which phase your lot is in and how wide it is. Phase 1C lo
 TAX_MD = """
 ## Property taxes
 
-The tax district covering SeaFlower (Cedar Hammock Fire Control District, unincorporated Manatee County) adopted a total rate of 14.6100 mills for 2025; David Weekley's pages show 14.671, which is the 2024 rate. That is about **$1,461 per $100,000 of taxable value**. A Florida homestead exemption removes up to $50,000 of assessed value on your primary residence and caps future assessment increases at 3% a year.
+The [Manatee County Property Appraiser's 2026 final adopted schedule](https://www.manateepao.gov/data/Tax_Roll_Data/Millages/2026%20Final%20Adopted%20Millage%20Rates.pdf) lists **14.5546 mills** for Cedar Hammock Fire Control tax district 0302 (2025: 14.6100; David Weekley's published 14.671 matches 2024). That is about $1,455 per $100,000 of taxable value before exemptions and non-ad valorem charges. Confirm the exact parcel's district and taxable value with the property appraiser; this is an illustrative rate, not a quote for every SeaFlower lot. For qualifying 2026 homesteads, the first $25,000 of exemption applies to school and non-school taxes; the [additional exemption](https://floridarevenue.com/property/Documents/cpi_homestead_exemption.pdf) of up to $26,411 applies only to non-school levies and assessed value above $50,000. [Save Our Homes](https://floridarevenue.com/property/Documents/SaveOurHomes.pdf) limits assessment increases to the lower of 3% or CPI (2.7% for 2026), not increases in the tax bill. Rates and exemptions for future years may differ. Checked Dec 26, 2026.
 
 Two new-construction quirks. If your home was not finished on January 1, your first bill is usually based on the land only, and the following year jumps to the full value; your lender's escrow estimate should already assume the full value, so check it. And you must own and occupy by January 1, then file for homestead by March 1, to get the exemption that year. Buyers closing in December and buyers closing in January live in very different tax years.
 
 :::trent
-The single most common budgeting mistake I see: the buyer takes the first year's tax bill on a quick move-in home, which was assessed as dirt, and assumes that is the number. Use the full purchase price times 1.467%, minus the homestead savings, and you will not be surprised in year two.
+The single most common budgeting mistake I see: the buyer takes the first year's tax bill on a quick move-in home, which was assessed as dirt, and assumes that is the number. Start with the full completed home value, then use the property appraiser's parcel-specific estimator to account for the actual assessed value, school and non-school exemptions, district and non-ad valorem charges.
 :::
 
 ## Insurance
@@ -93,10 +93,19 @@ ONE_TIME_MD = """
 FAQ = [
     ("Does SeaFlower have a CDD?", "Yes. SeaFlower sits in the Lake Flores Community Development District, created by Manatee County in January 2022. The annual assessment ranges from about $1,475 for a townhome to about $4,605 for a 60-foot lot in Phase 1C, based on the FY2027 adopted budget, with N1 and 1B on-roll and 1C off-roll in the adopted schedule. Confirm parcel and collection method."),
     ("How much is the HOA at SeaFlower?", "The December 2025 developer sheet estimated $300.88 single-family, $308.43 townhome and $327.70 twin villa per month. David Weekley lists $305.56/month excluding amenity fees as checked Dec 23, 2026. The current HOA budget, exact total and clubhouse abatement must be confirmed with ICON."),
-    ("What is the property-tax rate at SeaFlower?", "About 14.61 mills for 2025 in the Cedar Hammock Fire Control District that covers west Bradenton (David Weekley's pages show 14.671, the 2024 rate), or roughly $1,461 per $100,000 of taxable value before the homestead exemption. Confirm with the Manatee County Property Appraiser."),
+    ("What is the property-tax rate at SeaFlower?", "For 2026, the adopted rate in district 0302 (Cedar Hammock Fire Control) is 14.5546 mills, or about $1,455 per $100,000 taxable value before exemptions and non-ad valorem charges. Confirm the parcel district and estimate with the Manatee County Property Appraiser."),
     ("Is the CDD fee the same for every home?", "No. It depends on the phase and lot width. In the FY2027 adopted budget a 50-foot lot is $2,011 in Phase 1B1, $2,280 in Phase 1B2 and $3,899 in Phase 1C. Ask the builder which phase your lot is in."),
     ("Can I prepay the CDD?", "Yes. The bond portion is attached to the lot and can be paid off in a lump sum, which removes the debt-service part of the annual assessment. The operations-and-maintenance portion continues. Ask the district manager, Wrathell, Hunt and Associates, for a payoff figure."),
 ]
+
+
+def homestead_monthly_tax(price):
+    """Illustrative 2026 district 0302 tax, assessed value assumed equal to price; qualifying homestead only."""
+    school = F.TAXES["school_millage"]
+    total = F.TAXES["millage"]
+    first = min(price, 25000)
+    additional = min(max(price - 50000, 0), F.TAXES["homestead_additional"])
+    return ((price - first) * school + (price - first - additional) * (total - school)) / 1000 / 12
 
 
 def pages():
@@ -104,7 +113,7 @@ def pages():
     total_example = None
     for label, price, hoa, cdd, ins in EXAMPLES:
         pi = payment(price)
-        tax = max(price - 50000, 0) * F.TAXES["millage"] / 1000 / 12
+        tax = homestead_monthly_tax(price)
         total = pi + tax + hoa + cdd / 12 + ins / 12
         if "45' lot, Phase 1B2" in label:
             total_example = total
@@ -122,7 +131,7 @@ def pages():
   {eyebrow("Costs, HOA, CDD, taxes and insurance")}
   <h1>What a SeaFlower home <em style="font-style:italic;color:var(--coral-700)">really costs per month</em></h1>
   {speakable(intro)}
-  <div class="page-hero__meta">{updated_badge()}<span>Sources: Lake Flores CDD budgets, developer HOA sheet, builder pages</span></div>
+  <div class="page-hero__meta">{updated_badge()}<span>Sources: Lake Flores CDD budgets, developer HOA sheet, builder pages, 2026 Manatee millage and Florida Department of Revenue</span></div>
   {independent_note()}
 </div></section>
 
@@ -131,7 +140,7 @@ def pages():
     <h2 id="worked-examples">Worked monthly examples</h2>
     <p class="lead">Five real product types at SeaFlower, using the builders' own base prices and the district's own assessment tables. Change the assumptions and the total moves, but the proportions hold.</p>
     {table(["Home", "Price", "Principal & interest", "Taxes", "HOA", "CDD", "Insurance", "Total / month"], rows, cls="pricing-table", numeric_cols=(1, 2, 3, 4, 5, 6, 7),
-           note=f"Assumptions: {int(DOWN*100)}% down, 30-year fixed at {RATE*100:.1f}% (builder-lender buydowns are often lower), taxes at {F.TAXES['millage']} mills on price less a $50,000 homestead exemption, insurance estimated. CDD from the FY2027 adopted budget. Prices are illustrative base prices; lot premiums and options are extra. HOA assumptions use the Dec 2025 sheet except David Weekley’s Dec 23, 2026 builder quote excluding amenity fees; actual dues and amenity charges may differ.")}
+           note=f"Assumptions: {int(DOWN*100)}% down, 30-year fixed at {RATE*100:.1f}% (builder-lender buydowns are often lower), illustrative 2026 district 0302 taxes at {F.TAXES['millage']} mills; price assumed assessed value with qualifying $25,000 exemption and up to $26,411 additional non-school exemption; no portability or other exemptions, insurance estimated. CDD from the FY2027 adopted budget. Prices are illustrative base prices; lot premiums and options are extra. HOA assumptions use the Dec 2025 sheet except David Weekley’s Dec 23, 2026 builder quote excluding amenity fees; actual dues and amenity charges may differ.")}
     {trent_take("Builders advertise a monthly payment on quick move-ins using a bought-down rate. That payment is real, but it usually leaves out the CDD, which lands in your escrow the first November. Ask for the payment with taxes at full value, CDD included, and insurance quoted. If the rep cannot produce it, I can.")}
 
     <div class="prose">{md(HOA_MD)}</div>

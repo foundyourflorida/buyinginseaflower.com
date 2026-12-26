@@ -103,7 +103,7 @@ Three separate things, often confused. The FEMA flood zone determines whether a 
 
 ## Property taxes and insurance
 
-SeaFlower is in the Cedar Hammock Fire Control District tax district of unincorporated Manatee County, which adopted a total rate of 14.61 mills for 2025. Homeowner's insurance on new construction benefits from the wind-mitigation credits Florida requires insurers to give for current-code homes. The full math, with worked examples, is on the <a href="/costs/">costs and fees page</a>.
+For a property-tax comparison, the 2026 adopted rate for Cedar Hammock Fire Control tax district 0302 is 14.5546 mills (<a href="https://www.manateepao.gov/data/Tax_Roll_Data/Millages/2026%20Final%20Adopted%20Millage%20Rates.pdf">Manatee County Property Appraiser</a>, checked Dec 26, 2026). Confirm the exact parcel district and assessed value. Homeowner's insurance on new construction benefits from the wind-mitigation credits Florida requires insurers to give for current-code homes. The full math, with worked examples, is on the <a href="/costs/">costs and fees page</a>.
 """
 
 FAQ = [
