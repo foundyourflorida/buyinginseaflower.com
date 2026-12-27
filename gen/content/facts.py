@@ -172,7 +172,7 @@ SOURCES_COMMUNITY = [
     ("Strong demand drives expansion (784 of 1,063 lots released)", "https://seaflower.com/strong-demand-is-driving-expansion-at-seaflower-in-west-bradenton/", "Apr 10, 2026"),
     ("RCLCO mid-year 2026 rankings", "https://www.rclco.com/publication/the-top-selling-master-planned-communities-of-mid-year-2026/", "Jul 30, 2026"),
     ("WUSF: ADU rules at SeaFlower", "https://www.wusf.org/politics-issues/2026-02-05/granny-flats-bradenton-community-home-design-legislature-could-make-more-common", "Feb 5, 2026"),
-    ("Lake Flores CDD FY2027 adopted budget", "https://lakeflorescdd.net/_assets/documents/fy-2027/2027-LFCDD-budget.pdf?v=1796702778#page=16", "FY2027"),
+    ("Lake Flores CDD FY2027 adopted budget (via district documents)", "https://lakeflorescdd.net/documents", "FY2027"),
     ("Lake Flores CDD FY2026 adopted budget", "https://lakeflorescdd.net/_assets/documents/fy-2026/2026-LFCDD-budget.pdf", "2025"),
     ("SeaFlower HOA and CDD information sheet", "https://online.flippingbook.com/view/1053165353/1/", "Dec 8, 2025"),
     ("Pulse of Manatee: residents begin moving in", "https://www.pulseofmanatee.com/p/residents-begin-moving-into-seaflower", "Nov 3, 2025"),

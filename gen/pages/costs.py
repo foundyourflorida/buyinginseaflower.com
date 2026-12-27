@@ -163,7 +163,7 @@ def pages():
     <h2 id="faq" style="margin-top:2em">Cost questions, answered</h2>
     {faq_html}
     {sources_list([
-        ("Lake Flores CDD FY2027 adopted budget (assessment roll, p.14)", F.CDD['site'] + "/_assets/documents/fy-2027/2027-LFCDD-budget.pdf?v=1796702778#page=16", "FY2027"),
+        ("Lake Flores CDD FY2027 adopted budget (assessment roll, p.14; via district documents)", F.CDD['site'] + "/documents", "FY2027"),
         ("Lake Flores CDD FY2026 adopted budget", F.CDD['site'] + "/_assets/documents/fy-2026/2026-LFCDD-budget.pdf", "2025"),
         ("Lake Flores CDD: about the district", F.CDD['site'] + "/about", "Sep 3, 2026"),
         ("2026 SeaFlower HOA and CDD information sheet", "https://online.flippingbook.com/view/1053165353/1/", "Dec 8, 2025"),

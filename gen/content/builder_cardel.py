@@ -522,7 +522,7 @@ BUILDER = {
         {"title": "WUSF — Granny flats at SeaFlower (ADU zoning and rental rules)", "url": "https://www.wusf.org/politics-issues/2026-02-05/granny-flats-bradenton-community-home-design-legislature-could-make-more-common", "date": "2026-02-05"},
         {"title": "2026 SeaFlower HOA and CDD Information Sheet (FlippingBook, hosted by David Weekley)", "url": "https://online.flippingbook.com/view/1053165353/1/", "date": "2025-12-08"},
         {"title": "Lake Flores CDD — FY2026 adopted budget (assessment summary p.11)", "url": "https://lakeflorescdd.net/_assets/documents/fy-2026/2026-LFCDD-budget.pdf", "date": "2026-09-03"},
-        {"title": "Lake Flores CDD — FY2027 adopted budget (assessment summary p.14)", "url": "https://lakeflorescdd.net/_assets/documents/fy-2027/2027-LFCDD-budget.pdf?v=1796702778#page=16", "date": "FY2027"},
+        {"title": "Lake Flores CDD — FY2027 adopted budget (assessment summary p.14; via district documents)", "url": "https://lakeflorescdd.net/documents", "date": "FY2027"},
         {"title": "Parade of Homes 2026 — winners (Palma Best Kitchen, SFH12)", "url": "https://paradeofhomesinfo.com/the-winners/", "date": "2026-09-03"},
         {"title": "Parade of Homes 2026 — Cardel Daybreak at SeaFlower", "url": "https://paradeofhomesinfo.com/cardel-homes-daybreak-at-seaflower/", "date": "2026-09-03"},
         {"title": "Parade of Homes 2026 — Cardel Palma at SeaFlower", "url": "https://paradeofhomesinfo.com/cardel-homes-palma-at-seaflower/", "date": "2026-09-03"},

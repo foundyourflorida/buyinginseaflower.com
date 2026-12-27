@@ -404,7 +404,7 @@ BUILDER = {
         {"title": "2026 Parade of Homes: The Hemingway in SeaFlower", "url": "https://paradeofhomesinfo.com/issa-homes-inc-the-hemingway-in-seaflower/", "date": "2026-02"},
         {"title": "2026 Suncoast Builders Association Parade of Homes winners", "url": "https://paradeofhomesinfo.com/the-winners/", "date": "2026"},
         {"title": "seaflower.com builder roundup", "url": "https://seaflower.com/building-the-seaflower-lifestyle-meet-the-builders-shaping-bradentons-new-coastal-village/", "date": "2026-03-10"},
-        {"title": "Lake Flores CDD FY2027 adopted budget (Assessment Summary p.14)", "url": "https://lakeflorescdd.net/_assets/documents/fy-2027/2027-LFCDD-budget.pdf?v=1796702778#page=16", "date": "FY2027"},
+        {"title": "Lake Flores CDD FY2027 adopted budget (Assessment Summary p.14; via district documents)", "url": "https://lakeflorescdd.net/documents", "date": "FY2027"},
         {"title": "Lake Flores CDD FY2026 adopted budget (Assessment Summary p.11)", "url": "https://lakeflorescdd.net/_assets/documents/fy-2026/2026-LFCDD-budget.pdf", "date": "2026-09-03"},
         {"title": "2026 SeaFlower HOA and CDD Information Sheet (developer, via David Weekley FlippingBook)", "url": "https://online.flippingbook.com/view/1053165353/1/", "date": "2025-12-08"},
         {"title": "Issa Homes warranty information", "url": "https://www.issahomes.com/warranty-information/", "date": "2026-09-03"},
