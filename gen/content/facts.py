@@ -61,6 +61,7 @@ TIMELINE = [
     ("Jul 30, 2026", "RCLCO ranks SeaFlower tied for 51st best-selling master-planned community in the U.S. with 198 contracts in the first half of 2026."),
     ("Oct 8, 2026", "The Fields at SeaFlower breaks ground. The developer reports 362 planned rental apartments and targets summer 2027 pre-leasing."),
     ("Oct 22, 2026", "Publix opens at SeaFlower Village Center, at 7535 Cortez Road West."),
+    ("Nov 23, 2026", "Lake Flores CDD opened six rebid proposals for Phase II and off-site wetland grading; its Oct 20 minutes separately anticipated bonds for the next 125 acres in Q1 2027. A contract award, bond issuance and new homesite release are not confirmed as of Dec 29."),
     ("About 2027", "Phase Two expected to begin, timing dependent on market conditions."),
 ]
 
@@ -172,6 +173,7 @@ SOURCES_COMMUNITY = [
     ("Strong demand drives expansion (784 of 1,063 lots released)", "https://seaflower.com/strong-demand-is-driving-expansion-at-seaflower-in-west-bradenton/", "Apr 10, 2026"),
     ("RCLCO mid-year 2026 rankings", "https://www.rclco.com/publication/the-top-selling-master-planned-communities-of-mid-year-2026/", "Jul 30, 2026"),
     ("WUSF: ADU rules at SeaFlower", "https://www.wusf.org/politics-issues/2026-02-05/granny-flats-bradenton-community-home-design-legislature-could-make-more-common", "Feb 5, 2026"),
+    ("Lake Flores CDD Oct 20 and Nov 23 meeting minutes (via district documents)", "https://lakeflorescdd.net/documents", "2026"),
     ("Lake Flores CDD FY2027 adopted budget (via district documents)", "https://lakeflorescdd.net/documents", "FY2027"),
     ("Lake Flores CDD FY2026 adopted budget", "https://lakeflorescdd.net/_assets/documents/fy-2026/2026-LFCDD-budget.pdf", "2025"),
     ("SeaFlower HOA and CDD information sheet", "https://online.flippingbook.com/view/1053165353/1/", "Dec 8, 2025"),
