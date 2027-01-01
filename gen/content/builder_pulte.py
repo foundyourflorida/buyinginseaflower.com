@@ -344,9 +344,9 @@ BUILDER = {
     "incentives": [
         {
             "title": "Year-end cash closing-cost credit — eligible SeaFlower quick move-ins",
-            "detail": "Up to $15,000 (42-foot series) or $20,000 (50-foot series) toward eligible closing costs. New agreement accepted Dec 10–31, 2026 and close by Dec 31, 2026. Cash or immediately available funds, proof within 7 days of signing, no purchase-money financing or contingencies. No rewrites, stacking or cash equivalent. Ask Pulte which homes qualify; no lot or amount confirmed.",
-            "status": "active",
-            "as_of": "2026-12-19",
+            "detail": "Up to $15,000 (42-foot series) or $20,000 (50-foot series) toward eligible closing costs. New agreement accepted Dec 10–31, 2026 and close by Dec 31, 2026. Cash or immediately available funds, proof within 7 days of signing, no purchase-money financing or contingencies. No rewrites, stacking or cash equivalent. Ended Dec 31; no extension or replacement verified Jan 1.",
+            "status": "expired",
+            "as_of": "2027-01-01",
             "url": "https://www.pulte.com/homes/florida/sarasota/bradenton/seaflower-211383",
         },
         {

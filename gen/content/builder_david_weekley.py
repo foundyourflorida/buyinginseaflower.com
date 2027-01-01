@@ -303,13 +303,12 @@ BUILDER = {
         {
             "title": "Special Employee Discount Event — 7% off base price",
             "detail": (
-                "Through December 31, 2026 (extended from September), David Weekley advertises 7% off "
-                "base price, capped at $40,000, in select Tampa, Manatee and Sarasota communities. "
-                "SeaFlower is expressly excluded. The discount excludes options, lot premiums and other "
-                "incentives; no previously written contracts."
+                "Through December 31, 2026, David Weekley advertised 7% off "
+                "base price, capped at $40,000, in select Tampa, Manatee and Sarasota communities, "
+                "excluding SeaFlower. On Jan 1 the builder page explicitly says the promotion has expired."
             ),
-            "status": "excluded",
-            "as_of": "2026-12-21",
+            "status": "expired",
+            "as_of": "2027-01-01",
             "url": "https://www.davidweekleyhomes.com/promo/employee-pricing-tam",
         },
         {
@@ -317,12 +316,11 @@ BUILDER = {
             "detail": (
                 "Commemorative page (50th company anniversary, 30 years in Tampa, '4.8 out of "
                 "5-star rating', 130,000+ homes closed, 1,500+ awards) linked as an 'Offer' from "
-                "both SeaFlower collection pages; no dollar terms or expiration on the page. A "
-                "search snippet claimed validity Jan 9, 2026–Jan 1, 2027 — not visible on the "
-                "page; unverified."
+                "the SeaFlower collection pages; no dollar terms were published. On Jan 1, 2027 "
+                "the builder’s promotion page explicitly says the promotion has expired."
             ),
-            "status": "active",
-            "as_of": "2026-09-03",
+            "status": "expired",
+            "as_of": "2027-01-01",
             "url": "https://www.davidweekleyhomes.com/promo/celebrating-30-years-tampa",
         },
         {

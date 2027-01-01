@@ -314,13 +314,41 @@ BUILDER = {
         "Jome lists Sea Breeze Elementary (1.1 mi), \"Just For Girls Middle School\" (1.6 mi) and Bayshore High School (3.2 mi) as nearest schools for the M/I address; Just For Girls is a single-gender academy, not a zoned public middle school, so Jome's nearest-school data is unreliable — official Manatee County zoning for 34210 is unverified (source: Jome, updated 2026-09-03)",
     ],
     "incentives": [
-        {"title": "Holiday of Homes Tours — December 26–27", "detail": "SeaFlower was listed for the division open houses on Dec 26, 2026 (10 AM–6 PM) and Dec 27 (noon–6 PM). Those event dates have passed; the event page was no longer available on Dec 28. See the separate Holiday of Homes promotion for current terms and confirm exact homesite eligibility with M/I.", "status": "expired", "as_of": "2026-12-28", "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/events/2026-holiday-of-homes-open-houses"},
+        {"title": "Holiday of Homes Tours — December 26–27", "detail": "SeaFlower was listed for the division open houses on Dec 26, 2026 (10 AM–6 PM) and Dec 27 (noon–6 PM). Those event dates have passed; the event page was no longer available on Dec 28. The related holiday promotion also ended Dec 31, 2026; check M/I for current homesite terms.", "status": "expired", "as_of": "2026-12-28", "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/events/2026-holiday-of-homes-open-houses"},
         {
             "title": "Lower Payments — 7/6 conventional ARM (M/I Homes of Sarasota)",
             "detail": "M/I Financial (NMLS #50684) division offer linked by SeaFlower: 4.875% rate years 1–7 / 5.914% APR, 30-year 7/6 ARM ($500K price, 20% down). New contracts from Dec 2, 2026; close by Jan 29, 2027; primary home, 720+ FICO, lender approval. Rates/payments adjust after 7 years and every 6 months thereafter; lifetime rate 2.75–9.875%. No rewrites, transfers or cancellations. Lot and rate lock unconfirmed; see source.",
             "status": "active",
             "as_of": "2026-12-20",
             "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/lower-payments",
+        },
+        {
+            "title": "Lower Payments — 30-year conventional fixed",
+            "detail": "Division QMI example: 5.875% rate / 6.037% APR ($499,990 price, $399,950 loan, 720+ FICO). New contracts from Sep 14, 2026; apply within 48 hours, close by Feb 26, 2027; primary residence, M/I Financial approval and lock, agency limits. No SeaFlower lot or rate locked. Separate closing-cost terms end Jan 29; see source.",
+            "status": "active",
+            "as_of": "2027-01-01",
+            "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/lower-payments",
+        },
+        {
+            "title": "Lower Payments — 30-year FHA fixed",
+            "detail": "Division QMI example: 5.25% rate / 6.037% APR ($411,000 price, 3.5% down, $403,556 financed incl. FHA upfront insurance, 640+ FICO). New contracts from Sep 14, 2026; apply within 48 hours, close by Feb 26, 2027; primary residence, M/I Financial approval and lock, FHA limits. No exact SeaFlower lot or rate locked.",
+            "status": "active",
+            "as_of": "2027-01-01",
+            "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/lower-payments",
+        },
+        {
+            "title": "Lower Payments — up to $7,500 closing-cost help",
+            "detail": "SeaFlower links the division offer: select QMI homes with M/I Financial, application within 48 hours and close by Jan 29, 2027. Subject to agency and community limits, no combining with other offers; buyer pays required down payment, upfront insurance and prorated HOA. No SeaFlower lot or credit confirmed.",
+            "status": "active",
+            "as_of": "2027-01-01",
+            "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/lower-payments",
+        },
+        {
+            "title": "House-to-Sell program (M/I Homes of Sarasota)",
+            "detail": "Division program names SeaFlower: up to 3% of the new-home price toward eligible closing costs on select homes with M/I Financial. No price reduction or inspection fees. Active M/I contract, existing-home buyer loan approval via M/I Financial, sale within 180 days of M/I closing; existing home in licensed state. No lot, amount or expiry confirmed; see full terms.",
+            "status": "active",
+            "as_of": "2027-01-01",
+            "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/house-to-sell-program",
         },
         {
             "title": "Fly & Buy (M/I Homes of Sarasota)",
@@ -331,9 +359,9 @@ BUILDER = {
         },
         {
             "title": "Holiday of Homes (Sarasota-area promotion)",
-            "detail": "SeaFlower is listed in the division campaign. For select quick move-ins that can close by Dec 31, 2026, M/I advertises up to $160,000 off on new contracts and up to $10,000 in closing-cost help with M/I Financial, subject to loan and community caps. Amounts vary by home; no SeaFlower lot or amount is confirmed. No other offers, cancellations, rewrites or transfers.",
-            "status": "active",
-            "as_of": "2026-12-09",
+            "detail": "SeaFlower was listed in the division campaign. For select quick move-ins that closed by Dec 31, 2026, M/I advertised up to $160,000 off on new contracts and up to $10,000 in closing-cost help with M/I Financial, subject to loan and community caps. The close-by deadline has passed and the campaign is no longer listed on the division incentives page as of Jan 1; no extension verified.",
+            "status": "expired",
+            "as_of": "2027-01-01",
             "url": "https://www.mihomes.com/new-homes/florida/sarasota-metro/incentives/holiday-of-homes",
         },
         {

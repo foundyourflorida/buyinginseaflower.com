@@ -67,6 +67,8 @@ TAX_MD = """
 
 The [Manatee County Property Appraiser's 2026 final adopted schedule](https://www.manateepao.gov/data/Tax_Roll_Data/Millages/2026%20Final%20Adopted%20Millage%20Rates.pdf) lists **14.5546 mills** for Cedar Hammock Fire Control tax district 0302 (2025: 14.6100; David Weekley's published 14.671 matches 2024). That is about $1,455 per $100,000 of taxable value before exemptions and non-ad valorem charges. Confirm the exact parcel's district and taxable value with the property appraiser; this is an illustrative rate, not a quote for every SeaFlower lot. For qualifying 2026 homesteads, the first $25,000 of exemption applies to school and non-school taxes; the [additional exemption](https://floridarevenue.com/property/Documents/cpi_homestead_exemption.pdf) of up to $26,411 applies only to non-school levies and assessed value above $50,000. [Save Our Homes](https://floridarevenue.com/property/Documents/SaveOurHomes.pdf) limits assessment increases to the lower of 3% or CPI (2.7% for 2026), not increases in the tax bill. Rates and exemptions for future years may differ. Checked Dec 26, 2026.
 
+**2027 update (Jan 1):** [Florida Department of Revenue bulletin PTO 26-21](https://www.floridarevenue.com/property/Documents/PTO_BUL_26-21.pdf) confirms Amendment 3 applies to the 2027 tax roll. For eligible homesteaders who established permanent Florida residency by Dec 31, 2026, the non-school exemption is up to $150,000 in 2027 ($250,000 in 2028); the school exemption remains $25,000. Eligible homesteaders establishing Florida residency on or after Jan 1, 2027 qualify for up to $50,000 for non-school taxes in 2027, with the larger exemption available beginning with their fifth year of exemption under applicable rules. Establishing permanent residency and owning/occupying a qualifying homestead are separate requirements. Confirm your circumstances and 2027 procedures with the [Manatee County Property Appraiser](https://www.manateepao.gov/notice-rel-prop-tax-hx/). These exemptions do not reduce flat district charges. The monthly table above retains its explicitly labeled 2026 tax illustration, not a forecast of 2027 rates or bills.
+
 Two new-construction quirks. If your home was not finished on January 1, your first bill is usually based on the land only, and the following year jumps to the full value; your lender's escrow estimate should already assume the full value, so check it. And you must own and occupy by January 1, then file for homestead by March 1, to get the exemption that year. Buyers closing in December and buyers closing in January live in very different tax years.
 
 :::trent
@@ -170,6 +172,8 @@ def pages():
         ("David Weekley Homes: SeaFlower Classic Homes (HOA, CDD, tax rate)", "https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-classic-homes", "Dec 23, 2026 (HOA quote)"),
         ("David Weekley Homes: SeaFlower Bungalow Homes", "https://www.davidweekleyhomes.com/new-homes/fl/sarasota/bradenton/seaflower-bungalow-homes", "Dec 23, 2026 (HOA quote)"),
         ("SeaFlower HOA portal (ICON Management)", F.HOA['portal'], "Sep 3, 2026"),
+        ("Florida DOR bulletin PTO 26-21: Amendment 3", "https://www.floridarevenue.com/property/Documents/PTO_BUL_26-21.pdf", "Jan 1, 2027"),
+        ("Manatee County homestead and related exemption notice", "https://www.manateepao.gov/notice-rel-prop-tax-hx/", "Jan 1, 2027"),
         ("Florida Statutes 190.048 (CDD disclosure) and 720.401 (HOA disclosure)", "https://www.leg.state.fl.us/statutes/", "Sep 3, 2026"),
     ])}
   </div>
